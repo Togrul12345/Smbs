@@ -1,0 +1,23 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Smbs.Domain\\Smbs.Domain.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Smbs.Persistence\\Smbs.Persistence.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Smbs.Application\\Smbs.Application.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Smbs.Api\\Smbs.Api.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "xdOZ4gOq+We3uLWgiH5Xd3YWV3B1Q6UDzj4KX6Frpdw=",
+  "Source": "Smbs.Api",
+  "BasePath": "_content/Smbs.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

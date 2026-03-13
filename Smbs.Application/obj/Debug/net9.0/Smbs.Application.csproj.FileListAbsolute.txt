@@ -1,0 +1,11 @@
+C:\Users\Togrul\source\repos\Smbs\Smbs.Application\bin\Debug\net9.0\Smbs.Application.deps.json
+C:\Users\Togrul\source\repos\Smbs\Smbs.Application\bin\Debug\net9.0\Smbs.Application.dll
+C:\Users\Togrul\source\repos\Smbs\Smbs.Application\bin\Debug\net9.0\Smbs.Application.pdb
+C:\Users\Togrul\source\repos\Smbs\Smbs.Application\obj\Debug\net9.0\Smbs.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Togrul\source\repos\Smbs\Smbs.Application\obj\Debug\net9.0\Smbs.Application.AssemblyInfoInputs.cache
+C:\Users\Togrul\source\repos\Smbs\Smbs.Application\obj\Debug\net9.0\Smbs.Application.AssemblyInfo.cs
+C:\Users\Togrul\source\repos\Smbs\Smbs.Application\obj\Debug\net9.0\Smbs.Application.csproj.CoreCompileInputs.cache
+C:\Users\Togrul\source\repos\Smbs\Smbs.Application\obj\Debug\net9.0\Smbs.Application.dll
+C:\Users\Togrul\source\repos\Smbs\Smbs.Application\obj\Debug\net9.0\refint\Smbs.Application.dll
+C:\Users\Togrul\source\repos\Smbs\Smbs.Application\obj\Debug\net9.0\Smbs.Application.pdb
+C:\Users\Togrul\source\repos\Smbs\Smbs.Application\obj\Debug\net9.0\ref\Smbs.Application.dll
