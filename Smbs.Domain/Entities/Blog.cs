@@ -6,9 +6,10 @@ using System.Threading.Tasks;
 
 namespace Smbs.Domain.Entities
 {
-    public class Blog:BaseEntity<int>
+    public class Blog
     {
-        public string Title { get; set; }
-        public string Description { get; set; }
+        public int BlogId { get; set; }
+        public string BlogTitle { get; set; }
+        public string BlogDescription { get; set; }
     }
 }

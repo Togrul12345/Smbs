@@ -6,10 +6,11 @@ using System.Threading.Tasks;
 
 namespace Smbs.Domain.Entities
 {
-    public class Contact:BaseEntity<int>
+    public class Contact
     {
-        public string PhoneNumber { get; set; }
-        public string Email { get; set; }
-        public string Location { get; set; }
+        public int ContactId { get; set; }
+        public string ContactPhoneNumber { get; set; }
+        public string ContactEmail { get; set; }
+        public string ContactLocation { get; set; }
     }
 }

@@ -15,3 +15,4 @@ C:\Users\Togrul\source\repos\Smbs\Smbs.Persistence\obj\Debug\net9.0\refint\Smbs.
 C:\Users\Togrul\source\repos\Smbs\Smbs.Persistence\obj\Debug\net9.0\Smbs.Persistence.pdb
 C:\Users\Togrul\source\repos\Smbs\Smbs.Persistence\obj\Debug\net9.0\Smbs.Persistence.genruntimeconfig.cache
 C:\Users\Togrul\source\repos\Smbs\Smbs.Persistence\obj\Debug\net9.0\ref\Smbs.Persistence.dll
+C:\Users\Togrul\source\repos\Smbs\Smbs.Persistence\obj\Debug\net9.0\Smbs.Persistence.sourcelink.json

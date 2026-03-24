@@ -6,12 +6,15 @@ using System.Threading.Tasks;
 
 namespace Smbs.Domain.Entities
 {
-    public class User:BaseEntity<int>
+    public class User
     {
-        public string UserName { get; set; }
-        public string Firstname { get; set; }
-        public string LastName { get; set; }
-        public string Email { get; set; }
-        public string PasswordHash { get; set; }
+        public int UserId { get; set; }
+        public string UserUserName { get; set; }
+        public string UserFirstName { get; set; }
+        public string UserLastName { get; set; }
+        public string UserEmail { get; set; }
+        public string UserPasswordHash { get; set; }
+        public UserRole UserRole { get; set; }
+        public int UserRoleId { get; set; }
     }
 }

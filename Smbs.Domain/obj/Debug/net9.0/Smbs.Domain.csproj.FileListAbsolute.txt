@@ -9,3 +9,5 @@ C:\Users\Togrul\source\repos\Smbs\Smbs.Domain\obj\Debug\net9.0\Smbs.Domain.dll
 C:\Users\Togrul\source\repos\Smbs\Smbs.Domain\obj\Debug\net9.0\refint\Smbs.Domain.dll
 C:\Users\Togrul\source\repos\Smbs\Smbs.Domain\obj\Debug\net9.0\Smbs.Domain.pdb
 C:\Users\Togrul\source\repos\Smbs\Smbs.Domain\obj\Debug\net9.0\ref\Smbs.Domain.dll
+C:\Users\Togrul\source\repos\Smbs\Smbs.Domain\obj\Debug\net9.0\Smbs.Domain.sourcelink.json
+C:\Users\Togrul\source\repos\Smbs\Smbs.Domain\obj\Debug\net9.0\Smbs.Domain.csproj.AssemblyReference.cache

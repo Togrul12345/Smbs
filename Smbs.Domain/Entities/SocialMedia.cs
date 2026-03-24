@@ -6,9 +6,10 @@ using System.Threading.Tasks;
 
 namespace Smbs.Domain.Entities
 {
-    public class SocialMedia:BaseEntity<int>
+    public class SocialMedia
     {
-        public string Name { get; set; }
-        public string Icon { get; set; }
+        public int SocialMediaId { get; set; }
+        public string SocialMediaName { get; set; }
+        public string SocialMediaIcon { get; set; }
     }
 }

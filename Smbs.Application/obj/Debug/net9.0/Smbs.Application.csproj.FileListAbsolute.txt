@@ -9,3 +9,8 @@ C:\Users\Togrul\source\repos\Smbs\Smbs.Application\obj\Debug\net9.0\Smbs.Applica
 C:\Users\Togrul\source\repos\Smbs\Smbs.Application\obj\Debug\net9.0\refint\Smbs.Application.dll
 C:\Users\Togrul\source\repos\Smbs\Smbs.Application\obj\Debug\net9.0\Smbs.Application.pdb
 C:\Users\Togrul\source\repos\Smbs\Smbs.Application\obj\Debug\net9.0\ref\Smbs.Application.dll
+C:\Users\Togrul\source\repos\Smbs\Smbs.Application\obj\Debug\net9.0\Smbs.Application.sourcelink.json
+C:\Users\Togrul\source\repos\Smbs\Smbs.Application\obj\Debug\net9.0\Smbs.Application.csproj.AssemblyReference.cache
+C:\Users\Togrul\source\repos\Smbs\Smbs.Application\bin\Debug\net9.0\Smbs.Domain.dll
+C:\Users\Togrul\source\repos\Smbs\Smbs.Application\bin\Debug\net9.0\Smbs.Domain.pdb
+C:\Users\Togrul\source\repos\Smbs\Smbs.Application\obj\Debug\net9.0\Smbs.App.05CA8A60.Up2Date

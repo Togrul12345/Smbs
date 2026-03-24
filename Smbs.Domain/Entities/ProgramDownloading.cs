@@ -6,12 +6,13 @@ using System.Threading.Tasks;
 
 namespace Smbs.Domain.Entities
 {
-    public class ProgramDownloading:BaseEntity<int>
+    public class ProgramDownloading
     {
-        public string Name { get; set; }
-        public string Surname { get; set; }
-        public string Email { get; set; }
-        public string BrochureTitle { get; set; }
-        public string PhoneNumber { get; set; }
+        public int ProgramDownloadingId { get; set; }
+        public string ProgramDownloadingName { get; set; }
+        public string ProgramDownloadingSurname { get; set; }
+        public string ProgramDownloadingEmail { get; set; }
+        public string ProgramDownloadingBrochureTitle { get; set; }
+        public string ProgramDownloadingPhoneNumber { get; set; }
     }
 }

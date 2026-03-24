@@ -7,18 +7,19 @@ using System.Threading.Tasks;
 
 namespace Smbs.Domain.Entities
 {
-    public class Training:BaseEntity<int>
+    public class Training
     {
-        public string Title { get; set; }
-        public string Description { get; set; }
-        public string Duration { get; set; }
-        public string GroupSize { get; set; }
-        public string Language { get; set; }
-        public string About { get; set; }
-        public string CoveredTopics { get; set; }
-        public string Schedule { get; set; }
-        public string Address { get; set; }
-        public string WorkOpportunity { get; set; }
-        public TrainingType Type { get; set; }
+        public int TrainingId { get; set; }
+        public string TrainingTitle { get; set; }
+        public string TrainingDescription { get; set; }
+        public string TrainingDuration { get; set; }
+        public string TrainingGroupSize { get; set; }
+        public string TrainingLanguage { get; set; }
+        public string TrainingAbout { get; set; }
+        public string TrainingCoveredTopics { get; set; }
+        public string TrainingSchedule { get; set; }
+        public string TrainingAddress { get; set; }
+        public string TrainingWorkOpportunity { get; set; }
+        public TrainingType TrainingType { get; set; }
     }
 }

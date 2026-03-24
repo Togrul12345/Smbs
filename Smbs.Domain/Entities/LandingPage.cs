@@ -6,10 +6,11 @@ using System.Threading.Tasks;
 
 namespace Smbs.Domain.Entities
 {
-    public class LandingPage:BaseEntity<int>
+    public class LandingPage
     {
-        public string Title { get; set; }
-        public string Description { get; set; }
-        public string Button { get; set; }
+        public int LandingPageId { get; set; }
+        public string LandingPageTitle { get; set; }
+        public string LandingPageDescription { get; set; }
+        public string LandingPageButton { get; set; }
     }
 }

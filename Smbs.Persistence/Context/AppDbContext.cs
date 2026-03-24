@@ -12,7 +12,7 @@ namespace Smbs.Persistence.Context
     {
         
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
-        {optionsBuilder.UseSqlServer("Server=DESKTOP-MFDQNKF\\SQLEXPRESS;Database=SmbsDb;Trusted_Connection=True;TrustServerCertificate=True;");
+        {optionsBuilder.UseSqlServer("Server=192.250.231.33;Database=millisoft_smbs;User Id=millisoft_smbs;Password=jHta2y@sRk6!Gq8p;TrustServerCertificate=True;");
             base.OnConfiguring(optionsBuilder);
         }
         protected override void OnModelCreating(ModelBuilder modelBuilder)
@@ -25,7 +25,7 @@ namespace Smbs.Persistence.Context
         public DbSet<Blog> Blogs { get; set; }
         public DbSet<Contact> Contacts { get; set; }
         public DbSet<HeroSection> HeroSections { get; set; }
-        public DbSet<Instructor> Instructors { get; set; }
+   
         public DbSet<LandingPage> LandingPages { get; set; }
         public DbSet<Message> Messages { get; set; }
         public DbSet<MissionAndVision> MissionAndVisions { get; set; }
@@ -33,9 +33,11 @@ namespace Smbs.Persistence.Context
         public DbSet<ProgramDownloading> ProgramDownloadings { get; set; }
         public DbSet<Service> Services { get; set; }
         public DbSet<SocialMedia> SocialMedias { get; set; }
-        public DbSet<Student> Students { get; set; }
+
         public DbSet<Training> Trainings { get; set; }
- 
+        public DbSet<User> Users { get; set; }
+        public DbSet<RefreshToken> RefreshTokens { get; set; }
+
 
     }
 }

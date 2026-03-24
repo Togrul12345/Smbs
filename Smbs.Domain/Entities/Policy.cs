@@ -6,10 +6,11 @@ using System.Threading.Tasks;
 
 namespace Smbs.Domain.Entities
 {
-    public class Policy:BaseEntity<int>
+    public class Policy
     {
-        public string Title { get; set; }
-        public string Content { get; set; }
-        public string Icon { get; set; }
+        public int PolicyId { get; set; }
+        public string PolicyTitle { get; set; }
+        public string PolicyContent { get; set; }
+        public string PolicyIcon { get; set; }
     }
 }
