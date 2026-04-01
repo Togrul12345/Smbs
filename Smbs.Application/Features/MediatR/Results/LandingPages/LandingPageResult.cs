@@ -11,5 +11,6 @@ namespace Smbs.Application.Features.MediatR.Results.LandingPages
         public string LandingPageTitle { get; set; }
         public string LandingPageDescription { get; set; }
         public string LandingPageButton { get; set; }
+        public string LandingPageImage { get; set; }
     }
 }

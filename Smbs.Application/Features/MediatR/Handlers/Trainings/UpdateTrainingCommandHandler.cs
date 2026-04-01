@@ -1,4 +1,5 @@
 ﻿using MediatR;
+using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Http;
 using Smbs.Application.Features.MediatR.Commands.Trainings;
 using Smbs.Application.Features.MediatR.Results.Trainings;
@@ -14,44 +15,84 @@ using System.Threading.Tasks;
 
 namespace Smbs.Application.Features.MediatR.Handlers.Trainings
 {
-    public class UpdateTrainingCommandHandler(IRepository<Training> repository) : IRequestHandler<UpdateTrainingCommand, IResult<DomainSuccess<TrainingResult>, DomainError>>
+    public class UpdateTrainingCommandHandler : IRequestHandler<UpdateTrainingCommand, IResult<DomainSuccess<TrainingResult>, DomainError>>
     {
+        private readonly IRepository<Training> _repository;
+        private readonly IWebHostEnvironment _env;
+
+        public UpdateTrainingCommandHandler(IRepository<Training> repository, IWebHostEnvironment env)
+        {
+            _repository = repository;
+            _env = env;
+        }
+
         public async Task<IResult<DomainSuccess<TrainingResult>, DomainError>> Handle(UpdateTrainingCommand request, CancellationToken cancellationToken)
         {
-            var result = await repository.GetById(request.TrainingId);
-            if (result == null)
+            // 🔹 1. Mövcud training-i tap
+            var training = await _repository.GetById(request.TrainingId);
+            if (training == null)
+                return Result.Fail<TrainingResult>(DomainError.NotFound("Training not found"));
+
+            // 🔹 2. Əgər yeni image varsa, köhnəni sil və yenisini save et
+            if (request.TrainingImage != null && request.TrainingImage.Length > 0)
             {
-                return Result.Fail<TrainingResult>(DomainError.NotFound("Training not found."));
-            }
-            else
-            {
-                result.TrainingDuration = request.TrainingDuration;
-                result.TrainingDescription = request.TrainingDescription;
-                result.TrainingLanguage = request.TrainingLanguage;
-                result.TrainingAddress = request.TrainingAddress;
-                result.TrainingAbout = request.TrainingAbout;
-                result.TrainingCoveredTopics = request.TrainingCoveredTopics;
-                result.TrainingGroupSize = request.TrainingGroupSize;
-                result.TrainingSchedule = request.TrainingSchedule;
-                result.TrainingTitle = request.TrainingTitle;
-                result.TrainingType = request.TrainingType;
-                result.TrainingWorkOpportunity = request.TrainingWorkOpportunity;
-                await repository.Update(result);
-                return Result.Success(DomainSuccess<TrainingResult>.OK(new TrainingResult
+                // Köhnə faylı sil
+                if (!string.IsNullOrEmpty(training.TrainingImage))
                 {
-                    TrainingWorkOpportunity = request.TrainingWorkOpportunity,
-                    TrainingType = request.TrainingType,
-                    TrainingTitle = request.TrainingTitle,
-                    TrainingSchedule = request.TrainingSchedule,
-                    TrainingGroupSize = request.TrainingGroupSize,
-                    TrainingCoveredTopics = request.TrainingCoveredTopics,
-                    TrainingAbout = request.TrainingAbout,
-                    TrainingAddress = request.TrainingAddress,
-                    TrainingLanguage = request.TrainingLanguage,
-                    TrainingDescription = request.TrainingDescription,
-                    TrainingDuration = request.TrainingDuration,
-                }));
+                    var oldPath = Path.Combine(_env.WebRootPath, "uploads","trainings", training.TrainingImage);
+                    if (File.Exists(oldPath))
+                        File.Delete(oldPath);
+                }
+
+                // Yeni faylı saxla
+                var fileName = Guid.NewGuid() + Path.GetExtension(request.TrainingImage.FileName);
+                var uploadPath = Path.Combine(_env.WebRootPath, "uploads","trainings");
+                if (!Directory.Exists(uploadPath))
+                    Directory.CreateDirectory(uploadPath);
+
+                var filePath = Path.Combine(uploadPath, fileName);
+                using (var stream = new FileStream(filePath, FileMode.Create))
+                {
+                    await request.TrainingImage.CopyToAsync(stream, cancellationToken);
+                }
+
+                training.TrainingImage = fileName;
             }
+
+            // 🔹 3. Digər fields update et
+            training.TrainingTitle = request.TrainingTitle;
+            training.TrainingDescription = request.TrainingDescription;
+            training.TrainingDuration = request.TrainingDuration;
+            training.TrainingGroupSize = request.TrainingGroupSize;
+            training.TrainingLanguage = request.TrainingLanguage;
+            training.TrainingAbout = request.TrainingAbout;
+            training.TrainingCoveredTopics = request.TrainingCoveredTopics;
+            training.TrainingSchedule = request.TrainingSchedule;
+            training.TrainingAddress = request.TrainingAddress;
+            training.TrainingWorkOpportunity = request.TrainingWorkOpportunity;
+            training.TrainingType = request.TrainingType;
+
+            // 🔹 4. DB update
+            await _repository.Update(training);
+
+            // 🔹 5. Response DTO
+            var dto = new TrainingResult
+            {
+                TrainingTitle = training.TrainingTitle,
+                TrainingDescription = training.TrainingDescription,
+                TrainingImage = training.TrainingImage,
+                TrainingDuration = training.TrainingDuration,
+                TrainingGroupSize = training.TrainingGroupSize,
+                TrainingLanguage = training.TrainingLanguage,
+                TrainingAbout = training.TrainingAbout,
+                TrainingCoveredTopics = training.TrainingCoveredTopics,
+                TrainingSchedule = training.TrainingSchedule,
+                TrainingAddress = training.TrainingAddress,
+                TrainingWorkOpportunity = training.TrainingWorkOpportunity,
+                TrainingType = training.TrainingType
+            };
+
+            return Result.Success(DomainSuccess<TrainingResult>.OK(dto, "Training updated"));
         }
     }
 }

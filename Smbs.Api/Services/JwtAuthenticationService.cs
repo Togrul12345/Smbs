@@ -8,6 +8,7 @@ using Smbs.Application.Features.MediatR.Queries.Users;
 using Smbs.Application.Features.MediatR.Results.Users;
 using Smbs.Domain.Entities;
 using System.IdentityModel.Tokens.Jwt;
+using System.Security.Claims;
 using System.Text;
 
 namespace Smbs.Api.Services
@@ -41,7 +42,22 @@ namespace Smbs.Api.Services
             var key = Encoding.UTF8.GetBytes(config["JwtConfig:Key"]!);
             var tokenValidity = config.GetValue<int>("JwtConfig:TokenValidityMin");
             var tokenValidityTime = DateTime.Now.AddMinutes(tokenValidity);
-            var token = new JwtSecurityToken(issuer, audience, expires: tokenValidityTime, signingCredentials: new Microsoft.IdentityModel.Tokens.SigningCredentials(new Microsoft.IdentityModel.Tokens.SymmetricSecurityKey(key), Microsoft.IdentityModel.Tokens.SecurityAlgorithms.HmacSha256));
+            string roleName = result.UserRoleId switch
+            {
+                1 => "Admin",
+                2 => "Trainer",
+                3 => "Student",
+                _ => "Unknown"
+            };
+
+            var claims = new List<Claim>
+{
+    new Claim(ClaimTypes.NameIdentifier, result.UserId.ToString()),
+    new Claim(ClaimTypes.Name, result.UserUserName),
+    new Claim(ClaimTypes.Email, result.UserEmail),
+    new Claim(ClaimTypes.Role, roleName)
+};
+            var token = new JwtSecurityToken(issuer, audience,claims:claims, expires: tokenValidityTime, signingCredentials: new Microsoft.IdentityModel.Tokens.SigningCredentials(new Microsoft.IdentityModel.Tokens.SymmetricSecurityKey(key), Microsoft.IdentityModel.Tokens.SecurityAlgorithms.HmacSha256));
             var accessToken = new JwtSecurityTokenHandler().WriteToken(token);
             return new LoginResponseModel
             {

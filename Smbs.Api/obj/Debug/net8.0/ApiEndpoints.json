@@ -8,12 +8,163 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "command",
-        "Type": "Smbs.Application.Features.MediatR.Commands.AboutUs.CreateAboutUsCommand",
-        "IsRequired": true
+        "Name": "Title",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Content",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Image",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.AboutUs.CreateAboutUsResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.AboutUsController",
+    "Method": "Update",
+    "RelativePath": "api/AboutUs",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "AboutUsId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "AboutUsTitle",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "AboutUsContent",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Image",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.AboutUs.UpdateAboutUsResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.AboutUsController",
+    "Method": "Delete",
+    "RelativePath": "api/AboutUs",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.AboutUsController",
+    "Method": "Get",
+    "RelativePath": "api/AboutUs/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Collections.Generic.List\u00601[[Smbs.Application.Features.MediatR.Results.AboutUs.GetAboutUsResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.AboutUsController",
+    "Method": "GetById",
+    "RelativePath": "api/AboutUs/GetById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.AboutUs.GetByIdAboutUsResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "Smbs.Api.Controllers.AccountController",
@@ -81,7 +232,26 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Advice.CreateAdviceResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
   },
   {
     "ContainingType": "Smbs.Api.Controllers.AdviceController",
@@ -97,7 +267,52 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Advice.CreateAdviceResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.AdviceController",
+    "Method": "GetById",
+    "RelativePath": "api/Advice/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Advice.GetByIdAdviceResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "Smbs.Api.Controllers.AdviceController",
@@ -113,7 +328,37 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.AdviceController",
+    "Method": "Get",
+    "RelativePath": "api/Advice/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Collections.Generic.List\u00601[[Smbs.Application.Features.MediatR.Results.Advice.GetAllAdviceResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "Smbs.Api.Controllers.ApplymentsController",
@@ -129,7 +374,133 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Applyments.CreateApplymentResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.ApplymentsController",
+    "Method": "GetAll",
+    "RelativePath": "api/Applyments",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Collections.Generic.List\u00601[[Smbs.Application.Features.MediatR.Results.Applyments.GetApplymentByIdResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.ApplymentsController",
+    "Method": "Update",
+    "RelativePath": "api/Applyments",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.Applyments.UpdateApplymentCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Applyments.UpdateApplymentResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.ApplymentsController",
+    "Method": "Delete",
+    "RelativePath": "api/Applyments",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.ApplymentsController",
+    "Method": "GetById",
+    "RelativePath": "api/Applyments/GetById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Applyments.GetApplymentByIdResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "Smbs.Api.Controllers.BlogsController",
@@ -139,7 +510,17 @@
     "IsController": true,
     "Order": 0,
     "Parameters": [],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Collections.Generic.List\u00601[[Smbs.Application.Features.MediatR.Results.Blogs.ResultBlogDto, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "Smbs.Api.Controllers.BlogsController",
@@ -150,12 +531,41 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "command",
-        "Type": "Smbs.Application.Features.MediatR.Commands.Blogs.CreateBlogCommand",
-        "IsRequired": true
+        "Name": "BlogTitle",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "BlogDescription",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "BlogImage",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Blogs.ResultBlogDto, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
   },
   {
     "ContainingType": "Smbs.Api.Controllers.BlogsController",
@@ -166,12 +576,46 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "command",
-        "Type": "Smbs.Application.Features.MediatR.Commands.Blogs.UpdateBlogCommand",
-        "IsRequired": true
+        "Name": "BlogId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "BlogTitle",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "BlogDescription",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "BlogImage",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Blogs.ResultBlogDto, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
   },
   {
     "ContainingType": "Smbs.Api.Controllers.BlogsController",
@@ -187,7 +631,17 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Blogs.ResultBlogDto, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "Smbs.Api.Controllers.BlogsController",
@@ -203,7 +657,2043 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.CertificatesController",
+    "Method": "Create",
+    "RelativePath": "api/Certificates",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.Certificates.CreateCertificateCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Certificates.CertificateResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.CertificatesController",
+    "Method": "Update",
+    "RelativePath": "api/Certificates",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.Certificates.UpdateCertificateCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Certificates.CertificateResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.CertificatesController",
+    "Method": "Delete",
+    "RelativePath": "api/Certificates",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.CertificatesController",
+    "Method": "GetAll",
+    "RelativePath": "api/Certificates/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Collections.Generic.List\u00601[[Smbs.Application.Features.MediatR.Results.Certificates.CertificateResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.CertificatesController",
+    "Method": "GetById",
+    "RelativePath": "api/Certificates/GetById{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Certificates.CertificateResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.ContactsController",
+    "Method": "GetAll",
+    "RelativePath": "api/Contacts",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Collections.Generic.List\u00601[[Smbs.Application.Features.MediatR.Results.Contacts.ResultContactDto, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.ContactsController",
+    "Method": "Create",
+    "RelativePath": "api/Contacts",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.Contacts.CreateContactCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Contacts.ResultContactDto, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.ContactsController",
+    "Method": "Update",
+    "RelativePath": "api/Contacts",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.Contacts.UpdateContactCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Contacts.ResultContactDto, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.ContactsController",
+    "Method": "Delete",
+    "RelativePath": "api/Contacts",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.ContactsController",
+    "Method": "GetById",
+    "RelativePath": "api/Contacts/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Contacts.ResultContactDto, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.HeroSectionsController",
+    "Method": "Update",
+    "RelativePath": "api/HeroSections",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.HeroSections.UpdateHeroSectionCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.HeroSections.ResultHeroSectionDto, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.HeroSectionsController",
+    "Method": "Delete",
+    "RelativePath": "api/HeroSections",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.HeroSectionsController",
+    "Method": "Create",
+    "RelativePath": "api/HeroSections/Create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.HeroSections.CreateHeroSectionCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.HeroSections.ResultHeroSectionDto, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.HeroSectionsController",
+    "Method": "GetAll",
+    "RelativePath": "api/HeroSections/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Collections.Generic.List\u00601[[Smbs.Application.Features.MediatR.Results.HeroSections.ResultHeroSectionDto, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.HeroSectionsController",
+    "Method": "GetById",
+    "RelativePath": "api/HeroSections/GetById{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.HeroSections.ResultHeroSectionDto, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.LandingPagesController",
+    "Method": "Create",
+    "RelativePath": "api/LandingPages",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "LandingPageTitle",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "LandingPageDescription",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "LandingPageButton",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "LandingPageImage",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.LandingPages.LandingPageResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.LandingPagesController",
+    "Method": "Update",
+    "RelativePath": "api/LandingPages",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "LandingPageId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "LandingPageTitle",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "LandingPageDescription",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "LandingPageButton",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "LandingPageImage",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.LandingPages.LandingPageResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.LandingPagesController",
+    "Method": "Delete",
+    "RelativePath": "api/LandingPages",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.LandingPagesController",
+    "Method": "GetAll",
+    "RelativePath": "api/LandingPages/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Collections.Generic.List\u00601[[Smbs.Application.Features.MediatR.Results.LandingPages.LandingPageResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.LandingPagesController",
+    "Method": "GetById",
+    "RelativePath": "api/LandingPages/GetById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.LandingPages.LandingPageResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.MessagesController",
+    "Method": "Update",
+    "RelativePath": "api/Messages",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.Messages.UpdateMessageCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Messages.MessageResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.MessagesController",
+    "Method": "Create",
+    "RelativePath": "api/Messages",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.Messages.CreateMessageCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Messages.MessageResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.MessagesController",
+    "Method": "Delete",
+    "RelativePath": "api/Messages",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.MessagesController",
+    "Method": "GetAll",
+    "RelativePath": "api/Messages/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Collections.Generic.List\u00601[[Smbs.Application.Features.MediatR.Results.Messages.MessageResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.MessagesController",
+    "Method": "GetById",
+    "RelativePath": "api/Messages/GetById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Messages.MessageResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.MissionAndVisionsController",
+    "Method": "Create",
+    "RelativePath": "api/MissionAndVisions",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.MissionAndVisions.CreateMissionAndVisionCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.MissionAndVisions.MissionAndVisionResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.MissionAndVisionsController",
+    "Method": "Update",
+    "RelativePath": "api/MissionAndVisions",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.MissionAndVisions.UpdateMissionAndVisionCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.MissionAndVisions.MissionAndVisionResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.MissionAndVisionsController",
+    "Method": "Delete",
+    "RelativePath": "api/MissionAndVisions",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.MissionAndVisionsController",
+    "Method": "GetAll",
+    "RelativePath": "api/MissionAndVisions/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Collections.Generic.List\u00601[[Smbs.Application.Features.MediatR.Results.MissionAndVisions.MissionAndVisionResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.MissionAndVisionsController",
+    "Method": "getById",
+    "RelativePath": "api/MissionAndVisions/GetById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.MissionAndVisions.MissionAndVisionResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.PoliciesController",
+    "Method": "Create",
+    "RelativePath": "api/Policies",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.Policies.CreatePolicyCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Policies.PolicyResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.PoliciesController",
+    "Method": "Update",
+    "RelativePath": "api/Policies",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.Policies.UpdatePolicyCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Policies.PolicyResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.PoliciesController",
+    "Method": "Delete",
+    "RelativePath": "api/Policies",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.PoliciesController",
+    "Method": "GetAll",
+    "RelativePath": "api/Policies/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Collections.Generic.List\u00601[[Smbs.Application.Features.MediatR.Results.Policies.PolicyResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.PoliciesController",
+    "Method": "GetById",
+    "RelativePath": "api/Policies/GetById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Policies.PolicyResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.ProgramDownloadingsController",
+    "Method": "Update",
+    "RelativePath": "api/ProgramDownloadings",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.ProgramDownloadings.UpdateProgramDownloadingCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.ProgramDownloadings.ProgramDownloadingResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.ProgramDownloadingsController",
+    "Method": "Delete",
+    "RelativePath": "api/ProgramDownloadings",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.ProgramDownloadingsController",
+    "Method": "Create",
+    "RelativePath": "api/ProgramDownloadings/Create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.ProgramDownloadings.CreateProgramDownloadingCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.ProgramDownloadings.ProgramDownloadingResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.ProgramDownloadingsController",
+    "Method": "GetAll",
+    "RelativePath": "api/ProgramDownloadings/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Collections.Generic.List\u00601[[Smbs.Application.Features.MediatR.Results.ProgramDownloadings.ProgramDownloadingResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.ProgramDownloadingsController",
+    "Method": "GetById",
+    "RelativePath": "api/ProgramDownloadings/GetById{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.ProgramDownloadings.ProgramDownloadingResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.ServicesController",
+    "Method": "Update",
+    "RelativePath": "api/Services",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.Services.UpdateServiceCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Services.ServiceResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.ServicesController",
+    "Method": "Delete",
+    "RelativePath": "api/Services",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.ServicesController",
+    "Method": "Create",
+    "RelativePath": "api/Services/Create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.Services.CreateServiceCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Services.ServiceResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.ServicesController",
+    "Method": "GetAll",
+    "RelativePath": "api/Services/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Collections.Generic.List\u00601[[Smbs.Application.Features.MediatR.Results.Services.ServiceResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.ServicesController",
+    "Method": "GetById",
+    "RelativePath": "api/Services/GetById{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Services.ServiceResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.SocialMediasController",
+    "Method": "Create",
+    "RelativePath": "api/SocialMedias/Create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.SocialMedias.CreateSocialMediaCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.SocialMedias.SocialMediaResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.SocialMediasController",
+    "Method": "Delete",
+    "RelativePath": "api/SocialMedias/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.SocialMediasController",
+    "Method": "GetAll",
+    "RelativePath": "api/SocialMedias/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Collections.Generic.List\u00601[[Smbs.Application.Features.MediatR.Results.SocialMedias.SocialMediaResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.SocialMediasController",
+    "Method": "GetById",
+    "RelativePath": "api/SocialMedias/GetById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.SocialMedias.SocialMediaResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.SocialMediasController",
+    "Method": "Update",
+    "RelativePath": "api/SocialMedias/Update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.SocialMedias.UpdateSocialMediaCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.SocialMedias.SocialMediaResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.StudentsController",
+    "Method": "Create",
+    "RelativePath": "api/Students/Create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.Users.CreateUserCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Students.StudentResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.StudentsController",
+    "Method": "Delete",
+    "RelativePath": "api/Students/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.StudentsController",
+    "Method": "GetAll",
+    "RelativePath": "api/Students/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Collections.Generic.List\u00601[[Smbs.Application.Features.MediatR.Results.Students.StudentResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.StudentsController",
+    "Method": "GetById",
+    "RelativePath": "api/Students/GetById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Students.StudentResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.StudentsController",
+    "Method": "Update",
+    "RelativePath": "api/Students/Update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.Students.UpdateStudentCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Students.StudentResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.TrainersController",
+    "Method": "Create",
+    "RelativePath": "api/Trainers/Create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Smbs.Application.Features.MediatR.Commands.Trainers.CreateTrainerCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Users.UserResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.TrainersController",
+    "Method": "Delete",
+    "RelativePath": "api/Trainers/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.TrainersController",
+    "Method": "GetAll",
+    "RelativePath": "api/Trainers/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Collections.Generic.List\u00601[[Smbs.Application.Features.MediatR.Results.Users.UserResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.TrainersController",
+    "Method": "GetById",
+    "RelativePath": "api/Trainers/GetById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Users.UserResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.TrainersController",
+    "Method": "Update",
+    "RelativePath": "api/Trainers/Update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "UserId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "UserUserName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "UserFirstName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "UserLastName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "UserImage",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "UserEmail",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "UserPasswordHash",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Users.UserResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.TrainingsController",
+    "Method": "Create",
+    "RelativePath": "api/Trainings/Create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "TrainingTitle",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingImage",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingDescription",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingDuration",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingGroupSize",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingLanguage",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingAbout",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingCoveredTopics",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingSchedule",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingAddress",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingWorkOpportunity",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingType",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Trainings.TrainingResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.TrainingsController",
+    "Method": "Delete",
+    "RelativePath": "api/Trainings/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.TrainingsController",
+    "Method": "GetAll",
+    "RelativePath": "api/Trainings/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Collections.Generic.List\u00601[[Smbs.Application.Features.MediatR.Results.Trainings.TrainingResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.TrainingsController",
+    "Method": "GetById",
+    "RelativePath": "api/Trainings/GetById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Trainings.TrainingResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Smbs.Api.Controllers.TrainingsController",
+    "Method": "Update",
+    "RelativePath": "api/Trainings/Update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "TrainingId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingTitle",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingImage",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingDescription",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingDuration",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingGroupSize",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingLanguage",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingAbout",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingCoveredTopics",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingSchedule",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingAddress",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingWorkOpportunity",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TrainingType",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Trainings.TrainingResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
   },
   {
     "ContainingType": "Smbs.Api.Controllers.UserRolesController",
@@ -219,7 +2709,26 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Roles.UserRoleResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
   },
   {
     "ContainingType": "Smbs.Api.Controllers.UsersController",
@@ -235,7 +2744,26 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Users.UserResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ValidationProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
   },
   {
     "ContainingType": "Smbs.Api.Controllers.UsersController",
@@ -251,6 +2779,16 @@
         "IsRequired": false
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Collections.Generic.List\u00601[[Smbs.Application.Features.MediatR.Results.Users.UserResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   }
 ]

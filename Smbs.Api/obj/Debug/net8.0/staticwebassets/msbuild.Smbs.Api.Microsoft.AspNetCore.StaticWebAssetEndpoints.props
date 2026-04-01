@@ -1,0 +1,28 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/Smbs.Api/uploads/4e0502c5-43bf-4656-a381-fcc70342a86f.jpeg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\4e0502c5-43bf-4656-a381-fcc70342a86f.jpeg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-4uJOMnA9Bn1BGmQ6EC6ea\u002Bt6Q9oaVOyuai7iGGlLtmE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"16555"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00224uJOMnA9Bn1BGmQ6EC6ea\u002Bt6Q9oaVOyuai7iGGlLtmE=\u0022"},{"Name":"Last-Modified","Value":"Wed, 01 Apr 2026 10:39:45 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Smbs.Api/uploads/4e0502c5-43bf-4656-a381-fcc70342a86f.yc14vxy5nd.jpeg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\4e0502c5-43bf-4656-a381-fcc70342a86f.jpeg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"yc14vxy5nd"},{"Name":"integrity","Value":"sha256-4uJOMnA9Bn1BGmQ6EC6ea\u002Bt6Q9oaVOyuai7iGGlLtmE="},{"Name":"label","Value":"_content/Smbs.Api/uploads/4e0502c5-43bf-4656-a381-fcc70342a86f.jpeg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"16555"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00224uJOMnA9Bn1BGmQ6EC6ea\u002Bt6Q9oaVOyuai7iGGlLtmE=\u0022"},{"Name":"Last-Modified","Value":"Wed, 01 Apr 2026 10:39:45 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Smbs.Api/uploads/8bfdbb90-c8cb-43f9-824b-a82fad956c76.jpeg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\8bfdbb90-c8cb-43f9-824b-a82fad956c76.jpeg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-4uJOMnA9Bn1BGmQ6EC6ea\u002Bt6Q9oaVOyuai7iGGlLtmE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"16555"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00224uJOMnA9Bn1BGmQ6EC6ea\u002Bt6Q9oaVOyuai7iGGlLtmE=\u0022"},{"Name":"Last-Modified","Value":"Wed, 01 Apr 2026 10:25:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Smbs.Api/uploads/8bfdbb90-c8cb-43f9-824b-a82fad956c76.yc14vxy5nd.jpeg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\8bfdbb90-c8cb-43f9-824b-a82fad956c76.jpeg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"yc14vxy5nd"},{"Name":"integrity","Value":"sha256-4uJOMnA9Bn1BGmQ6EC6ea\u002Bt6Q9oaVOyuai7iGGlLtmE="},{"Name":"label","Value":"_content/Smbs.Api/uploads/8bfdbb90-c8cb-43f9-824b-a82fad956c76.jpeg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"16555"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00224uJOMnA9Bn1BGmQ6EC6ea\u002Bt6Q9oaVOyuai7iGGlLtmE=\u0022"},{"Name":"Last-Modified","Value":"Wed, 01 Apr 2026 10:25:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

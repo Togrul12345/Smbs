@@ -16,5 +16,6 @@ namespace Smbs.Application.Features.MediatR.Commands.Blogs
         public int BlogId { get; set; }
         public string BlogTitle { get; set; }
         public string BlogDescription { get; set; }
+        public IFormFile BlogImage { get; set; }
     }
 }

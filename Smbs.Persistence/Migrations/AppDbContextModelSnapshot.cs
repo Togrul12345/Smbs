@@ -34,6 +34,10 @@ namespace Smbs.Persistence.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("AboutUsImage")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<string>("AboutUsTitle")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
@@ -119,6 +123,10 @@ namespace Smbs.Persistence.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("BlogImage")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<string>("BlogTitle")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
@@ -126,6 +134,28 @@ namespace Smbs.Persistence.Migrations
                     b.HasKey("BlogId");
 
                     b.ToTable("Blogs");
+                });
+
+            modelBuilder.Entity("Smbs.Domain.Entities.BlogModule", b =>
+                {
+                    b.Property<int>("BlogModuleId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("BlogModuleId"));
+
+                    b.Property<int>("BlogModuleBlogId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("BlogModuleContent")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("BlogModuleId");
+
+                    b.HasIndex("BlogModuleBlogId");
+
+                    b.ToTable("BlogModule");
                 });
 
             modelBuilder.Entity("Smbs.Domain.Entities.Contact", b =>
@@ -187,6 +217,10 @@ namespace Smbs.Persistence.Migrations
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("LandingPageDescription")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("LandingPageImage")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
@@ -416,6 +450,10 @@ namespace Smbs.Persistence.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("TrainingImage")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<string>("TrainingLanguage")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
@@ -456,6 +494,9 @@ namespace Smbs.Persistence.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("UserImage")
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<string>("UserLastName")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
@@ -493,6 +534,34 @@ namespace Smbs.Persistence.Migrations
                     b.HasKey("UserRoleId");
 
                     b.ToTable("UserRole");
+
+                    b.HasData(
+                        new
+                        {
+                            UserRoleId = 1,
+                            UserRoleName = "Admin"
+                        },
+                        new
+                        {
+                            UserRoleId = 2,
+                            UserRoleName = "Trainer"
+                        },
+                        new
+                        {
+                            UserRoleId = 3,
+                            UserRoleName = "Student"
+                        });
+                });
+
+            modelBuilder.Entity("Smbs.Domain.Entities.BlogModule", b =>
+                {
+                    b.HasOne("Smbs.Domain.Entities.Blog", "BlogModuleBlog")
+                        .WithMany("BlogModules")
+                        .HasForeignKey("BlogModuleBlogId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("BlogModuleBlog");
                 });
 
             modelBuilder.Entity("Smbs.Domain.Entities.User", b =>
@@ -504,6 +573,11 @@ namespace Smbs.Persistence.Migrations
                         .IsRequired();
 
                     b.Navigation("UserRole");
+                });
+
+            modelBuilder.Entity("Smbs.Domain.Entities.Blog", b =>
+                {
+                    b.Navigation("BlogModules");
                 });
 #pragma warning restore 612, 618
         }

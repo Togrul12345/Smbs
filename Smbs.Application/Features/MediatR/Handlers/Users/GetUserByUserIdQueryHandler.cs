@@ -24,7 +24,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Users
             }
             return Result.Success<UserResult>(DomainSuccess<UserResult>.OK(new UserResult
             {
-                UserId = request.UserId,
+             
                 UserEmail = user.UserEmail,
                 UserFirstName = user.UserFirstName,
                 UserLastName = user.UserLastName,

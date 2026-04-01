@@ -1,4 +1,5 @@
 ﻿using MediatR;
+using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Http;
 using Smbs.Application.Features.MediatR.Commands.Blogs;
 using Smbs.Application.Features.MediatR.Results.Blogs;
@@ -14,23 +15,68 @@ using System.Threading.Tasks;
 
 namespace Smbs.Application.Features.MediatR.Handlers.Blogs
 {
-    public class UpdateBlogCommandHandler(IRepository<Blog> repository) : IRequestHandler<UpdateBlogCommand, IResult<DomainSuccess<ResultBlogDto>, DomainError>>
+    public class UpdateBlogCommandHandler : IRequestHandler<UpdateBlogCommand, IResult<DomainSuccess<ResultBlogDto>, DomainError>>
     {
-        public async Task<IResult<DomainSuccess<ResultBlogDto>, DomainError>> Handle(UpdateBlogCommand request, CancellationToken cancellationToken)
+        private readonly IRepository<Blog> _repository;
+        private readonly IWebHostEnvironment _env;
+
+        public UpdateBlogCommandHandler(IRepository<Blog> repository, IWebHostEnvironment env)
         {
-            var blog=await repository.GetById(request.BlogId);
+            _repository = repository;
+            _env = env;
+        }
+
+        public async Task<IResult<DomainSuccess<ResultBlogDto>, DomainError>> Handle(
+            UpdateBlogCommand request,
+            CancellationToken cancellationToken)
+        {
+            // 🔹 1. Blog mövcuddurmu yoxla
+            var blog = await _repository.GetById(request.BlogId);
             if (blog == null)
-            {
                 return Result.Fail<ResultBlogDto>(DomainError.NotFound("Blog not found"));
-            }
+
+            // 🔹 2. Blog məlumatını update et
+            blog.BlogTitle = request.BlogTitle;
             blog.BlogDescription = request.BlogDescription;
-            blog.BlogTitle=request.BlogTitle;
-            await repository.Update(blog);
-            return Result.Success(DomainSuccess<ResultBlogDto>.OK(new ResultBlogDto
+
+            // 🔹 3. Əgər yeni şəkil gəlirsə, faylı save et
+            if (request.BlogImage != null && request.BlogImage.Length > 0)
             {
-                BlogTitle = request.BlogTitle,
-                BlogDescription = request.BlogDescription
-            }, "Updated successfully"));
+                // 3a. Köhnə faylı silmək (optional)
+                if (!string.IsNullOrEmpty(blog.BlogImage))
+                {
+                    var oldPath = Path.Combine(_env.WebRootPath, "uploads","blogs", blog.BlogImage);
+                    if (File.Exists(oldPath))
+                        File.Delete(oldPath);
+                }
+
+                // 3b. Yeni faylı saxlamaq
+                var fileName = Guid.NewGuid() + Path.GetExtension(request.BlogImage.FileName);
+                var uploadPath = Path.Combine(_env.WebRootPath, "uploads", "blogs");
+                if (!Directory.Exists(uploadPath))
+                    Directory.CreateDirectory(uploadPath);
+
+                var filePath = Path.Combine(uploadPath, fileName);
+                using (var stream = new FileStream(filePath, FileMode.Create))
+                {
+                    await request.BlogImage.CopyToAsync(stream, cancellationToken);
+                }
+
+                blog.BlogImage = fileName; // DB-də yalnız fayl adı saxlanılır
+            }
+
+            // 🔹 4. DB update
+            await _repository.Update(blog);
+
+            // 🔹 5. Response DTO
+            var dto = new ResultBlogDto
+            {
+                BlogTitle = blog.BlogTitle,
+                BlogDescription = blog.BlogDescription,
+                BlogImage = blog.BlogImage
+            };
+
+            return Result.Success(DomainSuccess<ResultBlogDto>.OK(dto, "Blog updated"));
         }
     }
 }

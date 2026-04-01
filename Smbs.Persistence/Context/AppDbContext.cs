@@ -18,6 +18,21 @@ namespace Smbs.Persistence.Context
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             base.OnModelCreating(modelBuilder);
+            modelBuilder.Entity<UserRole>().HasData(
+                new UserRole
+                {
+                    UserRoleId = 1,
+                    UserRoleName = "Admin"
+                }, new UserRole
+                {
+                    UserRoleId = 2,
+                    UserRoleName = "Trainer"
+                },
+                new UserRole
+                {
+                    UserRoleId = 3,
+                    UserRoleName = "Student"
+                });
         }
         public DbSet<AboutUs> AboutUs { get; set; }
         public DbSet<Advice> Advices { get; set; }

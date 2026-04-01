@@ -11,5 +11,6 @@ namespace Smbs.Domain.Entities
         public int AboutUsId { get; set; }
         public string AboutUsTitle { get; set; }
         public string AboutUsContent { get; set; }
+        public string AboutUsImage { get; set; }
     }
 }

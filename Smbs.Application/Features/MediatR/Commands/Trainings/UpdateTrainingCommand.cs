@@ -17,6 +17,7 @@ namespace Smbs.Application.Features.MediatR.Commands.Trainings
     {
         public int TrainingId { get; set; }
         public string TrainingTitle { get; set; }
+        public IFormFile TrainingImage { get; set; }
         public string TrainingDescription { get; set; }
         public string TrainingDuration { get; set; }
         public string TrainingGroupSize { get; set; }

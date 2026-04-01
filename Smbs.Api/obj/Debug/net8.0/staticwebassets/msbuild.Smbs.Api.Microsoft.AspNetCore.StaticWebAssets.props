@@ -1,0 +1,40 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\4e0502c5-43bf-4656-a381-fcc70342a86f.jpeg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Smbs.Api</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Smbs.Api</BasePath>
+      <RelativePath>uploads/4e0502c5-43bf-4656-a381-fcc70342a86f.jpeg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>yc14vxy5nd</Fingerprint>
+      <Integrity>4uJOMnA9Bn1BGmQ6EC6ea+t6Q9oaVOyuai7iGGlLtmE=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\4e0502c5-43bf-4656-a381-fcc70342a86f.jpeg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\8bfdbb90-c8cb-43f9-824b-a82fad956c76.jpeg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>Smbs.Api</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/Smbs.Api</BasePath>
+      <RelativePath>uploads/8bfdbb90-c8cb-43f9-824b-a82fad956c76.jpeg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>yc14vxy5nd</Fingerprint>
+      <Integrity>4uJOMnA9Bn1BGmQ6EC6ea+t6Q9oaVOyuai7iGGlLtmE=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\8bfdbb90-c8cb-43f9-824b-a82fad956c76.jpeg'))</OriginalItemSpec>
+    </StaticWebAsset>
+  </ItemGroup>
+</Project>

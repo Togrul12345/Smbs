@@ -26,7 +26,8 @@ namespace Smbs.Application.Features.MediatR.Handlers.Blogs
             return Result.Success(DomainSuccess<ResultBlogDto>.OK(new ResultBlogDto
             {
                 BlogTitle = blog.BlogTitle,
-                BlogDescription = blog.BlogDescription
+                BlogDescription = blog.BlogDescription,
+                BlogImage = blog.BlogImage,
             }, "Retrieved successfully"));
         }
     }

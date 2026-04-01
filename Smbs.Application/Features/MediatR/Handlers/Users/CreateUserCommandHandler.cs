@@ -31,6 +31,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Users
            await repository.Create(user);
             return Result.Success(DomainSuccess<UserResult>.OK(new UserResult
             {
+                UserId = user.UserId,
                 UserUserName = request.UserUserName,
                 UserRoleId = request.UserRoleId,
                 UserLastName = request.UserLastName,

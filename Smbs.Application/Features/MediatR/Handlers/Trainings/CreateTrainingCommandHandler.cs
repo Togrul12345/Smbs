@@ -1,4 +1,5 @@
 ﻿using MediatR;
+using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Http;
 using Smbs.Application.Features.MediatR.Commands.Trainings;
 using Smbs.Application.Features.MediatR.Results.Trainings;
@@ -14,38 +15,79 @@ using System.Threading.Tasks;
 
 namespace Smbs.Application.Features.MediatR.Handlers.Trainings
 {
-    public class CreateTrainingCommandHandler(IRepository<Training> repository) : IRequestHandler<CreateTrainingCommand, IResult<DomainSuccess<TrainingResult>, DomainError>>
+
+    public class CreateTrainingCommandHandler
+    : IRequestHandler<CreateTrainingCommand, IResult<DomainSuccess<TrainingResult>, DomainError>>
     {
-        public async Task<IResult<DomainSuccess<TrainingResult>, DomainError>> Handle(CreateTrainingCommand request, CancellationToken cancellationToken)
+        private readonly IRepository<Training> _repository;
+        private readonly IWebHostEnvironment _env;
+
+        public CreateTrainingCommandHandler(IRepository<Training> repository, IWebHostEnvironment env)
         {
-            await repository.Create(new Training
+            _repository = repository;
+            _env = env;
+        }
+
+        public async Task<IResult<DomainSuccess<TrainingResult>, DomainError>> Handle(
+            CreateTrainingCommand request,
+            CancellationToken cancellationToken)
+        {
+            // 🔹 1. Image validation
+            if (request.TrainingImage == null || request.TrainingImage.Length == 0)
+                return Result.Fail<TrainingResult>(DomainError.BadRequest("Training image is required"));
+
+            // 🔹 2. Save image to wwwroot/uploads
+            var fileName = Guid.NewGuid() + Path.GetExtension(request.TrainingImage.FileName);
+            var uploadPath = Path.Combine(_env.WebRootPath, "uploads","trainings");
+
+            if (!Directory.Exists(uploadPath))
+                Directory.CreateDirectory(uploadPath);
+
+            var filePath = Path.Combine(uploadPath, fileName);
+
+            using (var stream = new FileStream(filePath, FileMode.Create))
             {
-                TrainingAbout = request.TrainingAbout,
-                TrainingAddress = request.TrainingAddress,
-                TrainingCoveredTopics = request.TrainingCoveredTopics,
+                await request.TrainingImage.CopyToAsync(stream, cancellationToken);
+            }
+
+            // 🔹 3. Create Training entity
+            var training = new Training
+            {
+                TrainingTitle = request.TrainingTitle,
                 TrainingDescription = request.TrainingDescription,
+                TrainingImage = fileName, // DB-də yalnız ad saxlanılır
                 TrainingDuration = request.TrainingDuration,
                 TrainingGroupSize = request.TrainingGroupSize,
                 TrainingLanguage = request.TrainingLanguage,
-                TrainingSchedule = request.TrainingSchedule,
-                TrainingTitle = request.TrainingTitle,
-                TrainingType = request.TrainingType,
-                TrainingWorkOpportunity = request.TrainingWorkOpportunity
-            });
-            return Result.Success(DomainSuccess<TrainingResult>.OK(new TrainingResult
-            {
                 TrainingAbout = request.TrainingAbout,
-                TrainingAddress = request.TrainingAddress,
                 TrainingCoveredTopics = request.TrainingCoveredTopics,
-                TrainingDescription = request.TrainingDescription,
-                TrainingDuration = request.TrainingDuration,
-                TrainingGroupSize = request.TrainingGroupSize,
-                TrainingLanguage = request.TrainingLanguage,
                 TrainingSchedule = request.TrainingSchedule,
-                TrainingTitle = request.TrainingTitle,
-                TrainingType = request.TrainingType,
-                TrainingWorkOpportunity = request.TrainingWorkOpportunity
-            }));
+                TrainingAddress = request.TrainingAddress,
+                TrainingWorkOpportunity = request.TrainingWorkOpportunity,
+                TrainingType = request.TrainingType
+            };
+
+            // 🔹 4. Save to DB
+            await _repository.Create(training);
+
+            // 🔹 5. Response DTO
+            var dto = new TrainingResult
+            {
+                TrainingTitle = training.TrainingTitle,
+                TrainingDescription = training.TrainingDescription,
+                TrainingImage = training.TrainingImage,
+                TrainingDuration = training.TrainingDuration,
+                TrainingGroupSize = training.TrainingGroupSize,
+                TrainingLanguage = training.TrainingLanguage,
+                TrainingAbout = training.TrainingAbout,
+                TrainingCoveredTopics = training.TrainingCoveredTopics,
+                TrainingSchedule = training.TrainingSchedule,
+                TrainingAddress = training.TrainingAddress,
+                TrainingWorkOpportunity = training.TrainingWorkOpportunity,
+                TrainingType = training.TrainingType
+            };
+
+            return Result.Success(DomainSuccess<TrainingResult>.Created(dto, "Training created"));
         }
     }
 }

@@ -160,3 +160,4 @@ C:\Users\Togrul\source\repos\Smbs\Smbs.Api\bin\Debug\net8.0\FluentValidation.dll
 C:\Users\Togrul\source\repos\Smbs\Smbs.Api\bin\Debug\net8.0\FluentValidation.AspNetCore.dll
 C:\Users\Togrul\source\repos\Smbs\Smbs.Api\bin\Debug\net8.0\FluentValidation.DependencyInjectionExtensions.dll
 C:\Users\Togrul\source\repos\Smbs\Smbs.Api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Togrul\source\repos\Smbs\Smbs.Api\bin\Debug\net8.0\Smbs.Api.staticwebassets.runtime.json

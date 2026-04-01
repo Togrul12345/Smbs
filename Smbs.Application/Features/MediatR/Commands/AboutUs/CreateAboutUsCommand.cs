@@ -1,5 +1,6 @@
 ﻿using FluentValidation;
 using MediatR;
+using Microsoft.AspNetCore.Http;
 using Smbs.Application.Features.MediatR.Results.AboutUs;
 using Smbs.Domain;
 using Smbs.Domain.Results;
@@ -15,6 +16,7 @@ namespace Smbs.Application.Features.MediatR.Commands.AboutUs
     {
         public string Title { get; set; }
         public string Content { get; set; }
+        public IFormFile Image { get; set; }
     }
     public class CreateAboutUsCommandValidator : AbstractValidator<CreateAboutUsCommand>
     {

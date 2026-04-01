@@ -1,38 +1,53 @@
 ﻿using MediatR;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using Smbs.Domain;
+using Smbs.Domain.Results;
 
 namespace Smbs.Api.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize(Roles = "Admin")]
     public class BlogsController(IMediator mediator) : ControllerBase
     {
         [HttpGet]
+        [AllowAnonymous]
+        [ProducesResponseType(typeof(IResult<DomainSuccess<List<Smbs.Application.Features.MediatR.Results.Blogs.ResultBlogDto>>, DomainError>), 200)]
         public async Task<IActionResult> GetAll()
         {
             var value = await mediator.Send(new Smbs.Application.Features.MediatR.Queries.Blogs.GetAllBlogsQuery());
             return Ok(value);
         }
         [HttpGet("{id}")]
+        [AllowAnonymous]
+        [ProducesResponseType(typeof(IResult<DomainSuccess<Smbs.Application.Features.MediatR.Results.Blogs.ResultBlogDto>, DomainError>), 200)]
         public async Task<IActionResult> GetById(int id)
         {
             var value = await mediator.Send(new Smbs.Application.Features.MediatR.Queries.Blogs.GetByIdBlogQuery { Id = id });
             return Ok(value);
         }
         [HttpPost]
-        public async Task<IActionResult> Create(Smbs.Application.Features.MediatR.Commands.Blogs.CreateBlogCommand command)
+        [Consumes("multipart/form-data")]
+        [ProducesResponseType(typeof(IResult<DomainSuccess<Smbs.Application.Features.MediatR.Results.Blogs.ResultBlogDto>, DomainError>), 200)]
+        [ProducesResponseType(typeof(ValidationProblemDetails), 400)]
+        public async Task<IActionResult> Create([FromForm]Smbs.Application.Features.MediatR.Commands.Blogs.CreateBlogCommand command)
         {
             var value = await mediator.Send(command);
             return Ok(value);
         }
         [HttpPut]
-        public async Task<IActionResult> Update(Smbs.Application.Features.MediatR.Commands.Blogs.UpdateBlogCommand command)
+        [Consumes("multipart/form-data")]
+        [ProducesResponseType(typeof(IResult<DomainSuccess<Smbs.Application.Features.MediatR.Results.Blogs.ResultBlogDto>, DomainError>), 200)]
+        [ProducesResponseType(typeof(ValidationProblemDetails), 400)]
+        public async Task<IActionResult> Update([FromForm]Smbs.Application.Features.MediatR.Commands.Blogs.UpdateBlogCommand command)
         {
             var value = await mediator.Send(command);
             return Ok(value);
         }
         [HttpDelete("{id}")]
+        [ProducesResponseType(typeof(IResult<DomainSuccess<int>, DomainError>), 200)]
         public async Task<IActionResult> Delete(int id)
         {
             var value = await mediator.Send(new Smbs.Application.Features.MediatR.Commands.Blogs.DeleteBlogCommand { Id = id });

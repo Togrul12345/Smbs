@@ -14,6 +14,7 @@ namespace Smbs.Application.Features.MediatR.Results.Trainings
         public string TrainingDuration { get; set; }
         public string TrainingGroupSize { get; set; }
         public string TrainingLanguage { get; set; }
+        public string TrainingImage { get; set; }
         public string TrainingAbout { get; set; }
         public string TrainingCoveredTopics { get; set; }
         public string TrainingSchedule { get; set; }

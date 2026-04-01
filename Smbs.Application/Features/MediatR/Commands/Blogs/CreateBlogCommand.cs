@@ -16,6 +16,7 @@ namespace Smbs.Application.Features.MediatR.Commands.Blogs
     {
         public string BlogTitle { get; set; }
         public string BlogDescription { get; set; }
+        public IFormFile BlogImage { get; set; }
     }
     public class CreateBlogCommandValidator:AbstractValidator<CreateBlogCommand>
     {
@@ -26,6 +27,8 @@ namespace Smbs.Application.Features.MediatR.Commands.Blogs
                 .MaximumLength(100).WithMessage("Blog title must not exceed 100 characters.");
             RuleFor(x => x.BlogDescription).NotEmpty().WithMessage("Blog description is required.")
                 .MaximumLength(500).WithMessage("Blog description must not exceed 500 characters.");
+           
+
         }
     }
 }

@@ -1,4 +1,5 @@
 ﻿using MediatR;
+using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Http;
 using Smbs.Application.Features.MediatR.Commands.Blogs;
 using Smbs.Application.Features.MediatR.Results.Blogs;
@@ -14,20 +15,61 @@ using System.Threading.Tasks;
 
 namespace Smbs.Application.Features.MediatR.Handlers.Blogs
 {
-    public class CreateBlogCommandHandler(IRepository<Blog> repository) : IRequestHandler<CreateBlogCommand, IResult<DomainSuccess<ResultBlogDto>, DomainError>>
+    public class CreateBlogCommandHandler : IRequestHandler<CreateBlogCommand, IResult<DomainSuccess<ResultBlogDto>, DomainError>>
     {
-        public async Task<IResult<DomainSuccess<ResultBlogDto>, DomainError>> Handle(CreateBlogCommand request, CancellationToken cancellationToken)
+        private readonly IRepository<Blog> _repository;
+        private readonly IWebHostEnvironment _env;
+
+        public CreateBlogCommandHandler(IRepository<Blog> repository, IWebHostEnvironment env)
         {
-           await repository.Create(new Blog
+            _repository = repository;
+            _env = env;
+        }
+
+        public async Task<IResult<DomainSuccess<ResultBlogDto>, DomainError>> Handle(
+            CreateBlogCommand request,
+            CancellationToken cancellationToken)
+        {
+            // 🔴 1. Validation (basic)
+            if (request.BlogImage == null || request.BlogImage.Length == 0)
+                return Result.Fail<ResultBlogDto>(DomainError.BadRequest("BlogImage required"));
+
+            // 🔴 2. Fayl adı yarat
+            var fileName = Guid.NewGuid() + Path.GetExtension(request.BlogImage.FileName);
+
+            // 🔴 3. Path qur
+            var uploadPath = Path.Combine(_env.WebRootPath, "uploads","blogs");
+
+            if (!Directory.Exists(uploadPath))
+                Directory.CreateDirectory(uploadPath);
+
+            var filePath = Path.Combine(uploadPath, fileName);
+
+            // 🔴 4. File save et
+            using (var stream = new FileStream(filePath, FileMode.Create))
+            {
+                await request.BlogImage.CopyToAsync(stream, cancellationToken);
+            }
+
+            // 🔴 5. DB entity yarat
+            var blog = new Blog
             {
                 BlogTitle = request.BlogTitle,
-                BlogDescription = request.BlogDescription
-            });
-            return Result.Success(DomainSuccess<ResultBlogDto>.Created(new ResultBlogDto
+                BlogDescription = request.BlogDescription,
+                BlogImage = fileName // DB-də yalnız ad saxlanılır
+            };
+
+            await _repository.Create(blog);
+
+            // 🔴 6. Response DTO
+            var dto = new ResultBlogDto
             {
-                BlogTitle = request.BlogTitle,
-                BlogDescription = request.BlogDescription
-            }, "Created successfully"));
+                BlogTitle = blog.BlogTitle,
+                BlogDescription = blog.BlogDescription,
+                 BlogImage= fileName
+            };
+
+            return Result.Success(DomainSuccess<ResultBlogDto>.Created(dto, "Blog created"));
         }
     }
 }

@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\wwwroot\\uploads\\4e0502c5-43bf-4656-a381-fcc70342a86f.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\4e0502c5-43bf-4656-a381-fcc70342a86f.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\wwwroot\\uploads\\8bfdbb90-c8cb-43f9-824b-a82fad956c76.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\8bfdbb90-c8cb-43f9-824b-a82fad956c76.jpeg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Smbs.Api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Smbs.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Smbs.Api.props",
+      "PackagePath": "build\\Smbs.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Smbs.Api.props",
+      "PackagePath": "buildMultiTargeting\\Smbs.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Smbs.Api.props",
+      "PackagePath": "buildTransitive\\Smbs.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

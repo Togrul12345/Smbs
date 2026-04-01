@@ -18,6 +18,7 @@ namespace Smbs.Application.Features.MediatR.Commands.LandingPages
         public string LandingPageTitle { get; set; }
         public string LandingPageDescription { get; set; }
         public string LandingPageButton { get; set; }
+        public IFormFile LandingPageImage { get; set; }
     }
     public class UpdateLandingPageCommandValidator:AbstractValidator<UpdateLandingPageCommand>
     {
