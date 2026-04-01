@@ -12,14 +12,14 @@ namespace Smbs.Api.Controllers
     [ApiController]
     [Authorize(Roles = "Admin")]
     public class UserRolesController(IMediator mediator) : ControllerBase
-    {
+    {    //user role yaratmaq ucun endpoint
         [HttpPost]
         [ProducesResponseType(typeof(IResult<DomainSuccess<Smbs.Application.Features.MediatR.Results.Roles.UserRoleResult>, DomainError>), 200)]
         [ProducesResponseType(typeof(ValidationProblemDetails), 400)]
         public async Task<IActionResult> Create(CreateUserRoleCommand command)
         {
             var result = await mediator.Send(command);
-           return Ok(result);
+            return Ok(result);
         }
     }
 }

@@ -15,7 +15,7 @@ namespace Smbs.Api.Controllers
         {
             _service = service;
         }
-
+        //verilmis login request modeline gore access token almaq ucun yazilmis endpoint
         [HttpPost("GetAccessToken")]
         public async Task<ActionResult<LoginResponseModel>> Login(LoginRequestModel model)
         {
@@ -26,6 +26,7 @@ namespace Smbs.Api.Controllers
             }
             return result;
         }
+        //access tokeni yenilemek ucun yazilmis endpoint
         [HttpPost("RefreshAccessToken")]
         public async Task<ActionResult<LoginResponseModel>> Refresh(RefreshRequestModel model)
         {

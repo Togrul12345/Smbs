@@ -13,7 +13,7 @@ namespace Smbs.Api.Controllers
     [ApiController]
     
     public class UsersController(IMediator mediator) : ControllerBase
-    {
+    {    //user yaratmaq ucun endpoint
         [HttpPost]
         [ProducesResponseType(typeof(IResult<DomainSuccess<Smbs.Application.Features.MediatR.Results.Users.UserResult>, DomainError>), 200)]
         [ProducesResponseType(typeof(ValidationProblemDetails), 400)]
@@ -22,6 +22,7 @@ namespace Smbs.Api.Controllers
             var result = await mediator.Send(command);
             return Ok(result);
         }
+        //userName-e gore useri getirmek ucun endpoint
         [HttpGet]
         [ProducesResponseType(typeof(IResult<DomainSuccess<List<Smbs.Application.Features.MediatR.Results.Users.UserResult>>, DomainError>), 200)]
         public async Task<IActionResult> GetByUserName(string userName)
