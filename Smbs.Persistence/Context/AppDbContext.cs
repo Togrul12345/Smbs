@@ -40,7 +40,7 @@ namespace Smbs.Persistence.Context
         public DbSet<Blog> Blogs { get; set; }
         public DbSet<Contact> Contacts { get; set; }
         public DbSet<HeroSection> HeroSections { get; set; }
-   
+        public DbSet<Certificate> Certificates { get; set; }
         public DbSet<LandingPage> LandingPages { get; set; }
         public DbSet<Message> Messages { get; set; }
         public DbSet<MissionAndVision> MissionAndVisions { get; set; }

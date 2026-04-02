@@ -13,7 +13,7 @@ using System.Threading.Tasks;
 
 namespace Smbs.Application.Features.MediatR.Commands.Certificates
 {
-    public class UpdateCertificateCommand : IRequest<IResult<DomainSuccess<CertificateResult>, DomainError>>
+    public class UpdateCertificateCommand : IRequest<IResult<DomainSuccess<UpdateCertificateResult>, DomainError>>
     {
         public int CertificateId { get; set; }
         public User CertificateUser { get; set; }

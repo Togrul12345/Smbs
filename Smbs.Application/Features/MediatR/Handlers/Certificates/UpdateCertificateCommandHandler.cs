@@ -15,14 +15,14 @@ using System.Threading.Tasks;
 
 namespace Smbs.Application.Features.MediatR.Handlers.Certificates
 {
-    public class UpdateCertificateCommandHandler(IRepository<Certificate> repository) : IRequestHandler<UpdateCertificateCommand, IResult<DomainSuccess<CertificateResult>, DomainError>>
+    public class UpdateCertificateCommandHandler(IRepository<Certificate> repository) : IRequestHandler<UpdateCertificateCommand, IResult<DomainSuccess<UpdateCertificateResult>, DomainError>>
     {
-        public async Task<IResult<DomainSuccess<CertificateResult>, DomainError>> Handle(UpdateCertificateCommand request, CancellationToken cancellationToken)
+        public async Task<IResult<DomainSuccess<UpdateCertificateResult>, DomainError>> Handle(UpdateCertificateCommand request, CancellationToken cancellationToken)
         {
             var result = await repository.GetById(request.CertificateId);
             if (result == null)
             {
-                return Result.Fail<CertificateResult>(DomainError.NotFound("Cant be found"));
+                return Result.Fail<UpdateCertificateResult>(DomainError.NotFound("Cant be found"));
             }
             else
             {
@@ -32,9 +32,9 @@ namespace Smbs.Application.Features.MediatR.Handlers.Certificates
                 result.CertificateNumber = request.CertificateNumber;
                 result.CertificateUserId = request.CertificateUserId;
                 result.CertificateTypeOfCertificate = request.TypeOfCertificate;
-                result.CertificateUserId = request.CertificateUserId;
+                
                 await repository.Update(result);
-                return Result.Success(DomainSuccess<CertificateResult>.OK(new CertificateResult
+                return Result.Success(DomainSuccess<UpdateCertificateResult>.OK(new UpdateCertificateResult
                 {
                     CertificateNumber = result.CertificateNumber,
                     Training = result.CertificateTraining,
@@ -43,7 +43,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Certificates
                     TrainingDate = result.CertificateTrainingDate,
                     TypeOfCertificate = result.CertificateTypeOfCertificate,
 
-                   UserName = result.CertificateUser.UserUserName
+                  
 
                 }, "Updated successfully"));
             }

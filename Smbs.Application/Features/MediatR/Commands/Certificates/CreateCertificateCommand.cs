@@ -13,9 +13,9 @@ using System.Threading.Tasks;
 
 namespace Smbs.Application.Features.MediatR.Commands.Certificates
 {
-    public class CreateCertificateCommand:IRequest<IResult<DomainSuccess<CertificateResult>,DomainError>>
+    public class CreateCertificateCommand:IRequest<IResult<DomainSuccess<CreateCertificateResult>,DomainError>>
     {
-        public User CertificateUser { get; set; }
+       
         public int CertificateUserId { get; set; }
         public string CertificateNumber { get; set; }
         public string TypeOfCertificate { get; set; }

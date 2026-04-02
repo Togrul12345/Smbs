@@ -4977,9 +4977,6 @@
       "CreateCertificateCommand": {
         "type": "object",
         "properties": {
-          "certificateUser": {
-            "$ref": "#/components/schemas/User"
-          },
           "certificateUserId": {
             "type": "integer",
             "format": "int32"

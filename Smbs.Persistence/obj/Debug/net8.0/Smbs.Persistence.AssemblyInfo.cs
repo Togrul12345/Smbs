@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Smbs.Persistence")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cd014c66111ac4d41e89d43cc28a03e601840633")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e17746cdcf848ec949a97aeac1855511bf45b7f5")]
 [assembly: System.Reflection.AssemblyProductAttribute("Smbs.Persistence")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Smbs.Persistence")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

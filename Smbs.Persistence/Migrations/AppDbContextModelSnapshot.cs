@@ -158,6 +158,44 @@ namespace Smbs.Persistence.Migrations
                     b.ToTable("BlogModule");
                 });
 
+            modelBuilder.Entity("Smbs.Domain.Entities.Certificate", b =>
+                {
+                    b.Property<int>("CertificateId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("CertificateId"));
+
+                    b.Property<string>("CertificateGivingTime")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("CertificateNumber")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("CertificateTraining")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("CertificateTrainingDate")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("CertificateTypeOfCertificate")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("CertificateUserId")
+                        .HasColumnType("int");
+
+                    b.HasKey("CertificateId");
+
+                    b.HasIndex("CertificateUserId");
+
+                    b.ToTable("Certificates");
+                });
+
             modelBuilder.Entity("Smbs.Domain.Entities.Contact", b =>
                 {
                     b.Property<int>("ContactId")
@@ -562,6 +600,17 @@ namespace Smbs.Persistence.Migrations
                         .IsRequired();
 
                     b.Navigation("BlogModuleBlog");
+                });
+
+            modelBuilder.Entity("Smbs.Domain.Entities.Certificate", b =>
+                {
+                    b.HasOne("Smbs.Domain.Entities.User", "CertificateUser")
+                        .WithMany()
+                        .HasForeignKey("CertificateUserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("CertificateUser");
                 });
 
             modelBuilder.Entity("Smbs.Domain.Entities.User", b =>

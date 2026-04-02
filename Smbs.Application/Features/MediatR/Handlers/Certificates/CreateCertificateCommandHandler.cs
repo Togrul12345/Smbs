@@ -14,14 +14,14 @@ using System.Threading.Tasks;
 
 namespace Smbs.Application.Features.MediatR.Handlers.Certificates
 {
-    public class CreateCertificateCommandHandler(IRepository<Certificate> repository) : IRequestHandler<CreateCertificateCommand, IResult<DomainSuccess<CertificateResult>, DomainError>>
+    public class CreateCertificateCommandHandler(IRepository<Certificate> repository) : IRequestHandler<CreateCertificateCommand, IResult<DomainSuccess<CreateCertificateResult>, DomainError>>
     {
-        public async Task<IResult<DomainSuccess<CertificateResult>, DomainError>> Handle(CreateCertificateCommand request, CancellationToken cancellationToken)
+        public async Task<IResult<DomainSuccess<CreateCertificateResult>, DomainError>> Handle(CreateCertificateCommand request, CancellationToken cancellationToken)
         {
            await repository.Create(new Certificate
             {
                 CertificateNumber = request.CertificateNumber,
-                CertificateUser = request.CertificateUser,
+             
                 CertificateUserId = request.CertificateUserId,
                CertificateGivingTime = request.GivingTime,
                CertificateTrainingDate = request.TrainingDate,
@@ -30,10 +30,9 @@ namespace Smbs.Application.Features.MediatR.Handlers.Certificates
                 
 
             });
-            return Result.Success(DomainSuccess<CertificateResult>.OK(new CertificateResult
+            return Result.Success(DomainSuccess<CreateCertificateResult>.OK(new CreateCertificateResult
             {
                 CertificateNumber = request.CertificateNumber,
-                UserName = request.CertificateUser.UserUserName,
                 CertificateUserId = request.CertificateUserId,
                 GivingTime = request.GivingTime,
                 TrainingDate = request.TrainingDate,
