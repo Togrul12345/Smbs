@@ -895,6 +895,9 @@
                   "BlogDescription": {
                     "type": "string"
                   },
+                  "Result": {
+                    "type": "string"
+                  },
                   "BlogImage": {
                     "type": "string",
                     "format": "binary"
@@ -906,6 +909,9 @@
                   "style": "form"
                 },
                 "BlogDescription": {
+                  "style": "form"
+                },
+                "Result": {
                   "style": "form"
                 },
                 "BlogImage": {
@@ -981,6 +987,9 @@
                   "BlogImage": {
                     "type": "string",
                     "format": "binary"
+                  },
+                  "Result": {
+                    "type": "string"
                   }
                 }
               },
@@ -995,6 +1004,9 @@
                   "style": "form"
                 },
                 "BlogImage": {
+                  "style": "form"
+                },
+                "Result": {
                   "style": "form"
                 }
               }
@@ -1093,246 +1105,6 @@
             "name": "id",
             "in": "path",
             "required": true,
-            "schema": {
-              "type": "integer",
-              "format": "int32"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/Int32DomainSuccessDomainErrorIResult"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Int32DomainSuccessDomainErrorIResult"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Int32DomainSuccessDomainErrorIResult"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "/api/Certificates/GetAll": {
-      "get": {
-        "tags": [
-          "Certificates"
-        ],
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/CertificateResultListDomainSuccessDomainErrorIResult"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/CertificateResultListDomainSuccessDomainErrorIResult"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/CertificateResultListDomainSuccessDomainErrorIResult"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "/api/Certificates/GetById{id}": {
-      "get": {
-        "tags": [
-          "Certificates"
-        ],
-        "parameters": [
-          {
-            "name": "id",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "integer",
-              "format": "int32"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/CertificateResultDomainSuccessDomainErrorIResult"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/CertificateResultDomainSuccessDomainErrorIResult"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/CertificateResultDomainSuccessDomainErrorIResult"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "/api/Certificates": {
-      "post": {
-        "tags": [
-          "Certificates"
-        ],
-        "requestBody": {
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/CreateCertificateCommand"
-              }
-            },
-            "text/json": {
-              "schema": {
-                "$ref": "#/components/schemas/CreateCertificateCommand"
-              }
-            },
-            "application/*+json": {
-              "schema": {
-                "$ref": "#/components/schemas/CreateCertificateCommand"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/CertificateResultDomainSuccessDomainErrorIResult"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/CertificateResultDomainSuccessDomainErrorIResult"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/CertificateResultDomainSuccessDomainErrorIResult"
-                }
-              }
-            }
-          },
-          "400": {
-            "description": "Bad Request",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/ValidationProblemDetails"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ValidationProblemDetails"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ValidationProblemDetails"
-                }
-              }
-            }
-          }
-        }
-      },
-      "put": {
-        "tags": [
-          "Certificates"
-        ],
-        "requestBody": {
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/UpdateCertificateCommand"
-              }
-            },
-            "text/json": {
-              "schema": {
-                "$ref": "#/components/schemas/UpdateCertificateCommand"
-              }
-            },
-            "application/*+json": {
-              "schema": {
-                "$ref": "#/components/schemas/UpdateCertificateCommand"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "OK",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/CertificateResultDomainSuccessDomainErrorIResult"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/CertificateResultDomainSuccessDomainErrorIResult"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/CertificateResultDomainSuccessDomainErrorIResult"
-                }
-              }
-            }
-          },
-          "400": {
-            "description": "Bad Request",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "$ref": "#/components/schemas/ValidationProblemDetails"
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ValidationProblemDetails"
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ValidationProblemDetails"
-                }
-              }
-            }
-          }
-        }
-      },
-      "delete": {
-        "tags": [
-          "Certificates"
-        ],
-        "parameters": [
-          {
-            "name": "id",
-            "in": "query",
             "schema": {
               "type": "integer",
               "format": "int32"
@@ -3586,17 +3358,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/CreateUserCommand"
+                "$ref": "#/components/schemas/CreateStudentCommand"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/CreateUserCommand"
+                "$ref": "#/components/schemas/CreateStudentCommand"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/CreateUserCommand"
+                "$ref": "#/components/schemas/CreateStudentCommand"
               }
             }
           }
@@ -3902,51 +3674,39 @@
               "schema": {
                 "type": "object",
                 "properties": {
-                  "UserId": {
+                  "TrainerId": {
                     "type": "integer",
                     "format": "int32"
                   },
-                  "UserUserName": {
+                  "TrainerNameAndSurname": {
                     "type": "string"
                   },
-                  "UserFirstName": {
+                  "TrainerDescription": {
                     "type": "string"
                   },
-                  "UserLastName": {
+                  "TrainerTrainingVideoUrl": {
                     "type": "string"
                   },
-                  "UserImage": {
+                  "TrainerImgUrl": {
                     "type": "string",
                     "format": "binary"
-                  },
-                  "UserEmail": {
-                    "type": "string"
-                  },
-                  "UserPasswordHash": {
-                    "type": "string"
                   }
                 }
               },
               "encoding": {
-                "UserId": {
+                "TrainerId": {
                   "style": "form"
                 },
-                "UserUserName": {
+                "TrainerNameAndSurname": {
                   "style": "form"
                 },
-                "UserFirstName": {
+                "TrainerDescription": {
                   "style": "form"
                 },
-                "UserLastName": {
+                "TrainerTrainingVideoUrl": {
                   "style": "form"
                 },
-                "UserImage": {
-                  "style": "form"
-                },
-                "UserEmail": {
-                  "style": "form"
-                },
-                "UserPasswordHash": {
+                "TrainerImgUrl": {
                   "style": "form"
                 }
               }
@@ -4002,21 +3762,45 @@
         "tags": [
           "Trainers"
         ],
+        "parameters": [
+          {
+            "name": "TrainerNameAndSurname",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "TrainerDescription",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "TrainerTrainingVideoUrl",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
         "requestBody": {
           "content": {
-            "application/json": {
+            "multipart/form-data": {
               "schema": {
-                "$ref": "#/components/schemas/CreateTrainerCommand"
-              }
-            },
-            "text/json": {
-              "schema": {
-                "$ref": "#/components/schemas/CreateTrainerCommand"
-              }
-            },
-            "application/*+json": {
-              "schema": {
-                "$ref": "#/components/schemas/CreateTrainerCommand"
+                "type": "object",
+                "properties": {
+                  "TrainerImgUrl": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "TrainerImgUrl": {
+                  "style": "form"
+                }
               }
             }
           }
@@ -4219,8 +4003,12 @@
                   "TrainingWorkOpportunity": {
                     "type": "string"
                   },
-                  "TrainingType": {
-                    "$ref": "#/components/schemas/TrainingType"
+                  "TrainingFormat": {
+                    "type": "string"
+                  },
+                  "TrainingPrice": {
+                    "type": "integer",
+                    "format": "int32"
                   }
                 }
               },
@@ -4258,7 +4046,10 @@
                 "TrainingWorkOpportunity": {
                   "style": "form"
                 },
-                "TrainingType": {
+                "TrainingFormat": {
+                  "style": "form"
+                },
+                "TrainingPrice": {
                   "style": "form"
                 }
               }
@@ -4358,8 +4149,12 @@
                   "TrainingWorkOpportunity": {
                     "type": "string"
                   },
-                  "TrainingType": {
-                    "$ref": "#/components/schemas/TrainingType"
+                  "TrainingFormat": {
+                    "type": "string"
+                  },
+                  "TrainingPrice": {
+                    "type": "integer",
+                    "format": "int32"
                   }
                 }
               },
@@ -4400,7 +4195,10 @@
                 "TrainingWorkOpportunity": {
                   "style": "form"
                 },
-                "TrainingType": {
+                "TrainingFormat": {
+                  "style": "form"
+                },
+                "TrainingPrice": {
                   "style": "form"
                 }
               }
@@ -4666,106 +4464,56 @@
   },
   "components": {
     "schemas": {
-      "CertificateResult": {
+      "Blog": {
         "type": "object",
         "properties": {
-          "userName": {
-            "type": "string",
-            "nullable": true
-          },
-          "certificateUserId": {
+          "blogId": {
             "type": "integer",
             "format": "int32"
           },
-          "certificateNumber": {
+          "blogTitle": {
             "type": "string",
             "nullable": true
           },
-          "typeOfCertificate": {
+          "blogDescription": {
             "type": "string",
             "nullable": true
           },
-          "training": {
+          "blogImage": {
             "type": "string",
             "nullable": true
           },
-          "trainingDate": {
+          "blogResult": {
             "type": "string",
             "nullable": true
           },
-          "givingTime": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
-      "CertificateResultDomainSuccess": {
-        "type": "object",
-        "properties": {
-          "statusCode": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "message": {
-            "type": "string",
-            "nullable": true
-          },
-          "responseValue": {
-            "$ref": "#/components/schemas/CertificateResult"
-          }
-        },
-        "additionalProperties": false
-      },
-      "CertificateResultDomainSuccessDomainErrorIResult": {
-        "type": "object",
-        "properties": {
-          "isSuccess": {
-            "type": "boolean",
-            "readOnly": true
-          },
-          "success": {
-            "$ref": "#/components/schemas/CertificateResultDomainSuccess"
-          },
-          "error": {
-            "$ref": "#/components/schemas/DomainError"
-          }
-        },
-        "additionalProperties": false
-      },
-      "CertificateResultListDomainSuccess": {
-        "type": "object",
-        "properties": {
-          "statusCode": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "message": {
-            "type": "string",
-            "nullable": true
-          },
-          "responseValue": {
+          "blogModules": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/CertificateResult"
+              "$ref": "#/components/schemas/BlogModule"
             },
             "nullable": true
           }
         },
         "additionalProperties": false
       },
-      "CertificateResultListDomainSuccessDomainErrorIResult": {
+      "BlogModule": {
         "type": "object",
         "properties": {
-          "isSuccess": {
-            "type": "boolean",
-            "readOnly": true
+          "blogModuleId": {
+            "type": "integer",
+            "format": "int32"
           },
-          "success": {
-            "$ref": "#/components/schemas/CertificateResultListDomainSuccess"
+          "blogModuleContent": {
+            "type": "string",
+            "nullable": true
           },
-          "error": {
-            "$ref": "#/components/schemas/DomainError"
+          "blogModuleBlogId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "blogModuleBlog": {
+            "$ref": "#/components/schemas/Blog"
           }
         },
         "additionalProperties": false
@@ -4974,36 +4722,6 @@
         },
         "additionalProperties": false
       },
-      "CreateCertificateCommand": {
-        "type": "object",
-        "properties": {
-          "certificateUserId": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "certificateNumber": {
-            "type": "string",
-            "nullable": true
-          },
-          "typeOfCertificate": {
-            "type": "string",
-            "nullable": true
-          },
-          "training": {
-            "type": "string",
-            "nullable": true
-          },
-          "trainingDate": {
-            "type": "string",
-            "nullable": true
-          },
-          "givingTime": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
       "CreateContactCommand": {
         "type": "object",
         "properties": {
@@ -5156,26 +4874,30 @@
         },
         "additionalProperties": false
       },
-      "CreateTrainerCommand": {
+      "CreateStudentCommand": {
         "type": "object",
         "properties": {
-          "userUserName": {
+          "studentNameAndSurname": {
             "type": "string",
             "nullable": true
           },
-          "userFirstName": {
+          "studentCertificateNumber": {
             "type": "string",
             "nullable": true
           },
-          "userLastName": {
+          "studentCertificateType": {
             "type": "string",
             "nullable": true
           },
-          "userEmail": {
+          "studentCertificateTraining": {
             "type": "string",
             "nullable": true
           },
-          "userPassword": {
+          "studentTrainingTime": {
+            "type": "string",
+            "nullable": true
+          },
+          "studentCertificateGivingTime": {
             "type": "string",
             "nullable": true
           }
@@ -6111,8 +5833,19 @@
             "type": "string",
             "nullable": true
           },
+          "result": {
+            "type": "string",
+            "nullable": true
+          },
           "blogImage": {
             "type": "string",
+            "nullable": true
+          },
+          "blogModules": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/BlogModule"
+            },
             "nullable": true
           }
         },
@@ -6535,23 +6268,27 @@
       "StudentResult": {
         "type": "object",
         "properties": {
-          "userUserName": {
+          "studentNameAndSurname": {
             "type": "string",
             "nullable": true
           },
-          "userFirstName": {
+          "studentCertificateNumber": {
             "type": "string",
             "nullable": true
           },
-          "userLastName": {
+          "studentCertificateType": {
             "type": "string",
             "nullable": true
           },
-          "userEmail": {
+          "studentCertificateTraining": {
             "type": "string",
             "nullable": true
           },
-          "userPasswordHash": {
+          "studentTrainingTime": {
+            "type": "string",
+            "nullable": true
+          },
+          "studentCertificateGivingTime": {
             "type": "string",
             "nullable": true
           }
@@ -6675,8 +6412,13 @@
             "type": "string",
             "nullable": true
           },
-          "trainingType": {
-            "$ref": "#/components/schemas/TrainingType"
+          "trainingFormat": {
+            "type": "string",
+            "nullable": true
+          },
+          "trainingPrice": {
+            "type": "integer",
+            "format": "int32"
           }
         },
         "additionalProperties": false
@@ -6937,43 +6679,6 @@
         },
         "additionalProperties": false
       },
-      "UpdateCertificateCommand": {
-        "type": "object",
-        "properties": {
-          "certificateId": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "certificateUser": {
-            "$ref": "#/components/schemas/User"
-          },
-          "certificateUserId": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "certificateNumber": {
-            "type": "string",
-            "nullable": true
-          },
-          "typeOfCertificate": {
-            "type": "string",
-            "nullable": true
-          },
-          "training": {
-            "type": "string",
-            "nullable": true
-          },
-          "trainingDate": {
-            "type": "string",
-            "nullable": true
-          },
-          "givingTime": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
       "UpdateContactCommand": {
         "type": "object",
         "properties": {
@@ -7161,70 +6866,33 @@
       "UpdateStudentCommand": {
         "type": "object",
         "properties": {
-          "userId": {
+          "studentId": {
             "type": "integer",
             "format": "int32"
           },
-          "userUserName": {
+          "studentNameAndSurname": {
             "type": "string",
             "nullable": true
           },
-          "userFirstName": {
+          "studentCertificateNumber": {
             "type": "string",
             "nullable": true
           },
-          "userLastName": {
+          "studentCertificateType": {
             "type": "string",
             "nullable": true
           },
-          "userEmail": {
+          "studentCertificateTraining": {
             "type": "string",
             "nullable": true
           },
-          "userPasswordHash": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
-      "User": {
-        "type": "object",
-        "properties": {
-          "userId": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "userUserName": {
+          "studentTrainingTime": {
             "type": "string",
             "nullable": true
           },
-          "userFirstName": {
+          "studentCertificateGivingTime": {
             "type": "string",
             "nullable": true
-          },
-          "userLastName": {
-            "type": "string",
-            "nullable": true
-          },
-          "userImage": {
-            "type": "string",
-            "nullable": true
-          },
-          "userEmail": {
-            "type": "string",
-            "nullable": true
-          },
-          "userPasswordHash": {
-            "type": "string",
-            "nullable": true
-          },
-          "userRole": {
-            "$ref": "#/components/schemas/UserRole"
-          },
-          "userRoleId": {
-            "type": "integer",
-            "format": "int32"
           }
         },
         "additionalProperties": false
@@ -7333,20 +7001,6 @@
           },
           "error": {
             "$ref": "#/components/schemas/DomainError"
-          }
-        },
-        "additionalProperties": false
-      },
-      "UserRole": {
-        "type": "object",
-        "properties": {
-          "userRoleId": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "userRoleName": {
-            "type": "string",
-            "nullable": true
           }
         },
         "additionalProperties": false

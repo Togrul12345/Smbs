@@ -1,4 +1,5 @@
 ﻿using MediatR;
+using Smbs.Application.Features.MediatR.Results.Trainers;
 using Smbs.Application.Features.MediatR.Results.Users;
 using Smbs.Domain;
 using Smbs.Domain.Results;
@@ -10,7 +11,7 @@ using System.Threading.Tasks;
 
 namespace Smbs.Application.Features.MediatR.Queries.Trainers
 {
-    public class GetAllTrainersQuery:IRequest<IResult<DomainSuccess<List<UserResult>>, DomainError>>
+    public class GetAllTrainersQuery:IRequest<IResult<DomainSuccess<List<TrainerResult>>, DomainError>>
     {
     }
 }

@@ -21,6 +21,7 @@ namespace Smbs.Domain.Entities
         public string TrainingSchedule { get; set; }
         public string TrainingAddress { get; set; }
         public string TrainingWorkOpportunity { get; set; }
-        public TrainingType TrainingType { get; set; }
+        public string TrainingFormat { get; set; }
+        public int TrainingPrice { get; set; }
     }
 }

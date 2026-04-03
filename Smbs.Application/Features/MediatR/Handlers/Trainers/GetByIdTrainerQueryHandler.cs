@@ -1,6 +1,7 @@
 ﻿using MediatR;
 using Microsoft.AspNetCore.Http;
 using Smbs.Application.Features.MediatR.Queries.Trainers;
+using Smbs.Application.Features.MediatR.Results.Trainers;
 using Smbs.Application.Features.MediatR.Results.Users;
 using Smbs.Domain;
 using Smbs.Domain.Entities;
@@ -14,23 +15,23 @@ using System.Threading.Tasks;
 
 namespace Smbs.Application.Features.MediatR.Handlers.Trainers
 {
-    public class GetByIdTrainerQueryHandler(IRepository<User> repository) : IRequestHandler<GetByIdTrainerQuery, IResult<DomainSuccess<UserResult>, DomainError
+    public class GetByIdTrainerQueryHandler(IRepository<Trainer> repository) : IRequestHandler<GetByIdTrainerQuery, IResult<DomainSuccess<TrainerResult>, DomainError
         >>
     {
-        public async Task<IResult<DomainSuccess<UserResult>, DomainError>> Handle(GetByIdTrainerQuery request, CancellationToken cancellationToken)
+        public async Task<IResult<DomainSuccess<TrainerResult>, DomainError>> Handle(GetByIdTrainerQuery request, CancellationToken cancellationToken)
         {
             var value =await repository.GetById(request.Id);
             if (value == null)
             {
-                return Result.Fail<UserResult>(DomainError.NotFound("No trainer found with this id"));
+                return Result.Fail<TrainerResult>(DomainError.NotFound("No trainer found with this id"));
             }
-            return Result.Success(DomainSuccess<UserResult>.OK(new UserResult
+            return Result.Success(DomainSuccess<TrainerResult>.OK(new TrainerResult
             {
-                UserEmail = value.UserEmail,
-                UserFirstName = value.UserFirstName,
-                UserLastName = value.UserLastName,
-                UserPasswordHash = value.UserPasswordHash,
-                UserUserName = value.UserUserName
+                TrainerNameAndSurname = value.TrainerNameAndSurname,
+                TrainerDescription = value.TrainerDescription,
+                TrainerTrainingVideoUrl = value.TrainerTrainingVideoUrl,
+                TrainerTrainingPrograms = value.TrainerTrainingPrograms,
+                TrainerImgUrl = value.TrainerImgUrl
             }, "Trainer retrieved successfully"));
         }
     }

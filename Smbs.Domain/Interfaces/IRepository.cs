@@ -14,6 +14,7 @@ namespace Smbs.Domain.Interfaces
         Task Delete(T entity);
         Task<List<T>> GetAll();
         Task<T> GetById(int id);
-       
+        Task<List<T>> Where(Expression<Func<T, bool>> predicate);
+
     }
 }

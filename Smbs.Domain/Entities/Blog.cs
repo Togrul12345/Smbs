@@ -12,6 +12,7 @@ namespace Smbs.Domain.Entities
         public string BlogTitle { get; set; }
         public string BlogDescription { get; set; }
         public string BlogImage { get; set; }
+        public string BlogResult { get; set; }
         public List<BlogModule> BlogModules { get; set; }
     }
 }

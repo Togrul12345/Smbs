@@ -38,9 +38,10 @@ namespace Smbs.Persistence.Context
         public DbSet<Advice> Advices { get; set; }
         public DbSet<Applyment> Applyments { get; set; }
         public DbSet<Blog> Blogs { get; set; }
+        public DbSet<BlogModule> BlogModules { get; set; }
         public DbSet<Contact> Contacts { get; set; }
         public DbSet<HeroSection> HeroSections { get; set; }
-        public DbSet<Certificate> Certificates { get; set; }
+        public DbSet<Student> Certificates { get; set; }
         public DbSet<LandingPage> LandingPages { get; set; }
         public DbSet<Message> Messages { get; set; }
         public DbSet<MissionAndVision> MissionAndVisions { get; set; }
@@ -48,7 +49,8 @@ namespace Smbs.Persistence.Context
         public DbSet<ProgramDownloading> ProgramDownloadings { get; set; }
         public DbSet<Service> Services { get; set; }
         public DbSet<SocialMedia> SocialMedias { get; set; }
-
+        public DbSet<Trainer> Trainers { get; set; }
+        public DbSet<TrainingProgram> TrainingPrograms { get; set; }
         public DbSet<Training> Trainings { get; set; }
         public DbSet<User> Users { get; set; }
         public DbSet<RefreshToken> RefreshTokens { get; set; }

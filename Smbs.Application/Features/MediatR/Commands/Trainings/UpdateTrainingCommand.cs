@@ -27,7 +27,8 @@ namespace Smbs.Application.Features.MediatR.Commands.Trainings
         public string TrainingSchedule { get; set; }
         public string TrainingAddress { get; set; }
         public string TrainingWorkOpportunity { get; set; }
-        public TrainingType TrainingType { get; set; }
+        public string TrainingFormat { get; set; }
+        public int TrainingPrice { get; set; }
     }
     public class UpdateTrainingCommandValidator : AbstractValidator<UpdateTrainingCommand>
     {
@@ -63,8 +64,11 @@ namespace Smbs.Application.Features.MediatR.Commands.Trainings
             RuleFor(x => x.TrainingWorkOpportunity)
                 .NotEmpty().WithMessage("Training work opportunity is required.")
                 .MaximumLength(1000).WithMessage("Training work opportunity must not exceed 1000 characters.");
-            RuleFor(x => x.TrainingType)
-               .IsInEnum().WithMessage("Invalid training type.");
+            RuleFor(x => x.TrainingFormat).MaximumLength(50).WithMessage("Training format must not exceed 50 characters.");
+            RuleFor(x => x.TrainingPrice)
+               .GreaterThanOrEqualTo(0).WithMessage("Training price must be greater than or equal to 0.");
+
+
         }
     }
 }

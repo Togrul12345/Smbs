@@ -70,7 +70,8 @@ namespace Smbs.Application.Features.MediatR.Handlers.Trainings
             training.TrainingSchedule = request.TrainingSchedule;
             training.TrainingAddress = request.TrainingAddress;
             training.TrainingWorkOpportunity = request.TrainingWorkOpportunity;
-            training.TrainingType = request.TrainingType;
+           training.TrainingFormat = request.TrainingFormat;
+            training.TrainingPrice = request.TrainingPrice;
 
             // 🔹 4. DB update
             await _repository.Update(training);
@@ -89,7 +90,8 @@ namespace Smbs.Application.Features.MediatR.Handlers.Trainings
                 TrainingSchedule = training.TrainingSchedule,
                 TrainingAddress = training.TrainingAddress,
                 TrainingWorkOpportunity = training.TrainingWorkOpportunity,
-                TrainingType = training.TrainingType
+                TrainingFormat = training.TrainingFormat,
+                TrainingPrice = training.TrainingPrice
             };
 
             return Result.Success(DomainSuccess<TrainingResult>.OK(dto, "Training updated"));

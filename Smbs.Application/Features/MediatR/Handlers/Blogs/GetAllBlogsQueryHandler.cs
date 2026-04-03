@@ -27,6 +27,8 @@ namespace Smbs.Application.Features.MediatR.Handlers.Blogs
                 BlogTitle = blog.BlogTitle,
                 BlogDescription = blog.BlogDescription,
                 BlogImage= blog.BlogImage,
+                BlogModules=blog.BlogModules,
+                Result= blog.BlogResult
             }).ToList(), "Retrieved successfully"));
         }
     }

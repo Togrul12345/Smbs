@@ -34,7 +34,8 @@ namespace Smbs.Application.Features.MediatR.Handlers.Trainings
                 TrainingTitle = result.TrainingTitle,
                 TrainingLanguage = result.TrainingLanguage,
                 TrainingSchedule = result.TrainingSchedule,
-                TrainingType = result.TrainingType,
+                TrainingPrice = result.TrainingPrice,
+                TrainingFormat = result.TrainingFormat,
                 TrainingWorkOpportunity = result.TrainingWorkOpportunity,
 
             },"Found successfully"));

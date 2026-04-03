@@ -1,6 +1,7 @@
 ﻿using MediatR;
 using Microsoft.AspNetCore.Http;
 using Smbs.Application.Features.MediatR.Queries.Trainers;
+using Smbs.Application.Features.MediatR.Results.Trainers;
 using Smbs.Application.Features.MediatR.Results.Users;
 using Smbs.Domain;
 using Smbs.Domain.Entities;
@@ -14,22 +15,22 @@ using System.Threading.Tasks;
 
 namespace Smbs.Application.Features.MediatR.Handlers.Trainers
 {
-    public class GetAllTrainersQueryHandler(IRepository<User> repository) : IRequestHandler<GetAllTrainersQuery, IResult<DomainSuccess<List<UserResult>>, DomainError>>
+    public class GetAllTrainersQueryHandler(IRepository<Trainer> repository) : IRequestHandler<GetAllTrainersQuery, IResult<DomainSuccess<List<TrainerResult>>, DomainError>>
     {
-        public async Task<IResult<DomainSuccess<List<UserResult>>, DomainError>> Handle(GetAllTrainersQuery request, CancellationToken cancellationToken)
+        public async Task<IResult<DomainSuccess<List<TrainerResult>>, DomainError>> Handle(GetAllTrainersQuery request, CancellationToken cancellationToken)
         {
             var result =await repository.GetAll();
             if (result == null)
             {
-                return Result.Fail<List<UserResult>>(DomainError.NotFound("No trainers found"));
+                return Result.Fail<List<TrainerResult>>(DomainError.NotFound("No trainers found"));
             }
-            return Result.Success(DomainSuccess<List<UserResult>>.OK(result.Select(x => new UserResult
+            return Result.Success(DomainSuccess<List<TrainerResult>>.OK(result.Select(x => new TrainerResult
             {
-                UserEmail = x.UserEmail,
-                UserUserName = x.UserUserName,
-                UserFirstName = x.UserFirstName,
-                UserLastName = x.UserLastName,
-                UserPasswordHash = x.UserPasswordHash
+                TrainerDescription = x.TrainerDescription,
+                TrainerNameAndSurname = x.TrainerNameAndSurname,
+                TrainerTrainingPrograms = x.TrainerTrainingPrograms,
+                TrainerTrainingVideoUrl = x.TrainerTrainingVideoUrl,
+                TrainerImgUrl = x.TrainerImgUrl
             }).ToList(), "Trainers retrieved successfully"));
         }
     }

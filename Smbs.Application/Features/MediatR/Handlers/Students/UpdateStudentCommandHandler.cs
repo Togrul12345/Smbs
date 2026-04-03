@@ -2,6 +2,7 @@
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Identity;
 using Smbs.Application.Features.MediatR.Commands.Students;
+using Smbs.Application.Features.MediatR.Results.Students;
 using Smbs.Application.Features.MediatR.Results.Users;
 using Smbs.Domain;
 using Smbs.Domain.Entities;
@@ -15,29 +16,32 @@ using System.Threading.Tasks;
 
 namespace Smbs.Application.Features.MediatR.Handlers.Students
 {
-    public class UpdateStudentCommandHandler(IRepository<User> repository,IPasswordHasher<User> hasher) : IRequestHandler<UpdateStudentCommand, IResult<DomainSuccess<UserResult>, DomainError>>
+    public class UpdateStudentCommandHandler(IRepository<Student> repository) : IRequestHandler<UpdateStudentCommand, IResult<DomainSuccess<StudentResult>, DomainError>>
     {
-        public async Task<IResult<DomainSuccess<UserResult>, DomainError>> Handle(UpdateStudentCommand request, CancellationToken cancellationToken)
+        public async Task<IResult<DomainSuccess<StudentResult>, DomainError>> Handle(UpdateStudentCommand request, CancellationToken cancellationToken)
         {
-            var user =await repository.GetById(request.UserId);
+            var user =await repository.GetById(request.StudentId);
             if (user == null)
             {
-                return Result.Fail<UserResult>(DomainError.NotFound("Cant be found in this id"));
+                return Result.Fail<StudentResult>(DomainError.NotFound("Cant be found in this id"));
             }
-            user.UserFirstName = request.UserFirstName;
-            user.UserLastName = request.UserLastName;
-            user.UserUserName = request.UserUserName;
-            user.UserEmail = request.UserEmail;
-            user.UserPasswordHash = hasher.HashPassword(user, request.UserPasswordHash);
-            user.UserId = request.UserId;
-           await repository.Update(user);
-            return Result.Success(DomainSuccess<UserResult>.OK(new UserResult
+            user.StudentNameAndSurname = request.StudentNameAndSurname;
+            user.StudentCertificateNumber = request.StudentCertificateNumber;
+            user.StudentCertificateType = request.StudentCertificateType;
+        
+            user.StudentCertificateTraining = request.StudentCertificateTraining;
+            user.StudentCertificateGivingTime = request.StudentCertificateGivingTime;
+            user.StudentTrainingTime = request.StudentTrainingTime;
+
+            await repository.Update(user);
+            return Result.Success(DomainSuccess<StudentResult>.OK(new StudentResult
             {
-                UserEmail = user.UserEmail,
-                UserFirstName = user.UserFirstName,
-                UserLastName = user.UserLastName,
-                UserPasswordHash = user.UserPasswordHash,
-                UserUserName = user.UserUserName
+                StudentNameAndSurname = user.StudentNameAndSurname,
+                StudentCertificateGivingTime = user.StudentCertificateGivingTime,
+                StudentCertificateNumber = user.StudentCertificateNumber,
+                StudentTrainingTime = user.StudentTrainingTime,
+                StudentCertificateTraining = user.StudentCertificateTraining,
+                StudentCertificateType = user.StudentCertificateType
             }));
 
         }

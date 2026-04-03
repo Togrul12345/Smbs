@@ -127,6 +127,10 @@ namespace Smbs.Persistence.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("BlogResult")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<string>("BlogTitle")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
@@ -155,45 +159,7 @@ namespace Smbs.Persistence.Migrations
 
                     b.HasIndex("BlogModuleBlogId");
 
-                    b.ToTable("BlogModule");
-                });
-
-            modelBuilder.Entity("Smbs.Domain.Entities.Certificate", b =>
-                {
-                    b.Property<int>("CertificateId")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("CertificateId"));
-
-                    b.Property<string>("CertificateGivingTime")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("CertificateNumber")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("CertificateTraining")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("CertificateTrainingDate")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("CertificateTypeOfCertificate")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<int>("CertificateUserId")
-                        .HasColumnType("int");
-
-                    b.HasKey("CertificateId");
-
-                    b.HasIndex("CertificateUserId");
-
-                    b.ToTable("Certificates");
+                    b.ToTable("BlogModules");
                 });
 
             modelBuilder.Entity("Smbs.Domain.Entities.Contact", b =>
@@ -456,6 +422,72 @@ namespace Smbs.Persistence.Migrations
                     b.ToTable("SocialMedias");
                 });
 
+            modelBuilder.Entity("Smbs.Domain.Entities.Student", b =>
+                {
+                    b.Property<int>("StudentId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("StudentId"));
+
+                    b.Property<string>("StudentCertificateGivingTime")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("StudentCertificateNumber")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("StudentCertificateTraining")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("StudentCertificateType")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("StudentNameAndSurname")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("StudentTrainingTime")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("StudentId");
+
+                    b.ToTable("Certificates");
+                });
+
+            modelBuilder.Entity("Smbs.Domain.Entities.Trainer", b =>
+                {
+                    b.Property<int>("TrainerId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("TrainerId"));
+
+                    b.Property<string>("TrainerDescription")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("TrainerImgUrl")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("TrainerNameAndSurname")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("TrainerTrainingVideoUrl")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("TrainerId");
+
+                    b.ToTable("Trainers");
+                });
+
             modelBuilder.Entity("Smbs.Domain.Entities.Training", b =>
                 {
                     b.Property<int>("TrainingId")
@@ -484,6 +516,10 @@ namespace Smbs.Persistence.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("TrainingFormat")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<string>("TrainingGroupSize")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
@@ -496,6 +532,9 @@ namespace Smbs.Persistence.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<int>("TrainingPrice")
+                        .HasColumnType("int");
+
                     b.Property<string>("TrainingSchedule")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
@@ -504,9 +543,6 @@ namespace Smbs.Persistence.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<int>("TrainingType")
-                        .HasColumnType("int");
-
                     b.Property<string>("TrainingWorkOpportunity")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
@@ -514,6 +550,32 @@ namespace Smbs.Persistence.Migrations
                     b.HasKey("TrainingId");
 
                     b.ToTable("Trainings");
+                });
+
+            modelBuilder.Entity("Smbs.Domain.Entities.TrainingProgram", b =>
+                {
+                    b.Property<int>("TrainingProgramId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("TrainingProgramId"));
+
+                    b.Property<string>("TrainingProgramDescription")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("TrainingProgramTitle")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("TrainingProgramTrainerId")
+                        .HasColumnType("int");
+
+                    b.HasKey("TrainingProgramId");
+
+                    b.HasIndex("TrainingProgramTrainerId");
+
+                    b.ToTable("TrainingPrograms");
                 });
 
             modelBuilder.Entity("Smbs.Domain.Entities.User", b =>
@@ -602,15 +664,15 @@ namespace Smbs.Persistence.Migrations
                     b.Navigation("BlogModuleBlog");
                 });
 
-            modelBuilder.Entity("Smbs.Domain.Entities.Certificate", b =>
+            modelBuilder.Entity("Smbs.Domain.Entities.TrainingProgram", b =>
                 {
-                    b.HasOne("Smbs.Domain.Entities.User", "CertificateUser")
-                        .WithMany()
-                        .HasForeignKey("CertificateUserId")
+                    b.HasOne("Smbs.Domain.Entities.Trainer", "TrainingProgramTrainer")
+                        .WithMany("TrainerTrainingPrograms")
+                        .HasForeignKey("TrainingProgramTrainerId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.Navigation("CertificateUser");
+                    b.Navigation("TrainingProgramTrainer");
                 });
 
             modelBuilder.Entity("Smbs.Domain.Entities.User", b =>
@@ -627,6 +689,11 @@ namespace Smbs.Persistence.Migrations
             modelBuilder.Entity("Smbs.Domain.Entities.Blog", b =>
                 {
                     b.Navigation("BlogModules");
+                });
+
+            modelBuilder.Entity("Smbs.Domain.Entities.Trainer", b =>
+                {
+                    b.Navigation("TrainerTrainingPrograms");
                 });
 #pragma warning restore 612, 618
         }

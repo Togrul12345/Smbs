@@ -39,6 +39,8 @@ namespace Smbs.Application.Features.MediatR.Handlers.Blogs
             blog.BlogTitle = request.BlogTitle;
             blog.BlogDescription = request.BlogDescription;
 
+            blog.BlogResult = request.Result;
+
             // 🔹 3. Əgər yeni şəkil gəlirsə, faylı save et
             if (request.BlogImage != null && request.BlogImage.Length > 0)
             {
@@ -73,7 +75,9 @@ namespace Smbs.Application.Features.MediatR.Handlers.Blogs
             {
                 BlogTitle = blog.BlogTitle,
                 BlogDescription = blog.BlogDescription,
-                BlogImage = blog.BlogImage
+                BlogImage = blog.BlogImage,
+                BlogModules = blog.BlogModules,
+                Result = blog.BlogResult
             };
 
             return Result.Success(DomainSuccess<ResultBlogDto>.OK(dto, "Blog updated"));

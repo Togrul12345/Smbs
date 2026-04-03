@@ -1,8 +1,10 @@
 ﻿using FluentValidation;
 using MediatR;
 using Microsoft.AspNetCore.Http;
+using Smbs.Application.Features.MediatR.Results.Trainers;
 using Smbs.Application.Features.MediatR.Results.Users;
 using Smbs.Domain;
+using Smbs.Domain.Entities;
 using Smbs.Domain.Results;
 using System;
 using System.Collections.Generic;
@@ -12,25 +14,25 @@ using System.Threading.Tasks;
 
 namespace Smbs.Application.Features.MediatR.Commands.Trainers
 {
-    public class UpdateTrainerCommand : IRequest<IResult<DomainSuccess<UserResult>, DomainError>>
+    public class UpdateTrainerCommand : IRequest<IResult<DomainSuccess<TrainerResult>, DomainError>>
     {
-        public int UserId { get; set; }
-        public string UserUserName { get; set; }
-        public string UserFirstName { get; set; }
-        public string UserLastName { get; set; }
-        public IFormFile UserImage { get; set; }
-        public string UserEmail { get; set; }
-        public string UserPasswordHash { get; set; }
+        public int TrainerId { get; set; }
+        public string TrainerNameAndSurname { get; set; }
+        public string TrainerDescription { get; set; }
+        public string TrainerTrainingVideoUrl { get; set; }
+        public IFormFile TrainerImgUrl { get; set; }
     }
     public class UpdateTrainerCommandValidator : AbstractValidator<UpdateTrainerCommand>
     {
         public UpdateTrainerCommandValidator()
         {
-            RuleFor(x => x.UserUserName).NotEmpty().WithMessage("Username is required.");
-            RuleFor(x => x.UserFirstName).NotEmpty().WithMessage("First name is required.");
-            RuleFor(x => x.UserLastName).NotEmpty().WithMessage("Last name is required.");
-            RuleFor(x => x.UserEmail).NotEmpty().EmailAddress().WithMessage("A valid email is required.");
-            RuleFor(x => x.UserPasswordHash).NotEmpty().MinimumLength(6).WithMessage("Password must be at least 6 characters long.");
+            RuleFor(x => x.TrainerNameAndSurname)
+                .NotEmpty().WithMessage("Trainer name and surname is required.")
+                .MaximumLength(100).WithMessage("Trainer name and surname must not exceed 100 characters.");
+            RuleFor(x => x.TrainerDescription).NotEmpty().WithMessage("Trainer description is required.")
+                .MaximumLength(500).WithMessage("Trainer description must not exceed 500 characters.");
+            RuleFor(x => x.TrainerTrainingVideoUrl).NotEmpty().WithMessage("Trainer training video url is required.");
+     
         }
     }
 }

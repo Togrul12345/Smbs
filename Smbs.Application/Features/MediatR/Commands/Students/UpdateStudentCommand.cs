@@ -1,6 +1,7 @@
 ﻿using FluentValidation;
 using MediatR;
 using Microsoft.AspNetCore.Http;
+using Smbs.Application.Features.MediatR.Results.Students;
 using Smbs.Application.Features.MediatR.Results.Users;
 using Smbs.Domain;
 using Smbs.Domain.Entities;
@@ -14,24 +15,29 @@ using System.Threading.Tasks;
 
 namespace Smbs.Application.Features.MediatR.Commands.Students
 {
-    public class UpdateStudentCommand(IRepository<User> repository):IRequest<IResult<DomainSuccess<UserResult>,DomainError>>
+    public class UpdateStudentCommand:IRequest<IResult<DomainSuccess<StudentResult>,DomainError>>
     {
-        public int UserId { get; set; }
-        public string UserUserName { get; set; }
-        public string UserFirstName { get; set; }
-        public string UserLastName { get; set; }
-        public string UserEmail { get; set; }
-        public string UserPasswordHash { get; set; }
+        public int StudentId { get; set; }
+        public string StudentNameAndSurname { get; set; }
+        public string StudentCertificateNumber { get; set; }
+        public string StudentCertificateType { get; set; }
+        public string StudentCertificateTraining { get; set; }
+        public string StudentTrainingTime { get; set; }
+        public string StudentCertificateGivingTime { get; set; }
     }
     public class UpdateStudentCommandValidator : AbstractValidator<UpdateStudentCommand>
     {
         public UpdateStudentCommandValidator()
         {
-            RuleFor(x => x.UserUserName).NotEmpty().WithMessage("Username is required.");
-            RuleFor(x => x.UserFirstName).NotEmpty().WithMessage("First name is required.");
-            RuleFor(x => x.UserLastName).NotEmpty().WithMessage("Last name is required.");
-            RuleFor(x => x.UserEmail).NotEmpty().EmailAddress().WithMessage("A valid email is required.");
-            RuleFor(x => x.UserPasswordHash).NotEmpty().MinimumLength(6).WithMessage("Password must be at least 6 characters long.");
+
+            RuleFor(x => x.StudentId).NotEmpty().WithMessage("Student id is required");
+            RuleFor(x => x.StudentNameAndSurname).NotEmpty().WithMessage("Student name and surname is required");
+            RuleFor(x => x.StudentCertificateNumber).NotEmpty().WithMessage("Student certificate number is required");
+            RuleFor(x => x.StudentCertificateType).NotEmpty().WithMessage("Student certificate type is required");
+            RuleFor(x => x.StudentCertificateTraining).NotEmpty().WithMessage("Student certificate training is required");
+            RuleFor(x => x.StudentTrainingTime).NotEmpty().WithMessage("Student training time is required");
+            RuleFor(x => x.StudentCertificateGivingTime).NotEmpty().WithMessage("Student certificate giving time is required");
+
         }
     }
 }

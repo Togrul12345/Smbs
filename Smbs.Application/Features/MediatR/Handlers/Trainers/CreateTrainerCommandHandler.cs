@@ -1,7 +1,9 @@
 ﻿using MediatR;
 using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Identity;
 using Smbs.Application.Features.MediatR.Commands.Trainers;
+using Smbs.Application.Features.MediatR.Results.Trainers;
 using Smbs.Application.Features.MediatR.Results.Users;
 using Smbs.Domain;
 using Smbs.Domain.Entities;
@@ -15,30 +17,64 @@ using System.Threading.Tasks;
 
 namespace Smbs.Application.Features.MediatR.Handlers.Trainers
 {
-    public class CreateTrainerCommandHandler(IRepository<User> repository, IPasswordHasher<User> hasher) : IRequestHandler<CreateTrainerCommand, IResult<DomainSuccess<UserResult>, DomainError>>
+    public class CreateTrainerCommandHandler
+        : IRequestHandler<CreateTrainerCommand, IResult<DomainSuccess<TrainerResult>, DomainError>>
     {
-        public async Task<IResult<DomainSuccess<UserResult>, DomainError>> Handle(CreateTrainerCommand request, CancellationToken cancellationToken)
-        {
-            var user = new User
-            {
-                UserEmail = request.UserEmail,
-                UserFirstName = request.UserFirstName,
-                UserLastName = request.UserLastName,
+        private readonly IRepository<Trainer> _trainerRepository;
 
-                UserRoleId = 2,
-                UserUserName = request.UserUserName
-            };
-            user.UserPasswordHash=hasher.HashPassword(user, request.UserPassword);
-           await repository.Create(user);
-            return Result.Success<UserResult>(DomainSuccess<UserResult>.Created(new UserResult
+        public CreateTrainerCommandHandler(IRepository<Trainer> trainerRepository)
+        {
+            _trainerRepository = trainerRepository;
+        }
+
+        public async Task<IResult<DomainSuccess<TrainerResult>, DomainError>> Handle(
+            CreateTrainerCommand request,
+            CancellationToken cancellationToken)
+        {
+            string imageUrl = null;
+
+            // ✅ FILE UPLOAD
+            if (request.TrainerImgUrl != null && request.TrainerImgUrl.Length > 0)
             {
-                UserEmail = user.UserEmail,
-                UserFirstName = user.UserFirstName,
-                UserLastName = user.UserLastName,
-                UserPasswordHash = user.UserPasswordHash,
-                UserUserName = user.UserUserName,
-                UserRoleId = user.UserRoleId
-            }, "Created successfully"));
+                var extension = Path.GetExtension(request.TrainerImgUrl.FileName);
+                var fileName = Guid.NewGuid() + extension;
+
+                var folderPath = Path.Combine(Directory.GetCurrentDirectory(), "wwwroot/uploads/trainers");
+
+                if (!Directory.Exists(folderPath))
+                    Directory.CreateDirectory(folderPath);
+
+                var fullPath = Path.Combine(folderPath, fileName);
+
+                using (var stream = new FileStream(fullPath, FileMode.Create))
+                {
+                    await request.TrainerImgUrl.CopyToAsync(stream, cancellationToken);
+                }
+
+                imageUrl = "/uploads/trainers/" + fileName;
+            }
+
+            // ✅ ENTITY CREATE
+            var trainer = new Trainer
+            {
+                TrainerNameAndSurname = request.TrainerNameAndSurname,
+                TrainerDescription = request.TrainerDescription,
+                TrainerTrainingVideoUrl = request.TrainerTrainingVideoUrl,
+                TrainerImgUrl = imageUrl
+            };
+
+            await _trainerRepository.Create(trainer);
+
+            // ✅ RESULT
+            var result = new TrainerResult
+            {
+                TrainerNameAndSurname = trainer.TrainerNameAndSurname,
+                TrainerDescription = trainer.TrainerDescription,
+                TrainerTrainingVideoUrl = trainer.TrainerTrainingVideoUrl,
+                TrainerImgUrl = trainer.TrainerImgUrl
+            };
+
+            return Result.Success(DomainSuccess<TrainerResult>.Created(result));
         }
     }
 }

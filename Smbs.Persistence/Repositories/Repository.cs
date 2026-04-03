@@ -4,6 +4,7 @@ using Smbs.Persistence.Context;
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Linq.Expressions;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -45,6 +46,11 @@ namespace Smbs.Persistence.Repositories
         {
             _context.Update(entity);
             await _context.SaveChangesAsync();
+        }
+
+        public async Task<List<T>> Where(Expression<Func<T, bool>> predicate)
+        {var items =await _context.Set<T>().Where(predicate).ToListAsync();
+            return items;
         }
     }
 }

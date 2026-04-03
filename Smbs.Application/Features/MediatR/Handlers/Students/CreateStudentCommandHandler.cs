@@ -15,27 +15,30 @@ using System.Threading.Tasks;
 
 namespace Smbs.Application.Features.MediatR.Handlers.Students
 {
-    public class CreateStudentCommandHandler(IRepository<User> repository,IPasswordHasher<User> passwordHasher) : IRequestHandler<CreateStudentCommand, IResult<DomainSuccess<StudentResult>, DomainError>>
+    public class CreateStudentCommandHandler(IRepository<Student> repository) : IRequestHandler<CreateStudentCommand, IResult<DomainSuccess<StudentResult>, DomainError>>
     {
         public async Task<IResult<DomainSuccess<StudentResult>, DomainError>> Handle(CreateStudentCommand request, CancellationToken cancellationToken)
         {
-            var user = new User
+            var user = new Student
             {
-                UserEmail = request.UserEmail,
-                UserFirstName = request.UserFirstName,
-                UserLastName = request.UserLastName,
-                UserRoleId = 3,
-                UserUserName = request.UserUserName
+                StudentNameAndSurname = request.StudentNameAndSurname,
+                StudentCertificateNumber = request.StudentCertificateNumber,
+                StudentCertificateType = request.StudentCertificateType,
+                StudentCertificateTraining = request.StudentCertificateTraining,
+                StudentTrainingTime = request.StudentTrainingTime,
+                StudentCertificateGivingTime = request.StudentCertificateGivingTime
+
             };
-            user.UserPasswordHash = passwordHasher.HashPassword(user, request.UserPasswordHash);
+            
            await repository.Create(user);
             return Result.Success<StudentResult>(DomainSuccess<StudentResult>.Created(new StudentResult
             {
-                UserEmail = user.UserEmail,
-                UserFirstName = user.UserFirstName,
-                UserLastName = user.UserLastName,
-                UserPasswordHash = user.UserPasswordHash,
-                UserUserName = user.UserUserName
+                StudentNameAndSurname = user.StudentNameAndSurname,
+                StudentCertificateNumber = user.StudentCertificateNumber,
+                StudentCertificateType = user.StudentCertificateType,
+                StudentCertificateTraining = user.StudentCertificateTraining,
+                StudentTrainingTime = user.StudentTrainingTime,
+                StudentCertificateGivingTime = user.StudentCertificateGivingTime
 
 
             }, "Created successfully"));

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Smbs.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e17746cdcf848ec949a97aeac1855511bf45b7f5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+184cda077e376b8ad8a9a9bc2dba170337a69eb3")]
 [assembly: System.Reflection.AssemblyProductAttribute("Smbs.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Smbs.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

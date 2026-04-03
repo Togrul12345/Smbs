@@ -56,7 +56,9 @@ namespace Smbs.Application.Features.MediatR.Handlers.Blogs
             {
                 BlogTitle = request.BlogTitle,
                 BlogDescription = request.BlogDescription,
-                BlogImage = fileName // DB-də yalnız ad saxlanılır
+                BlogImage = fileName,
+                BlogResult=request.Result
+               // DB-də yalnız ad saxlanılır
             };
 
             await _repository.Create(blog);
@@ -66,7 +68,8 @@ namespace Smbs.Application.Features.MediatR.Handlers.Blogs
             {
                 BlogTitle = blog.BlogTitle,
                 BlogDescription = blog.BlogDescription,
-                 BlogImage= fileName
+                 BlogImage= fileName,
+                 Result = blog.BlogResult
             };
 
             return Result.Success(DomainSuccess<ResultBlogDto>.Created(dto, "Blog created"));

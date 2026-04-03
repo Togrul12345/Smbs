@@ -15,7 +15,7 @@ using System.Threading.Tasks;
 
 namespace Smbs.Application.Features.MediatR.Handlers.Students
 {
-    public class GetAllStudentsQueryHandler(IRepository<User> repository) : IRequestHandler<GetAllStudentsQuery, IResult<DomainSuccess<List<StudentResult>>, DomainError>>
+    public class GetAllStudentsQueryHandler(IRepository<Student> repository) : IRequestHandler<GetAllStudentsQuery, IResult<DomainSuccess<List<StudentResult>>, DomainError>>
     {
         public async Task<IResult<DomainSuccess<List<StudentResult>>, DomainError>> Handle(GetAllStudentsQuery request, CancellationToken cancellationToken)
         {
@@ -26,11 +26,14 @@ namespace Smbs.Application.Features.MediatR.Handlers.Students
             }
             return Result.Success(DomainSuccess<List<StudentResult>>.OK(result.Select(x => new StudentResult
             {
-                UserEmail = x.UserEmail,
-                UserUserName = x.UserUserName,
-                UserFirstName = x.UserFirstName,
-                UserLastName = x.UserLastName,
-               
+                StudentNameAndSurname = x.StudentNameAndSurname,
+                StudentCertificateNumber = x.StudentCertificateNumber,
+                StudentCertificateType = x.StudentCertificateType,
+                StudentCertificateTraining = x.StudentCertificateTraining,
+                StudentTrainingTime = x.StudentTrainingTime,
+                StudentCertificateGivingTime = x.StudentCertificateGivingTime
+
+
             }).ToList(), "Students retrieved successfully"));
         }
     }

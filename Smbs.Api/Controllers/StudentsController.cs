@@ -17,7 +17,7 @@ namespace Smbs.Api.Controllers
         [HttpPost("Create")]
         [ProducesResponseType(typeof(IResult<DomainSuccess<Smbs.Application.Features.MediatR.Results.Students.StudentResult>, DomainError>), 200)]
         [ProducesResponseType(typeof(ValidationProblemDetails), 400)]
-        public async Task<IActionResult> Create(CreateUserCommand command)
+        public async Task<IActionResult> Create(CreateStudentCommand command)
         {
             return Ok(await mediator.Send(command));
         }

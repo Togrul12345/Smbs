@@ -64,7 +64,8 @@ namespace Smbs.Application.Features.MediatR.Handlers.Trainings
                 TrainingSchedule = request.TrainingSchedule,
                 TrainingAddress = request.TrainingAddress,
                 TrainingWorkOpportunity = request.TrainingWorkOpportunity,
-                TrainingType = request.TrainingType
+                TrainingFormat = request.TrainingFormat,
+                TrainingPrice = request.TrainingPrice
             };
 
             // 🔹 4. Save to DB
@@ -84,7 +85,8 @@ namespace Smbs.Application.Features.MediatR.Handlers.Trainings
                 TrainingSchedule = training.TrainingSchedule,
                 TrainingAddress = training.TrainingAddress,
                 TrainingWorkOpportunity = training.TrainingWorkOpportunity,
-                TrainingType = training.TrainingType
+                TrainingPrice = training.TrainingPrice,
+                TrainingFormat = training.TrainingFormat
             };
 
             return Result.Success(DomainSuccess<TrainingResult>.Created(dto, "Training created"));

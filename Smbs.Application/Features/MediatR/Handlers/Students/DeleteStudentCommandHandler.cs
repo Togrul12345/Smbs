@@ -13,7 +13,7 @@ using System.Threading.Tasks;
 
 namespace Smbs.Application.Features.MediatR.Handlers.Students
 {
-    public class DeleteStudentCommandHandler(IRepository<User> repository) : IRequestHandler<DeleteStudentCommand, IResult<DomainSuccess<int>, DomainError>>
+    public class DeleteStudentCommandHandler(IRepository<Student> repository) : IRequestHandler<DeleteStudentCommand, IResult<DomainSuccess<int>, DomainError>>
     {
         public async Task<IResult<DomainSuccess<int>, DomainError>> Handle(DeleteStudentCommand request, CancellationToken cancellationToken)
         {

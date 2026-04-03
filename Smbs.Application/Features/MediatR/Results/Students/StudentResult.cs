@@ -8,10 +8,11 @@ namespace Smbs.Application.Features.MediatR.Results.Students
 {
     public class StudentResult
     {
-        public string UserUserName { get; set; }
-        public string UserFirstName { get; set; }
-        public string UserLastName { get; set; }
-        public string UserEmail { get; set; }
-        public string UserPasswordHash { get; set; }
+        public string StudentNameAndSurname { get; set; }
+        public string StudentCertificateNumber { get; set; }
+        public string StudentCertificateType { get; set; }
+        public string StudentCertificateTraining { get; set; }
+        public string StudentTrainingTime { get; set; }
+        public string StudentCertificateGivingTime { get; set; }
     }
 }
