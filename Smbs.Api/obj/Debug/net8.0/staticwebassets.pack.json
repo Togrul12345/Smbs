@@ -9,6 +9,10 @@
       "PackagePath": "staticwebassets\\uploads\\8bfdbb90-c8cb-43f9-824b-a82fad956c76.jpeg"
     },
     {
+      "Id": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\wwwroot\\uploads\\aboutus\\04fef740-a0a1-4db1-bb41-7c90525bea4f.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\aboutus\\04fef740-a0a1-4db1-bb41-7c90525bea4f.jpeg"
+    },
+    {
       "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Smbs.Api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
       "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
     },

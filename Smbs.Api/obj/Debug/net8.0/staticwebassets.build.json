@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "jV/ChTy25MYYhuzNjYJX1+kLeTQ/JjT2Du8JCOVGVrM=",
+  "Hash": "qwafrzwCxzHviufkDrxD/90xDCO26ENl4EsMBMEv/gE=",
   "Source": "Smbs.Api",
   "BasePath": "_content/Smbs.Api",
   "Mode": "Default",
@@ -57,6 +57,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\uploads\\8bfdbb90-c8cb-43f9-824b-a82fad956c76.jpeg"
+    },
+    {
+      "Identity": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\wwwroot\\uploads\\aboutus\\04fef740-a0a1-4db1-bb41-7c90525bea4f.jpeg",
+      "SourceId": "Smbs.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\wwwroot\\",
+      "BasePath": "_content/Smbs.Api",
+      "RelativePath": "uploads/aboutus/04fef740-a0a1-4db1-bb41-7c90525bea4f#[.{fingerprint}]?.jpeg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "yc14vxy5nd",
+      "Integrity": "4uJOMnA9Bn1BGmQ6EC6ea+t6Q9oaVOyuai7iGGlLtmE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\aboutus\\04fef740-a0a1-4db1-bb41-7c90525bea4f.jpeg"
     }
   ],
   "Endpoints": [
@@ -217,6 +238,88 @@
         {
           "Name": "label",
           "Value": "uploads/8bfdbb90-c8cb-43f9-824b-a82fad956c76.jpeg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4uJOMnA9Bn1BGmQ6EC6ea+t6Q9oaVOyuai7iGGlLtmE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/aboutus/04fef740-a0a1-4db1-bb41-7c90525bea4f.jpeg",
+      "AssetFile": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\wwwroot\\uploads\\aboutus\\04fef740-a0a1-4db1-bb41-7c90525bea4f.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "16555"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4uJOMnA9Bn1BGmQ6EC6ea+t6Q9oaVOyuai7iGGlLtmE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 04 Apr 2026 12:11:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4uJOMnA9Bn1BGmQ6EC6ea+t6Q9oaVOyuai7iGGlLtmE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/aboutus/04fef740-a0a1-4db1-bb41-7c90525bea4f.yc14vxy5nd.jpeg",
+      "AssetFile": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\wwwroot\\uploads\\aboutus\\04fef740-a0a1-4db1-bb41-7c90525bea4f.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "16555"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4uJOMnA9Bn1BGmQ6EC6ea+t6Q9oaVOyuai7iGGlLtmE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 04 Apr 2026 12:11:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yc14vxy5nd"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/aboutus/04fef740-a0a1-4db1-bb41-7c90525bea4f.jpeg"
         },
         {
           "Name": "integrity",

@@ -73,13 +73,13 @@ namespace Smbs.Api.Services
         public async Task<LoginResponseModel> ValidateToken(string token)
         {
             var refreshToken = await mediator.Send(new GetRefreshTokenByTokenQuery(token));
-            if (refreshToken.Success.ResponseValue == null || refreshToken.Success.ResponseValue.RefreshTokenExpireIn < DateTime.UtcNow)
+            if (refreshToken.Success == null || refreshToken.Success.ResponseValue.RefreshTokenExpireIn < DateTime.UtcNow)
             {
                 return null;
 
             }
             var user = await mediator.Send(new GetUserByUserIdQuery(refreshToken.Success.ResponseValue.RefreshTokenUserId));
-            if (user.Success.ResponseValue == null)
+            if (user.Success == null)
             {
                 return null;
 ;            }
