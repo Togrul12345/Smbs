@@ -3,6 +3,70 @@
   "WorkspaceRootPath": "C:\\Users\\Togrul\\source\\repos\\Smbs\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.api\\controllers\\trainingprogramscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|solutionrelative:smbs.api\\controllers\\trainingprogramscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.api\\controllers\\trainerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|solutionrelative:smbs.api\\controllers\\trainerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.api\\controllers\\aboutuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|solutionrelative:smbs.api\\controllers\\aboutuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.application\\features\\mediatr\\handlers\\trainingprograms\\gettrainingprogrambyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|solutionrelative:smbs.application\\features\\mediatr\\handlers\\trainingprograms\\gettrainingprogrambyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.application\\features\\mediatr\\handlers\\trainingprograms\\getalltrainingprogramsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|solutionrelative:smbs.application\\features\\mediatr\\handlers\\trainingprograms\\getalltrainingprogramsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.application\\features\\mediatr\\handlers\\trainingprograms\\deletetrainingprogramcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|solutionrelative:smbs.application\\features\\mediatr\\handlers\\trainingprograms\\deletetrainingprogramcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.application\\features\\mediatr\\handlers\\trainingprograms\\updatetrainingprogramcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|solutionrelative:smbs.application\\features\\mediatr\\handlers\\trainingprograms\\updatetrainingprogramcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.application\\features\\mediatr\\handlers\\trainingprograms\\createtrainingprogramcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|solutionrelative:smbs.application\\features\\mediatr\\handlers\\trainingprograms\\createtrainingprogramcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.application\\features\\mediatr\\queries\\trainingprograms\\gettrainingprogrambyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|solutionrelative:smbs.application\\features\\mediatr\\queries\\trainingprograms\\gettrainingprogrambyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.application\\features\\mediatr\\queries\\trainingprograms\\getalltrainingprogramsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|solutionrelative:smbs.application\\features\\mediatr\\queries\\trainingprograms\\getalltrainingprogramsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.application\\features\\mediatr\\commands\\trainingprograms\\deletetrainingprogramcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|solutionrelative:smbs.application\\features\\mediatr\\commands\\trainingprograms\\deletetrainingprogramcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.application\\features\\mediatr\\commands\\trainingprograms\\updatetrainingprogramcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|solutionrelative:smbs.application\\features\\mediatr\\commands\\trainingprograms\\updatetrainingprogramcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3788717E-EA70-46F8-A185-79A648784B05}|Smbs.Domain\\Smbs.Domain.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.domain\\entities\\trainingprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3788717E-EA70-46F8-A185-79A648784B05}|Smbs.Domain\\Smbs.Domain.csproj|solutionrelative:smbs.domain\\entities\\trainingprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.application\\features\\mediatr\\commands\\trainingprograms\\createtrainingprogramcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|solutionrelative:smbs.application\\features\\mediatr\\commands\\trainingprograms\\createtrainingprogramcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.application\\features\\mediatr\\results\\trainingprograms\\trainingprogramresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|solutionrelative:smbs.application\\features\\mediatr\\results\\trainingprograms\\trainingprogramresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0BE4A27-92A8-4D15-A3EE-F8BB2D14009D}|Smbs.Persistence\\Smbs.Persistence.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.persistence\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0BE4A27-92A8-4D15-A3EE-F8BB2D14009D}|Smbs.Persistence\\Smbs.Persistence.csproj|solutionrelative:smbs.persistence\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|solutionrelative:smbs.api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -13,10 +77,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|solutionrelative:smbs.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F0BE4A27-92A8-4D15-A3EE-F8BB2D14009D}|Smbs.Persistence\\Smbs.Persistence.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.persistence\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F0BE4A27-92A8-4D15-A3EE-F8BB2D14009D}|Smbs.Persistence\\Smbs.Persistence.csproj|solutionrelative:smbs.persistence\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.api\\services\\jwtauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -101,10 +161,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.api\\controllers\\blogscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|solutionrelative:smbs.api\\controllers\\blogscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.api\\controllers\\aboutuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|solutionrelative:smbs.api\\controllers\\aboutuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.application\\features\\mediatr\\handlers\\blogmodules\\getbyidblogmodulecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -197,10 +253,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.application\\features\\mediatr\\commands\\blogs\\createblogcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|solutionrelative:smbs.application\\features\\mediatr\\commands\\blogs\\createblogcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.api\\controllers\\trainerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|solutionrelative:smbs.api\\controllers\\trainerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.api\\controllers\\trainingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -337,10 +389,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{3788717E-EA70-46F8-A185-79A648784B05}|Smbs.Domain\\Smbs.Domain.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.domain\\entities\\applyment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3788717E-EA70-46F8-A185-79A648784B05}|Smbs.Domain\\Smbs.Domain.csproj|solutionrelative:smbs.domain\\entities\\applyment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3788717E-EA70-46F8-A185-79A648784B05}|Smbs.Domain\\Smbs.Domain.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.domain\\entities\\trainingprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3788717E-EA70-46F8-A185-79A648784B05}|Smbs.Domain\\Smbs.Domain.csproj|solutionrelative:smbs.domain\\entities\\trainingprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.application\\features\\mediatr\\handlers\\students\\getbyidstudentqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -1166,7 +1214,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 202,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -1198,46 +1246,215 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TrainingProgramsController.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\TrainingProgramsController.cs",
+              "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\TrainingProgramsController.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\TrainingProgramsController.cs",
+              "RelativeToolTip": "Smbs.Api\\Controllers\\TrainingProgramsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T17:11:02.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "GetTrainingProgramByIdQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\TrainingPrograms\\GetTrainingProgramByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\TrainingPrograms\\GetTrainingProgramByIdQueryHandler.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\TrainingPrograms\\GetTrainingProgramByIdQueryHandler.cs",
+              "RelativeToolTip": "Smbs.Application\\Features\\MediatR\\Handlers\\TrainingPrograms\\GetTrainingProgramByIdQueryHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwCMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T17:09:33.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GetAllTrainingProgramsQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\TrainingPrograms\\GetAllTrainingProgramsQueryHandler.cs",
+              "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\TrainingPrograms\\GetAllTrainingProgramsQueryHandler.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\TrainingPrograms\\GetAllTrainingProgramsQueryHandler.cs",
+              "RelativeToolTip": "Smbs.Application\\Features\\MediatR\\Handlers\\TrainingPrograms\\GetAllTrainingProgramsQueryHandler.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwCQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T17:07:31.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AboutUsController.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\AboutUsController.cs",
+              "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\AboutUsController.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\AboutUsController.cs",
+              "RelativeToolTip": "Smbs.Api\\Controllers\\AboutUsController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAwCAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T08:49:17.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrainersController.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\TrainersController.cs",
+              "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\TrainersController.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\TrainersController.cs",
+              "RelativeToolTip": "Smbs.Api\\Controllers\\TrainersController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwCMAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T18:44:10.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DeleteTrainingProgramCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\TrainingPrograms\\DeleteTrainingProgramCommandHandler.cs",
+              "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\TrainingPrograms\\DeleteTrainingProgramCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\TrainingPrograms\\DeleteTrainingProgramCommandHandler.cs",
+              "RelativeToolTip": "Smbs.Application\\Features\\MediatR\\Handlers\\TrainingPrograms\\DeleteTrainingProgramCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T17:06:09.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdateTrainingProgramCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\TrainingPrograms\\UpdateTrainingProgramCommandHandler.cs",
+              "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\TrainingPrograms\\UpdateTrainingProgramCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\TrainingPrograms\\UpdateTrainingProgramCommandHandler.cs",
+              "RelativeToolTip": "Smbs.Application\\Features\\MediatR\\Handlers\\TrainingPrograms\\UpdateTrainingProgramCommandHandler.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwCMAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T17:01:33.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CreateTrainingProgramCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\TrainingPrograms\\CreateTrainingProgramCommandHandler.cs",
+              "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\TrainingPrograms\\CreateTrainingProgramCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\TrainingPrograms\\CreateTrainingProgramCommandHandler.cs",
+              "RelativeToolTip": "Smbs.Application\\Features\\MediatR\\Handlers\\TrainingPrograms\\CreateTrainingProgramCommandHandler.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwBoAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:59:12.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetTrainingProgramByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\TrainingPrograms\\GetTrainingProgramByIdQuery.cs",
+              "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\TrainingPrograms\\GetTrainingProgramByIdQuery.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\TrainingPrograms\\GetTrainingProgramByIdQuery.cs",
+              "RelativeToolTip": "Smbs.Application\\Features\\MediatR\\Queries\\TrainingPrograms\\GetTrainingProgramByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:57:56.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetAllTrainingProgramsQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\TrainingPrograms\\GetAllTrainingProgramsQuery.cs",
+              "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\TrainingPrograms\\GetAllTrainingProgramsQuery.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\TrainingPrograms\\GetAllTrainingProgramsQuery.cs",
+              "RelativeToolTip": "Smbs.Application\\Features\\MediatR\\Queries\\TrainingPrograms\\GetAllTrainingProgramsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:57:08.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DeleteTrainingProgramCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\TrainingPrograms\\DeleteTrainingProgramCommand.cs",
+              "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\TrainingPrograms\\DeleteTrainingProgramCommand.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\TrainingPrograms\\DeleteTrainingProgramCommand.cs",
+              "RelativeToolTip": "Smbs.Application\\Features\\MediatR\\Commands\\TrainingPrograms\\DeleteTrainingProgramCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:55:57.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UpdateTrainingProgramCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\TrainingPrograms\\UpdateTrainingProgramCommand.cs",
+              "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\TrainingPrograms\\UpdateTrainingProgramCommand.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\TrainingPrograms\\UpdateTrainingProgramCommand.cs",
+              "RelativeToolTip": "Smbs.Application\\Features\\MediatR\\Commands\\TrainingPrograms\\UpdateTrainingProgramCommand.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAkwB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:54:09.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TrainingProgramResult.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\TrainingPrograms\\TrainingProgramResult.cs",
+              "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\TrainingPrograms\\TrainingProgramResult.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\TrainingPrograms\\TrainingProgramResult.cs",
+              "RelativeToolTip": "Smbs.Application\\Features\\MediatR\\Results\\TrainingPrograms\\TrainingProgramResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:52:33.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateTrainingProgramCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\TrainingPrograms\\CreateTrainingProgramCommand.cs",
+              "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\TrainingPrograms\\CreateTrainingProgramCommand.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\TrainingPrograms\\CreateTrainingProgramCommand.cs",
+              "RelativeToolTip": "Smbs.Application\\Features\\MediatR\\Commands\\TrainingPrograms\\CreateTrainingProgramCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:51:24.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Persistence\\Context\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Smbs.Persistence\\Context\\AppDbContext.cs",
               "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Persistence\\Context\\AppDbContext.cs",
               "RelativeToolTip": "Smbs.Persistence\\Context\\AppDbContext.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAlwA4AAAB0AAAAAAAAAA==",
+              "ViewState": "AgIAACcAAAAAAAAAAIA2wA4AAAB0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-13T15:44:28.412Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "UsersController.cs",
-              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\UsersController.cs",
-              "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\UsersController.cs",
-              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\UsersController.cs",
-              "RelativeToolTip": "Smbs.Api\\Controllers\\UsersController.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "DocumentIndex": 12,
+              "Title": "TrainingProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\TrainingProgram.cs",
+              "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\TrainingProgram.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\TrainingProgram.cs",
+              "RelativeToolTip": "Smbs.Domain\\Entities\\TrainingProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T12:20:26.655Z",
+              "WhenOpened": "2026-04-03T14:18:12.88Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CreateUserCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Users\\CreateUserCommandHandler.cs",
-              "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Users\\CreateUserCommandHandler.cs",
-              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Users\\CreateUserCommandHandler.cs",
-              "RelativeToolTip": "Smbs.Application\\Features\\MediatR\\Handlers\\Users\\CreateUserCommandHandler.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAQwC8AAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T10:56:26.089Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 16,
               "Title": "AccountController.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\AccountController.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\AccountController.cs",
@@ -1250,7 +1467,31 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 17,
+              "Title": "CreateUserCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Users\\CreateUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Users\\CreateUserCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Users\\CreateUserCommandHandler.cs",
+              "RelativeToolTip": "Smbs.Application\\Features\\MediatR\\Handlers\\Users\\CreateUserCommandHandler.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwC8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T10:56:26.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Smbs.Api\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T12:20:26.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
               "Title": "GetUserByUserNameQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Users\\GetUserByUserNameQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Users\\GetUserByUserNameQuery.cs",
@@ -1258,12 +1499,11 @@
               "RelativeToolTip": "Smbs.Application\\Features\\MediatR\\Queries\\Users\\GetUserByUserNameQuery.cs",
               "ViewState": "AgIAAAQAAAAAAAAAAAAlwBMAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T11:03:39.926Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-23T11:03:39.926Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 19,
               "Title": "JwtAuthenticationService.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Services\\JwtAuthenticationService.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Services\\JwtAuthenticationService.cs",
@@ -1271,12 +1511,11 @@
               "RelativeToolTip": "Smbs.Api\\Services\\JwtAuthenticationService.cs",
               "ViewState": "AgIAABAAAAAAAAAAAAAAAB0AAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T11:34:40.077Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-23T11:34:40.077Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 21,
               "Title": "GetRefreshTokenByTokenQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\RefreshTokens\\GetRefreshTokenByTokenQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\RefreshTokens\\GetRefreshTokenByTokenQueryHandler.cs",
@@ -1288,7 +1527,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 22,
               "Title": "CreateRefreshTokenHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\RefreshTokens\\CreateRefreshTokenHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\RefreshTokens\\CreateRefreshTokenHandler.cs",
@@ -1300,7 +1539,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 23,
               "Title": "GetUserByUserNameQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Users\\GetUserByUserNameQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Users\\GetUserByUserNameQueryHandler.cs",
@@ -1312,7 +1551,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 24,
               "Title": "DomainError.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\DomainError.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\DomainError.cs",
@@ -1324,7 +1563,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 25,
               "Title": "GetUserByUserIdQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Users\\GetUserByUserIdQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Users\\GetUserByUserIdQueryHandler.cs",
@@ -1336,7 +1575,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 27,
               "Title": "Repository.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Persistence\\Repositories\\Repository.cs",
               "RelativeDocumentMoniker": "Smbs.Persistence\\Repositories\\Repository.cs",
@@ -1348,7 +1587,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 26,
               "Title": "UserRepository.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Persistence\\Repositories\\UserRepository.cs",
               "RelativeDocumentMoniker": "Smbs.Persistence\\Repositories\\UserRepository.cs",
@@ -1360,7 +1599,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 28,
               "Title": "GetUserByUserIdQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Users\\GetUserByUserIdQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Users\\GetUserByUserIdQuery.cs",
@@ -1372,7 +1611,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 29,
               "Title": "Result.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Results\\Result.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Results\\Result.cs",
@@ -1384,7 +1623,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 30,
               "Title": "RefreshTokenRepository.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Persistence\\Repositories\\RefreshTokenRepository.cs",
               "RelativeDocumentMoniker": "Smbs.Persistence\\Repositories\\RefreshTokenRepository.cs",
@@ -1396,7 +1635,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 33,
               "Title": "BlogModulesController.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\BlogModulesController.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\BlogModulesController.cs",
@@ -1408,7 +1647,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 34,
               "Title": "GetBlogModulesByBlogIdQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\BlogModules\\GetBlogModulesByBlogIdQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\BlogModules\\GetBlogModulesByBlogIdQueryHandler.cs",
@@ -1420,7 +1659,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 31,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Program.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Program.cs",
@@ -1432,7 +1671,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 36,
               "Title": "GetBlogModulesByBlogIdQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\BlogModules\\GetBlogModulesByBlogIdQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\BlogModules\\GetBlogModulesByBlogIdQuery.cs",
@@ -1444,7 +1683,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 32,
               "Title": "20260403160941_mig1.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Persistence\\Migrations\\20260403160941_mig1.cs",
               "RelativeDocumentMoniker": "Smbs.Persistence\\Migrations\\20260403160941_mig1.cs",
@@ -1456,7 +1695,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 38,
               "Title": "ApplymentsController.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\ApplymentsController.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\ApplymentsController.cs",
@@ -1468,7 +1707,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 35,
               "Title": "BlogModuleResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\BlogModules\\BlogModuleResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\BlogModules\\BlogModuleResult.cs",
@@ -1480,19 +1719,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "AboutUsController.cs",
-              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\AboutUsController.cs",
-              "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\AboutUsController.cs",
-              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\AboutUsController.cs",
-              "RelativeToolTip": "Smbs.Api\\Controllers\\AboutUsController.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAABkAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-16T08:49:17.895Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 39,
               "Title": "BlogsController.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\BlogsController.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\BlogsController.cs",
@@ -1504,7 +1731,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 37,
               "Title": "IRepository.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Interfaces\\IRepository.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Interfaces\\IRepository.cs",
@@ -1516,7 +1743,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 40,
               "Title": "GetByIdBlogModuleCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\BlogModules\\GetByIdBlogModuleCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\BlogModules\\GetByIdBlogModuleCommandHandler.cs",
@@ -1528,7 +1755,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 41,
               "Title": "GetAllBlogModulesQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\BlogModules\\GetAllBlogModulesQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\BlogModules\\GetAllBlogModulesQueryHandler.cs",
@@ -1540,7 +1767,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 42,
               "Title": "DeleteBlogModuleCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\BlogModules\\DeleteBlogModuleCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\BlogModules\\DeleteBlogModuleCommandHandler.cs",
@@ -1552,7 +1779,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 43,
               "Title": "UpdateBlogModuleCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\BlogModules\\UpdateBlogModuleCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\BlogModules\\UpdateBlogModuleCommandHandler.cs",
@@ -1564,7 +1791,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 44,
               "Title": "CreateBlogModuleCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\BlogModules\\CreateBlogModuleCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\BlogModules\\CreateBlogModuleCommandHandler.cs",
@@ -1576,7 +1803,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 45,
               "Title": "GetBlogModuleByIdQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\BlogModules\\GetBlogModuleByIdQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\BlogModules\\GetBlogModuleByIdQuery.cs",
@@ -1588,7 +1815,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 46,
               "Title": "GetAllBlogModulesQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\BlogModules\\GetAllBlogModulesQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\BlogModules\\GetAllBlogModulesQuery.cs",
@@ -1600,7 +1827,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 47,
               "Title": "DeleteBlogModuleCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\BlogModules\\DeleteBlogModuleCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\BlogModules\\DeleteBlogModuleCommand.cs",
@@ -1612,7 +1839,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 48,
               "Title": "UpdateBlogModuleCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\BlogModules\\UpdateBlogModuleCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\BlogModules\\UpdateBlogModuleCommand.cs",
@@ -1624,7 +1851,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 50,
               "Title": "CreateBlogModuleCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\BlogModules\\CreateBlogModuleCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\BlogModules\\CreateBlogModuleCommand.cs",
@@ -1636,7 +1863,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 49,
               "Title": "BlogModule.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\BlogModule.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\BlogModule.cs",
@@ -1648,7 +1875,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 57,
               "Title": "20260403151051_studentAdded.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Persistence\\Migrations\\20260403151051_studentAdded.cs",
               "RelativeDocumentMoniker": "Smbs.Persistence\\Migrations\\20260403151051_studentAdded.cs",
@@ -1660,7 +1887,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 52,
               "Title": "User.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\User.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\User.cs",
@@ -1672,7 +1899,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 288,
+              "DocumentIndex": 300,
               "Title": "20260403152056_init.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Persistence\\Migrations\\20260403152056_init.cs",
               "RelativeDocumentMoniker": "Smbs.Persistence\\Migrations\\20260403152056_init.cs",
@@ -1684,7 +1911,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 51,
               "Title": "StudentsController.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\StudentsController.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\StudentsController.cs",
@@ -1696,7 +1923,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 56,
               "Title": "20260403151219_trainerAdded.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Persistence\\Migrations\\20260403151219_trainerAdded.cs",
               "RelativeDocumentMoniker": "Smbs.Persistence\\Migrations\\20260403151219_trainerAdded.cs",
@@ -1708,7 +1935,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 54,
               "Title": "Trainer.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\Trainer.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\Trainer.cs",
@@ -1720,7 +1947,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 59,
               "Title": "Student.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\Student.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\Student.cs",
@@ -1732,7 +1959,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 53,
               "Title": "CreateTrainerCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Trainers\\CreateTrainerCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Trainers\\CreateTrainerCommandHandler.cs",
@@ -1744,7 +1971,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 55,
               "Title": "TrainerResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\Trainers\\TrainerResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\Trainers\\TrainerResult.cs",
@@ -1756,7 +1983,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 60,
               "Title": "StudentResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\Students\\StudentResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\Students\\StudentResult.cs",
@@ -1768,7 +1995,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 61,
               "Title": "UpdateStudentCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Students\\UpdateStudentCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Students\\UpdateStudentCommand.cs",
@@ -1780,7 +2007,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 58,
               "Title": "UpdateStudentCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Students\\UpdateStudentCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Students\\UpdateStudentCommandHandler.cs",
@@ -1792,7 +2019,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 62,
               "Title": "CreateBlogCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Blogs\\CreateBlogCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Blogs\\CreateBlogCommand.cs",
@@ -1804,19 +2031,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
-              "Title": "TrainersController.cs",
-              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\TrainersController.cs",
-              "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\TrainersController.cs",
-              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\TrainersController.cs",
-              "RelativeToolTip": "Smbs.Api\\Controllers\\TrainersController.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAuwCMAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-31T18:44:10.385Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 63,
               "Title": "TrainingsController.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\TrainingsController.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\TrainingsController.cs",
@@ -1828,7 +2043,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 64,
               "Title": "GetByIdTrainerQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Trainers\\GetByIdTrainerQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Trainers\\GetByIdTrainerQueryHandler.cs",
@@ -1840,7 +2055,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 65,
               "Title": "UpdateTrainerCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Trainers\\UpdateTrainerCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Trainers\\UpdateTrainerCommandHandler.cs",
@@ -1852,7 +2067,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 66,
               "Title": "UpdateTrainerCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Trainers\\UpdateTrainerCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Trainers\\UpdateTrainerCommand.cs",
@@ -1864,7 +2079,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 67,
               "Title": "CreateTrainerCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Trainers\\CreateTrainerCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Trainers\\CreateTrainerCommand.cs",
@@ -1876,7 +2091,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 68,
               "Title": "GetAllTrainersQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Trainers\\GetAllTrainersQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Trainers\\GetAllTrainersQueryHandler.cs",
@@ -1888,7 +2103,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 69,
               "Title": "DeleteTrainerCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Trainers\\DeleteTrainerCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Trainers\\DeleteTrainerCommandHandler.cs",
@@ -1900,7 +2115,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 70,
               "Title": "GetAllTrainersQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Trainers\\GetAllTrainersQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Trainers\\GetAllTrainersQuery.cs",
@@ -1912,7 +2127,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 71,
               "Title": "Training.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\Training.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\Training.cs",
@@ -1924,7 +2139,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 72,
               "Title": "GetByIdTrainerQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Trainers\\GetByIdTrainerQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Trainers\\GetByIdTrainerQuery.cs",
@@ -1936,7 +2151,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 73,
               "Title": "DeleteTrainerCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Trainers\\DeleteTrainerCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Trainers\\DeleteTrainerCommand.cs",
@@ -1948,7 +2163,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 74,
               "Title": "CreateStudentCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Students\\CreateStudentCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Students\\CreateStudentCommand.cs",
@@ -1960,7 +2175,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 62,
+              "DocumentIndex": 75,
               "Title": "UpdateTrainingCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Trainings\\UpdateTrainingCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Trainings\\UpdateTrainingCommandHandler.cs",
@@ -1972,7 +2187,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 63,
+              "DocumentIndex": 76,
               "Title": "GetByIdTrainingQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Trainings\\GetByIdTrainingQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Trainings\\GetByIdTrainingQueryHandler.cs",
@@ -1984,7 +2199,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 64,
+              "DocumentIndex": 77,
               "Title": "GetAllTrainingsQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Trainings\\GetAllTrainingsQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Trainings\\GetAllTrainingsQueryHandler.cs",
@@ -1996,7 +2211,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 65,
+              "DocumentIndex": 78,
               "Title": "DeleteTrainingCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Trainings\\DeleteTrainingCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Trainings\\DeleteTrainingCommandHandler.cs",
@@ -2008,7 +2223,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 66,
+              "DocumentIndex": 79,
               "Title": "CreateTrainingCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Trainings\\CreateTrainingCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Trainings\\CreateTrainingCommandHandler.cs",
@@ -2020,7 +2235,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 67,
+              "DocumentIndex": 80,
               "Title": "TrainingResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\Trainings\\TrainingResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\Trainings\\TrainingResult.cs",
@@ -2032,7 +2247,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 68,
+              "DocumentIndex": 81,
               "Title": "GetByIdTrainingQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Trainings\\GetByIdTrainingQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Trainings\\GetByIdTrainingQuery.cs",
@@ -2044,7 +2259,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 69,
+              "DocumentIndex": 82,
               "Title": "GetAllTrainingsQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Trainings\\GetAllTrainingsQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Trainings\\GetAllTrainingsQuery.cs",
@@ -2056,7 +2271,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 70,
+              "DocumentIndex": 83,
               "Title": "UpdateTrainingCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Trainings\\UpdateTrainingCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Trainings\\UpdateTrainingCommand.cs",
@@ -2068,7 +2283,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 71,
+              "DocumentIndex": 84,
               "Title": "DeleteTrainingCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Trainings\\DeleteTrainingCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Trainings\\DeleteTrainingCommand.cs",
@@ -2080,7 +2295,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 72,
+              "DocumentIndex": 85,
               "Title": "CreateTrainingCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Trainings\\CreateTrainingCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Trainings\\CreateTrainingCommand.cs",
@@ -2092,7 +2307,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 73,
+              "DocumentIndex": 86,
               "Title": "UpdateBlogCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Blogs\\UpdateBlogCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Blogs\\UpdateBlogCommandHandler.cs",
@@ -2104,7 +2319,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 74,
+              "DocumentIndex": 87,
               "Title": "GetByIdBlogQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Blogs\\GetByIdBlogQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Blogs\\GetByIdBlogQueryHandler.cs",
@@ -2116,7 +2331,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 75,
+              "DocumentIndex": 88,
               "Title": "GetAllBlogsQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Blogs\\GetAllBlogsQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Blogs\\GetAllBlogsQueryHandler.cs",
@@ -2128,7 +2343,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 76,
+              "DocumentIndex": 89,
               "Title": "DeleteBlogCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Blogs\\DeleteBlogCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Blogs\\DeleteBlogCommandHandler.cs",
@@ -2140,7 +2355,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 77,
+              "DocumentIndex": 90,
               "Title": "CreateBlogCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Blogs\\CreateBlogCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Blogs\\CreateBlogCommandHandler.cs",
@@ -2152,7 +2367,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 78,
+              "DocumentIndex": 91,
               "Title": "Blog.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\Blog.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\Blog.cs",
@@ -2164,7 +2379,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 79,
+              "DocumentIndex": 92,
               "Title": "GetByIdBlogQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Blogs\\GetByIdBlogQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Blogs\\GetByIdBlogQuery.cs",
@@ -2176,7 +2391,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 80,
+              "DocumentIndex": 93,
               "Title": "GetAllBlogsQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Blogs\\GetAllBlogsQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Blogs\\GetAllBlogsQuery.cs",
@@ -2188,7 +2403,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 81,
+              "DocumentIndex": 94,
               "Title": "ResultBlogDto.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\Blogs\\ResultBlogDto.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\Blogs\\ResultBlogDto.cs",
@@ -2200,7 +2415,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 82,
+              "DocumentIndex": 95,
               "Title": "UpdateBlogCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Blogs\\UpdateBlogCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Blogs\\UpdateBlogCommand.cs",
@@ -2212,7 +2427,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 83,
+              "DocumentIndex": 96,
               "Title": "Applyment.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\Applyment.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\Applyment.cs",
@@ -2224,19 +2439,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 84,
-              "Title": "TrainingProgram.cs",
-              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\TrainingProgram.cs",
-              "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\TrainingProgram.cs",
-              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\TrainingProgram.cs",
-              "RelativeToolTip": "Smbs.Domain\\Entities\\TrainingProgram.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-03T14:18:12.88Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 85,
+              "DocumentIndex": 97,
               "Title": "GetByIdStudentQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Students\\GetByIdStudentQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Students\\GetByIdStudentQueryHandler.cs",
@@ -2248,7 +2451,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 86,
+              "DocumentIndex": 98,
               "Title": "GetAllStudentsQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Students\\GetAllStudentsQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Students\\GetAllStudentsQueryHandler.cs",
@@ -2260,7 +2463,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 87,
+              "DocumentIndex": 99,
               "Title": "GetByIdStudentQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Students\\GetByIdStudentQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Students\\GetByIdStudentQuery.cs",
@@ -2272,7 +2475,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 88,
+              "DocumentIndex": 100,
               "Title": "GetAllStudentsQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Students\\GetAllStudentsQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Students\\GetAllStudentsQuery.cs",
@@ -2284,7 +2487,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 89,
+              "DocumentIndex": 101,
               "Title": "DeleteStudentCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Students\\DeleteStudentCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Students\\DeleteStudentCommandHandler.cs",
@@ -2296,7 +2499,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 90,
+              "DocumentIndex": 102,
               "Title": "CreateStudentCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Students\\CreateStudentCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Students\\CreateStudentCommandHandler.cs",
@@ -2308,7 +2511,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 91,
+              "DocumentIndex": 103,
               "Title": "UserResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\Users\\UserResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\Users\\UserResult.cs",
@@ -2320,7 +2523,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 92,
+              "DocumentIndex": 104,
               "Title": "DeleteStudentCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Students\\DeleteStudentCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Students\\DeleteStudentCommand.cs",
@@ -2332,7 +2535,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 93,
+              "DocumentIndex": 105,
               "Title": "UpdateCertificateResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\Certificates\\UpdateCertificateResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\Certificates\\UpdateCertificateResult.cs",
@@ -2344,7 +2547,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 94,
+              "DocumentIndex": 106,
               "Title": "CreateCertificateResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\Certificates\\CreateCertificateResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\Certificates\\CreateCertificateResult.cs",
@@ -2356,7 +2559,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 95,
+              "DocumentIndex": 107,
               "Title": "CertificateResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\Certificates\\CertificateResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\Certificates\\CertificateResult.cs",
@@ -2368,7 +2571,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 96,
+              "DocumentIndex": 108,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\appsettings.Development.json",
               "RelativeDocumentMoniker": "Smbs.Api\\appsettings.Development.json",
@@ -2380,7 +2583,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 97,
+              "DocumentIndex": 109,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\appsettings.json",
               "RelativeDocumentMoniker": "Smbs.Api\\appsettings.json",
@@ -2392,7 +2595,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 98,
+              "DocumentIndex": 110,
               "Title": "CreateAboutUsCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\AboutUs\\CreateAboutUsCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\AboutUs\\CreateAboutUsCommandHandler.cs",
@@ -2404,7 +2607,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 99,
+              "DocumentIndex": 111,
               "Title": "CreateUserCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Users\\CreateUserCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Users\\CreateUserCommand.cs",
@@ -2416,7 +2619,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 100,
+              "DocumentIndex": 112,
               "Title": "UserRolesController.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\UserRolesController.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\UserRolesController.cs",
@@ -2428,7 +2631,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 101,
+              "DocumentIndex": 113,
               "Title": "UpdateAboutUsCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\AboutUs\\UpdateAboutUsCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\AboutUs\\UpdateAboutUsCommand.cs",
@@ -2440,7 +2643,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 102,
+              "DocumentIndex": 114,
               "Title": "UpdateAboutUsResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\AboutUs\\UpdateAboutUsResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\AboutUs\\UpdateAboutUsResult.cs",
@@ -2452,7 +2655,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 103,
+              "DocumentIndex": 115,
               "Title": "LandingPagesController.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\LandingPagesController.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\LandingPagesController.cs",
@@ -2464,7 +2667,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 104,
+              "DocumentIndex": 116,
               "Title": "CreateLandingPageCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\LandingPages\\CreateLandingPageCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\LandingPages\\CreateLandingPageCommandHandler.cs",
@@ -2476,7 +2679,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 105,
+              "DocumentIndex": 117,
               "Title": "UpdateAboutUsCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\AboutUs\\UpdateAboutUsCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\AboutUs\\UpdateAboutUsCommandHandler.cs",
@@ -2488,7 +2691,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 106,
+              "DocumentIndex": 118,
               "Title": "CreateAboutUsResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\AboutUs\\CreateAboutUsResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\AboutUs\\CreateAboutUsResult.cs",
@@ -2500,7 +2703,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 107,
+              "DocumentIndex": 119,
               "Title": "CreateAboutUsCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\AboutUs\\CreateAboutUsCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\AboutUs\\CreateAboutUsCommand.cs",
@@ -2512,7 +2715,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 108,
+              "DocumentIndex": 120,
               "Title": "AboutUs.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\AboutUs.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\AboutUs.cs",
@@ -2524,7 +2727,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 109,
+              "DocumentIndex": 121,
               "Title": "UpdateLandingPageCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\LandingPages\\UpdateLandingPageCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\LandingPages\\UpdateLandingPageCommandHandler.cs",
@@ -2536,7 +2739,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 110,
+              "DocumentIndex": 122,
               "Title": "LandingPageResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\LandingPages\\LandingPageResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\LandingPages\\LandingPageResult.cs",
@@ -2548,7 +2751,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 111,
+              "DocumentIndex": 123,
               "Title": "CreateLandingPageCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\LandingPages\\CreateLandingPageCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\LandingPages\\CreateLandingPageCommand.cs",
@@ -2560,7 +2763,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 112,
+              "DocumentIndex": 124,
               "Title": "UpdateLandingPageCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\LandingPages\\UpdateLandingPageCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\LandingPages\\UpdateLandingPageCommand.cs",
@@ -2572,7 +2775,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 113,
+              "DocumentIndex": 125,
               "Title": "LandingPage.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\LandingPage.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\LandingPage.cs",
@@ -2584,7 +2787,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 114,
+              "DocumentIndex": 126,
               "Title": "UserRole.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\UserRole.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\UserRole.cs",
@@ -2596,7 +2799,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 115,
+              "DocumentIndex": 127,
               "Title": "SocialMedia.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\SocialMedia.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\SocialMedia.cs",
@@ -2608,7 +2811,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 116,
+              "DocumentIndex": 128,
               "Title": "Service.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\Service.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\Service.cs",
@@ -2620,7 +2823,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 117,
+              "DocumentIndex": 129,
               "Title": "RefreshToken.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\RefreshToken.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\RefreshToken.cs",
@@ -2632,7 +2835,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 118,
+              "DocumentIndex": 130,
               "Title": "ProgramDownloading.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\ProgramDownloading.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\ProgramDownloading.cs",
@@ -2644,7 +2847,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 119,
+              "DocumentIndex": 131,
               "Title": "Policy.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\Policy.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\Policy.cs",
@@ -2656,7 +2859,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 120,
+              "DocumentIndex": 132,
               "Title": "MissionAndVision.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\MissionAndVision.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\MissionAndVision.cs",
@@ -2668,7 +2871,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 121,
+              "DocumentIndex": 133,
               "Title": "Message.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\Message.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\Message.cs",
@@ -2680,7 +2883,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 122,
+              "DocumentIndex": 134,
               "Title": "HeroSection.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\HeroSection.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\HeroSection.cs",
@@ -2692,7 +2895,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 123,
+              "DocumentIndex": 135,
               "Title": "Contact.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\Contact.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\Contact.cs",
@@ -2704,7 +2907,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 124,
+              "DocumentIndex": 136,
               "Title": "BaseEntity.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\BaseEntity.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\BaseEntity.cs",
@@ -2716,7 +2919,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 125,
+              "DocumentIndex": 137,
               "Title": "Advice.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Entities\\Advice.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Entities\\Advice.cs",
@@ -2728,7 +2931,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 126,
+              "DocumentIndex": 138,
               "Title": "SocialMediasController.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\SocialMediasController.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\SocialMediasController.cs",
@@ -2740,7 +2943,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 127,
+              "DocumentIndex": 139,
               "Title": "ServicesController.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\ServicesController.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\ServicesController.cs",
@@ -2752,7 +2955,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 128,
+              "DocumentIndex": 140,
               "Title": "ProgramDownloadingsController.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\ProgramDownloadingsController.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\ProgramDownloadingsController.cs",
@@ -2764,7 +2967,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 129,
+              "DocumentIndex": 141,
               "Title": "PoliciesController.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\PoliciesController.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\PoliciesController.cs",
@@ -2776,7 +2979,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 130,
+              "DocumentIndex": 142,
               "Title": "MissionAndVisionsController.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\MissionAndVisionsController.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\MissionAndVisionsController.cs",
@@ -2788,7 +2991,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 131,
+              "DocumentIndex": 143,
               "Title": "MessagesController.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\MessagesController.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\MessagesController.cs",
@@ -2800,7 +3003,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 132,
+              "DocumentIndex": 144,
               "Title": "HeroSectionsController.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\HeroSectionsController.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\HeroSectionsController.cs",
@@ -2812,7 +3015,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 133,
+              "DocumentIndex": 145,
               "Title": "ContactsController.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\ContactsController.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\ContactsController.cs",
@@ -2824,7 +3027,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 134,
+              "DocumentIndex": 146,
               "Title": "AdviceController.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\AdviceController.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\AdviceController.cs",
@@ -2836,7 +3039,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 135,
+              "DocumentIndex": 147,
               "Title": "GetApplymentsQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Applyments\\GetApplymentsQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Applyments\\GetApplymentsQueryHandler.cs",
@@ -2848,7 +3051,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 136,
+              "DocumentIndex": 148,
               "Title": "DeleteAdviceCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Advice\\DeleteAdviceCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Advice\\DeleteAdviceCommand.cs",
@@ -2860,7 +3063,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 137,
+              "DocumentIndex": 149,
               "Title": "UpdateAdviceCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Advice\\UpdateAdviceCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Advice\\UpdateAdviceCommandHandler.cs",
@@ -2872,7 +3075,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 138,
+              "DocumentIndex": 150,
               "Title": "DeleteAboutUsCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\AboutUs\\DeleteAboutUsCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\AboutUs\\DeleteAboutUsCommand.cs",
@@ -2884,7 +3087,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 139,
+              "DocumentIndex": 151,
               "Title": "GetAllAdviceQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Advice\\GetAllAdviceQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Advice\\GetAllAdviceQueryHandler.cs",
@@ -2896,7 +3099,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 140,
+              "DocumentIndex": 152,
               "Title": "GetCertificateByIdQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Certificates\\GetCertificateByIdQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Certificates\\GetCertificateByIdQuery.cs",
@@ -2908,7 +3111,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 141,
+              "DocumentIndex": 153,
               "Title": "GetAllCerificatesQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Certificates\\GetAllCerificatesQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Certificates\\GetAllCerificatesQuery.cs",
@@ -2920,7 +3123,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 142,
+              "DocumentIndex": 154,
               "Title": "GetByIdProgramDownloadingQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\ProgramDownloadings\\GetByIdProgramDownloadingQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\ProgramDownloadings\\GetByIdProgramDownloadingQuery.cs",
@@ -2932,7 +3135,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 144,
+              "DocumentIndex": 156,
               "Title": "GetByIdMissionAndVisionQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\MissionAndVisions\\GetByIdMissionAndVisionQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\MissionAndVisions\\GetByIdMissionAndVisionQuery.cs",
@@ -2944,7 +3147,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 143,
+              "DocumentIndex": 155,
               "Title": "DeleteMissionAndVisionCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\MissionAndVisions\\DeleteMissionAndVisionCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\MissionAndVisions\\DeleteMissionAndVisionCommand.cs",
@@ -2956,7 +3159,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 146,
+              "DocumentIndex": 158,
               "Title": "GetByIdMessageQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Messages\\GetByIdMessageQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Messages\\GetByIdMessageQuery.cs",
@@ -2968,7 +3171,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 147,
+              "DocumentIndex": 159,
               "Title": "DeleteLandingPageCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\LandingPages\\DeleteLandingPageCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\LandingPages\\DeleteLandingPageCommand.cs",
@@ -2980,7 +3183,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 145,
+              "DocumentIndex": 157,
               "Title": "DeleteMessageCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Messages\\DeleteMessageCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Messages\\DeleteMessageCommand.cs",
@@ -2992,7 +3195,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 148,
+              "DocumentIndex": 160,
               "Title": "GetLandingPageByIdQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\LandingPages\\GetLandingPageByIdQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\LandingPages\\GetLandingPageByIdQuery.cs",
@@ -3004,7 +3207,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 150,
+              "DocumentIndex": 162,
               "Title": "DeleteHeroSectionCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\HeroSections\\DeleteHeroSectionCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\HeroSections\\DeleteHeroSectionCommand.cs",
@@ -3016,7 +3219,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 151,
+              "DocumentIndex": 163,
               "Title": "GetByIdHeroSectionQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\HeroSections\\GetByIdHeroSectionQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\HeroSections\\GetByIdHeroSectionQuery.cs",
@@ -3028,7 +3231,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 149,
+              "DocumentIndex": 161,
               "Title": "DeleteHeroSectionCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\HeroSections\\DeleteHeroSectionCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\HeroSections\\DeleteHeroSectionCommandHandler.cs",
@@ -3040,7 +3243,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 153,
+              "DocumentIndex": 165,
               "Title": "GetContactByIdQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Contacts\\GetContactByIdQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Contacts\\GetContactByIdQuery.cs",
@@ -3052,7 +3255,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 152,
+              "DocumentIndex": 164,
               "Title": "DeleteContactCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Contacts\\DeleteContactCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Contacts\\DeleteContactCommand.cs",
@@ -3064,7 +3267,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 154,
+              "DocumentIndex": 166,
               "Title": "DeleteApplymentCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Applyments\\DeleteApplymentCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Applyments\\DeleteApplymentCommand.cs",
@@ -3076,7 +3279,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 155,
+              "DocumentIndex": 167,
               "Title": "GetApplymentByIdQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Applyments\\GetApplymentByIdQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Applyments\\GetApplymentByIdQuery.cs",
@@ -3088,7 +3291,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 156,
+              "DocumentIndex": 168,
               "Title": "GetApplymentByIdQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Applyments\\GetApplymentByIdQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Applyments\\GetApplymentByIdQueryHandler.cs",
@@ -3100,7 +3303,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 157,
+              "DocumentIndex": 169,
               "Title": "GetApplymentsQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Applyments\\GetApplymentsQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Applyments\\GetApplymentsQuery.cs",
@@ -3112,7 +3315,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 158,
+              "DocumentIndex": 170,
               "Title": "GetByIdAboutUsQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\AboutUs\\GetByIdAboutUsQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\AboutUs\\GetByIdAboutUsQuery.cs",
@@ -3124,7 +3327,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 159,
+              "DocumentIndex": 171,
               "Title": "RefreshRequestModel.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Models\\RefreshRequestModel.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Models\\RefreshRequestModel.cs",
@@ -3136,7 +3339,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 160,
+              "DocumentIndex": 172,
               "Title": "GetRefreshTokenByTokenQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\RefreshTokens\\GetRefreshTokenByTokenQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\RefreshTokens\\GetRefreshTokenByTokenQuery.cs",
@@ -3148,7 +3351,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 161,
+              "DocumentIndex": 173,
               "Title": "IUserRepository.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Interfaces\\IUserRepository.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Interfaces\\IUserRepository.cs",
@@ -3160,7 +3363,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 162,
+              "DocumentIndex": 174,
               "Title": "IRefreshTokenRepository.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Interfaces\\IRefreshTokenRepository.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Interfaces\\IRefreshTokenRepository.cs",
@@ -3172,7 +3375,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 163,
+              "DocumentIndex": 175,
               "Title": "CreateUserRoleCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Roles\\CreateUserRoleCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Roles\\CreateUserRoleCommand.cs",
@@ -3184,7 +3387,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 164,
+              "DocumentIndex": 176,
               "Title": "CreateRefreshTokenCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\RefreshTokens\\CreateRefreshTokenCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\RefreshTokens\\CreateRefreshTokenCommand.cs",
@@ -3196,7 +3399,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 165,
+              "DocumentIndex": 177,
               "Title": "RefreshTokenResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\RefreshTokens\\RefreshTokenResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\RefreshTokens\\RefreshTokenResult.cs",
@@ -3208,7 +3411,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 167,
+              "DocumentIndex": 179,
               "Title": "UserRoleResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\Roles\\UserRoleResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\Roles\\UserRoleResult.cs",
@@ -3220,7 +3423,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 166,
+              "DocumentIndex": 178,
               "Title": "CreateUserRoleCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Roles\\CreateUserRoleCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Roles\\CreateUserRoleCommandHandler.cs",
@@ -3232,7 +3435,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 169,
+              "DocumentIndex": 181,
               "Title": "LoginRequestModel.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Models\\LoginRequestModel.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Models\\LoginRequestModel.cs",
@@ -3244,7 +3447,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 168,
+              "DocumentIndex": 180,
               "Title": "LoginResponseModel.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Models\\LoginResponseModel.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Models\\LoginResponseModel.cs",
@@ -3256,7 +3459,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 171,
+              "DocumentIndex": 183,
               "Title": "UpdateSocialMediaCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\SocialMedias\\UpdateSocialMediaCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\SocialMedias\\UpdateSocialMediaCommandHandler.cs",
@@ -3268,7 +3471,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 170,
+              "DocumentIndex": 182,
               "Title": "GetAllMessageQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Messages\\GetAllMessageQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Messages\\GetAllMessageQuery.cs",
@@ -3280,7 +3483,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 172,
+              "DocumentIndex": 184,
               "Title": "GetByIdSocialMediaQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\SocialMedias\\GetByIdSocialMediaQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\SocialMedias\\GetByIdSocialMediaQueryHandler.cs",
@@ -3292,7 +3495,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 173,
+              "DocumentIndex": 185,
               "Title": "GetAllSocialMediasQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\SocialMedias\\GetAllSocialMediasQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\SocialMedias\\GetAllSocialMediasQueryHandler.cs",
@@ -3304,7 +3507,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 174,
+              "DocumentIndex": 186,
               "Title": "GetAllServiceQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Services\\GetAllServiceQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Services\\GetAllServiceQueryHandler.cs",
@@ -3316,7 +3519,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 175,
+              "DocumentIndex": 187,
               "Title": "UpdateMissionAndVisionCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\MissionAndVisions\\UpdateMissionAndVisionCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\MissionAndVisions\\UpdateMissionAndVisionCommandHandler.cs",
@@ -3328,7 +3531,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 176,
+              "DocumentIndex": 188,
               "Title": "DeleteMissionAndVisionCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\MissionAndVisions\\DeleteMissionAndVisionCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\MissionAndVisions\\DeleteMissionAndVisionCommandHandler.cs",
@@ -3340,7 +3543,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 177,
+              "DocumentIndex": 189,
               "Title": "DeleteMessageCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Messages\\DeleteMessageCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Messages\\DeleteMessageCommandHandler.cs",
@@ -3352,7 +3555,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 178,
+              "DocumentIndex": 190,
               "Title": "DeleteLandingPageQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\LandingPages\\DeleteLandingPageQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\LandingPages\\DeleteLandingPageQueryHandler.cs",
@@ -3364,7 +3567,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 179,
+              "DocumentIndex": 191,
               "Title": "Smbs.Api.csproj",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Smbs.Api.csproj",
               "RelativeDocumentMoniker": "Smbs.Api\\Smbs.Api.csproj",
@@ -3376,7 +3579,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 180,
+              "DocumentIndex": 192,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "Smbs.Api\\Properties\\launchSettings.json",
@@ -3388,7 +3591,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 181,
+              "DocumentIndex": 193,
               "Title": "DeleteSocialMediaCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\SocialMedias\\DeleteSocialMediaCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\SocialMedias\\DeleteSocialMediaCommandHandler.cs",
@@ -3400,7 +3603,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 182,
+              "DocumentIndex": 194,
               "Title": "CreateSocialMediaCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\SocialMedias\\CreateSocialMediaCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\SocialMedias\\CreateSocialMediaCommandHandler.cs",
@@ -3412,7 +3615,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 184,
+              "DocumentIndex": 196,
               "Title": "GetAllSocialMediasQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\SocialMedias\\GetAllSocialMediasQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\SocialMedias\\GetAllSocialMediasQuery.cs",
@@ -3424,7 +3627,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 185,
+              "DocumentIndex": 197,
               "Title": "GetByIdSocialMediaQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\SocialMedias\\GetByIdSocialMediaQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\SocialMedias\\GetByIdSocialMediaQuery.cs",
@@ -3436,7 +3639,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 183,
+              "DocumentIndex": 195,
               "Title": "CreateSocialMediaCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\SocialMedias\\CreateSocialMediaCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\SocialMedias\\CreateSocialMediaCommand.cs",
@@ -3448,7 +3651,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 186,
+              "DocumentIndex": 198,
               "Title": "DeleteSocialMediaCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\SocialMedias\\DeleteSocialMediaCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\SocialMedias\\DeleteSocialMediaCommand.cs",
@@ -3460,7 +3663,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 187,
+              "DocumentIndex": 199,
               "Title": "UpdateSocialMediaCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\SocialMedias\\UpdateSocialMediaCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\SocialMedias\\UpdateSocialMediaCommand.cs",
@@ -3472,7 +3675,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 188,
+              "DocumentIndex": 200,
               "Title": "SocialMediaResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\SocialMedias\\SocialMediaResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\SocialMedias\\SocialMediaResult.cs",
@@ -3484,7 +3687,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 190,
+              "DocumentIndex": 202,
               "Title": "DeleteServiceCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Services\\DeleteServiceCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Services\\DeleteServiceCommandHandler.cs",
@@ -3496,7 +3699,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 189,
+              "DocumentIndex": 201,
               "Title": "GetByIdServiceCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Services\\GetByIdServiceCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Services\\GetByIdServiceCommandHandler.cs",
@@ -3508,7 +3711,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 191,
+              "DocumentIndex": 203,
               "Title": "UpdateServiceCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Services\\UpdateServiceCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Services\\UpdateServiceCommandHandler.cs",
@@ -3520,7 +3723,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 192,
+              "DocumentIndex": 204,
               "Title": "CreateServiceCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Services\\CreateServiceCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Services\\CreateServiceCommandHandler.cs",
@@ -3532,7 +3735,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 193,
+              "DocumentIndex": 205,
               "Title": "GetAllServicesQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Services\\GetAllServicesQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Services\\GetAllServicesQuery.cs",
@@ -3544,7 +3747,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 194,
+              "DocumentIndex": 206,
               "Title": "GetByIdServiceQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Services\\GetByIdServiceQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Services\\GetByIdServiceQuery.cs",
@@ -3556,7 +3759,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 195,
+              "DocumentIndex": 207,
               "Title": "DeleteServiceCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Services\\DeleteServiceCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Services\\DeleteServiceCommand.cs",
@@ -3568,7 +3771,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 196,
+              "DocumentIndex": 208,
               "Title": "UpdateServiceCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Services\\UpdateServiceCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Services\\UpdateServiceCommand.cs",
@@ -3580,7 +3783,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 198,
+              "DocumentIndex": 210,
               "Title": "ServiceResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\Services\\ServiceResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\Services\\ServiceResult.cs",
@@ -3592,7 +3795,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 197,
+              "DocumentIndex": 209,
               "Title": "CreateServiceCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Services\\CreateServiceCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Services\\CreateServiceCommand.cs",
@@ -3604,7 +3807,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 201,
+              "DocumentIndex": 213,
               "Title": "GetAllProgramDownloadingQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\ProgramDownloadings\\GetAllProgramDownloadingQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\ProgramDownloadings\\GetAllProgramDownloadingQuery.cs",
@@ -3616,7 +3819,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 202,
+              "DocumentIndex": 214,
               "Title": "GetByIdProgramDownloadingQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\ProgramDownloadings\\GetByIdProgramDownloadingQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\ProgramDownloadings\\GetByIdProgramDownloadingQueryHandler.cs",
@@ -3628,7 +3831,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 200,
+              "DocumentIndex": 212,
               "Title": "GetAllProgramDownloadingQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\ProgramDownloadings\\GetAllProgramDownloadingQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\ProgramDownloadings\\GetAllProgramDownloadingQueryHandler.cs",
@@ -3640,7 +3843,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 199,
+              "DocumentIndex": 211,
               "Title": "UpdatePolicyCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Policies\\UpdatePolicyCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Policies\\UpdatePolicyCommandHandler.cs",
@@ -3652,7 +3855,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 203,
+              "DocumentIndex": 215,
               "Title": "DeleteProgramDownloadingCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\ProgramDownloadings\\DeleteProgramDownloadingCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\ProgramDownloadings\\DeleteProgramDownloadingCommandHandler.cs",
@@ -3664,7 +3867,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 204,
+              "DocumentIndex": 216,
               "Title": "UpdateProgramDownloadingCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\ProgramDownloadings\\UpdateProgramDownloadingCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\ProgramDownloadings\\UpdateProgramDownloadingCommandHandler.cs",
@@ -3676,7 +3879,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 205,
+              "DocumentIndex": 217,
               "Title": "CreateProgramDownloadingCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\ProgramDownloadings\\CreateProgramDownloadingCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\ProgramDownloadings\\CreateProgramDownloadingCommandHandler.cs",
@@ -3688,7 +3891,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 206,
+              "DocumentIndex": 218,
               "Title": "DeleteProgramDownloadingCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\ProgramDownloadings\\DeleteProgramDownloadingCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\ProgramDownloadings\\DeleteProgramDownloadingCommand.cs",
@@ -3700,7 +3903,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 207,
+              "DocumentIndex": 219,
               "Title": "UpdateProgramDownloadingCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\ProgramDownloadings\\UpdateProgramDownloadingCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\ProgramDownloadings\\UpdateProgramDownloadingCommand.cs",
@@ -3712,7 +3915,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 209,
+              "DocumentIndex": 221,
               "Title": "ProgramDownloadingResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\ProgramDownloadings\\ProgramDownloadingResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\ProgramDownloadings\\ProgramDownloadingResult.cs",
@@ -3724,7 +3927,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 208,
+              "DocumentIndex": 220,
               "Title": "CreateProgramDownloadingCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\ProgramDownloadings\\CreateProgramDownloadingCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\ProgramDownloadings\\CreateProgramDownloadingCommand.cs",
@@ -3736,7 +3939,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 210,
+              "DocumentIndex": 222,
               "Title": "GetAllPolicyQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Policies\\GetAllPolicyQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Policies\\GetAllPolicyQueryHandler.cs",
@@ -3748,7 +3951,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 211,
+              "DocumentIndex": 223,
               "Title": "GetByIdPolicyQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Policies\\GetByIdPolicyQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Policies\\GetByIdPolicyQueryHandler.cs",
@@ -3760,7 +3963,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 212,
+              "DocumentIndex": 224,
               "Title": "DeletePolicyCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Policies\\DeletePolicyCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Policies\\DeletePolicyCommandHandler.cs",
@@ -3772,7 +3975,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 213,
+              "DocumentIndex": 225,
               "Title": "DeletePolicyCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Policies\\DeletePolicyCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Policies\\DeletePolicyCommand.cs",
@@ -3784,7 +3987,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 214,
+              "DocumentIndex": 226,
               "Title": "CreatePolicyCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Policies\\CreatePolicyCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Policies\\CreatePolicyCommandHandler.cs",
@@ -3796,7 +3999,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 215,
+              "DocumentIndex": 227,
               "Title": "GetAllPoliciesQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Policies\\GetAllPoliciesQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Policies\\GetAllPoliciesQuery.cs",
@@ -3808,7 +4011,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 216,
+              "DocumentIndex": 228,
               "Title": "GetByIdPolicyQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Policies\\GetByIdPolicyQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Policies\\GetByIdPolicyQuery.cs",
@@ -3820,7 +4023,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 217,
+              "DocumentIndex": 229,
               "Title": "UpdatePolicyCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Policies\\UpdatePolicyCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Policies\\UpdatePolicyCommand.cs",
@@ -3832,7 +4035,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 219,
+              "DocumentIndex": 231,
               "Title": "PolicyResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\Policies\\PolicyResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\Policies\\PolicyResult.cs",
@@ -3844,7 +4047,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 218,
+              "DocumentIndex": 230,
               "Title": "CreatePolicyCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Policies\\CreatePolicyCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Policies\\CreatePolicyCommand.cs",
@@ -3856,7 +4059,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 220,
+              "DocumentIndex": 232,
               "Title": "GetAllMissionAndVisionCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\MissionAndVisions\\GetAllMissionAndVisionCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\MissionAndVisions\\GetAllMissionAndVisionCommandHandler.cs",
@@ -3868,7 +4071,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 222,
+              "DocumentIndex": 234,
               "Title": "UpdateMissionAndVisionCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\MissionAndVisions\\UpdateMissionAndVisionCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\MissionAndVisions\\UpdateMissionAndVisionCommand.cs",
@@ -3880,7 +4083,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 221,
+              "DocumentIndex": 233,
               "Title": "CreateMissionAndVisionCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\MissionAndVisions\\CreateMissionAndVisionCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\MissionAndVisions\\CreateMissionAndVisionCommand.cs",
@@ -3892,7 +4095,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 223,
+              "DocumentIndex": 235,
               "Title": "GetAllMissionAndVisionQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\MissionAndVisions\\GetAllMissionAndVisionQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\MissionAndVisions\\GetAllMissionAndVisionQuery.cs",
@@ -3904,7 +4107,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 224,
+              "DocumentIndex": 236,
               "Title": "GetByIdMissionAndVisionQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\MissionAndVisions\\GetByIdMissionAndVisionQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\MissionAndVisions\\GetByIdMissionAndVisionQueryHandler.cs",
@@ -3916,7 +4119,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 225,
+              "DocumentIndex": 237,
               "Title": "CreateMissionAndVisionCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\MissionAndVisions\\CreateMissionAndVisionCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\MissionAndVisions\\CreateMissionAndVisionCommandHandler.cs",
@@ -3928,7 +4131,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 226,
+              "DocumentIndex": 238,
               "Title": "MissionAndVisionResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\MissionAndVisions\\MissionAndVisionResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\MissionAndVisions\\MissionAndVisionResult.cs",
@@ -3940,7 +4143,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 229,
+              "DocumentIndex": 241,
               "Title": "GetAllMessagesQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Messages\\GetAllMessagesQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Messages\\GetAllMessagesQueryHandler.cs",
@@ -3952,7 +4155,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 228,
+              "DocumentIndex": 240,
               "Title": "CreateMessageCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Messages\\CreateMessageCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Messages\\CreateMessageCommand.cs",
@@ -3964,7 +4167,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 227,
+              "DocumentIndex": 239,
               "Title": "UpdateMessageCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Messages\\UpdateMessageCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Messages\\UpdateMessageCommand.cs",
@@ -3976,7 +4179,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 230,
+              "DocumentIndex": 242,
               "Title": "GetByIdMessageQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Messages\\GetByIdMessageQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Messages\\GetByIdMessageQueryHandler.cs",
@@ -3988,7 +4191,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 232,
+              "DocumentIndex": 244,
               "Title": "UpdateMessageCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Messages\\UpdateMessageCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Messages\\UpdateMessageCommandHandler.cs",
@@ -4000,7 +4203,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 231,
+              "DocumentIndex": 243,
               "Title": "CreateMessageCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Messages\\CreateMessageCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Messages\\CreateMessageCommandHandler.cs",
@@ -4012,7 +4215,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 233,
+              "DocumentIndex": 245,
               "Title": "MessageResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\Messages\\MessageResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\Messages\\MessageResult.cs",
@@ -4024,7 +4227,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 235,
+              "DocumentIndex": 247,
               "Title": "GetAllLandingPagesQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\LandingPages\\GetAllLandingPagesQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\LandingPages\\GetAllLandingPagesQuery.cs",
@@ -4036,7 +4239,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 234,
+              "DocumentIndex": 246,
               "Title": "GetAllLandingPagesQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\LandingPages\\GetAllLandingPagesQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\LandingPages\\GetAllLandingPagesQueryHandler.cs",
@@ -4048,7 +4251,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 236,
+              "DocumentIndex": 248,
               "Title": "GetLandingPageByIdQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\LandingPages\\GetLandingPageByIdQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\LandingPages\\GetLandingPageByIdQueryHandler.cs",
@@ -4060,7 +4263,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 237,
+              "DocumentIndex": 249,
               "Title": "GetAllHeroSectionQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\HeroSections\\GetAllHeroSectionQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\HeroSections\\GetAllHeroSectionQueryHandler.cs",
@@ -4072,7 +4275,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 238,
+              "DocumentIndex": 250,
               "Title": "GetAllHeroSectionQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\HeroSections\\GetAllHeroSectionQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\HeroSections\\GetAllHeroSectionQuery.cs",
@@ -4084,7 +4287,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 239,
+              "DocumentIndex": 251,
               "Title": "GetByIdHeroSectionQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\HeroSections\\GetByIdHeroSectionQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\HeroSections\\GetByIdHeroSectionQueryHandler.cs",
@@ -4096,7 +4299,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 240,
+              "DocumentIndex": 252,
               "Title": "UpdateHeroSectionCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\HeroSections\\UpdateHeroSectionCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\HeroSections\\UpdateHeroSectionCommandHandler.cs",
@@ -4108,7 +4311,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 241,
+              "DocumentIndex": 253,
               "Title": "UpdateHeroSectionCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\HeroSections\\UpdateHeroSectionCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\HeroSections\\UpdateHeroSectionCommand.cs",
@@ -4120,7 +4323,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 243,
+              "DocumentIndex": 255,
               "Title": "CreateHeroSectionCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\HeroSections\\CreateHeroSectionCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\HeroSections\\CreateHeroSectionCommandHandler.cs",
@@ -4132,7 +4335,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 244,
+              "DocumentIndex": 256,
               "Title": "ResultHeroSectionDto.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\HeroSections\\ResultHeroSectionDto.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\HeroSections\\ResultHeroSectionDto.cs",
@@ -4144,7 +4347,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 242,
+              "DocumentIndex": 254,
               "Title": "CreateHeroSectionCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\HeroSections\\CreateHeroSectionCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\HeroSections\\CreateHeroSectionCommand.cs",
@@ -4156,7 +4359,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 246,
+              "DocumentIndex": 258,
               "Title": "GetAllContactsQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Contacts\\GetAllContactsQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Contacts\\GetAllContactsQueryHandler.cs",
@@ -4168,7 +4371,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 245,
+              "DocumentIndex": 257,
               "Title": "ResultContactDto.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\Contacts\\ResultContactDto.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\Contacts\\ResultContactDto.cs",
@@ -4180,7 +4383,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 247,
+              "DocumentIndex": 259,
               "Title": "GetAllContactsQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Contacts\\GetAllContactsQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Contacts\\GetAllContactsQuery.cs",
@@ -4192,7 +4395,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 248,
+              "DocumentIndex": 260,
               "Title": "GetContactByIdQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Contacts\\GetContactByIdQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Contacts\\GetContactByIdQueryHandler.cs",
@@ -4204,7 +4407,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 249,
+              "DocumentIndex": 261,
               "Title": "DeleteContactCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Contacts\\DeleteContactCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Contacts\\DeleteContactCommandHandler.cs",
@@ -4216,7 +4419,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 250,
+              "DocumentIndex": 262,
               "Title": "UpdateContactCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Contacts\\UpdateContactCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Contacts\\UpdateContactCommandHandler.cs",
@@ -4228,7 +4431,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 251,
+              "DocumentIndex": 263,
               "Title": "UpdateContactCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Contacts\\UpdateContactCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Contacts\\UpdateContactCommand.cs",
@@ -4240,7 +4443,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 253,
+              "DocumentIndex": 265,
               "Title": "CreateContactCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Contacts\\CreateContactCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Contacts\\CreateContactCommandHandler.cs",
@@ -4252,7 +4455,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 252,
+              "DocumentIndex": 264,
               "Title": "CreateContactCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Contacts\\CreateContactCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Contacts\\CreateContactCommand.cs",
@@ -4264,7 +4467,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 254,
+              "DocumentIndex": 266,
               "Title": "CreateApplymentCommandValidator.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Applyments\\CreateApplymentCommandValidator.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Applyments\\CreateApplymentCommandValidator.cs",
@@ -4276,7 +4479,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 256,
+              "DocumentIndex": 268,
               "Title": "CreateApplymentCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Applyments\\CreateApplymentCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Applyments\\CreateApplymentCommand.cs",
@@ -4288,7 +4491,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 257,
+              "DocumentIndex": 269,
               "Title": "UpdateApplymentCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Applyments\\UpdateApplymentCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Applyments\\UpdateApplymentCommandHandler.cs",
@@ -4300,7 +4503,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 255,
+              "DocumentIndex": 267,
               "Title": "CreateApplymentCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Applyments\\CreateApplymentCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Applyments\\CreateApplymentCommandHandler.cs",
@@ -4312,7 +4515,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 258,
+              "DocumentIndex": 270,
               "Title": "UpdateApplymentResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\Applyments\\UpdateApplymentResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\Applyments\\UpdateApplymentResult.cs",
@@ -4324,7 +4527,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 259,
+              "DocumentIndex": 271,
               "Title": "UpdateApplymentCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Applyments\\UpdateApplymentCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Applyments\\UpdateApplymentCommand.cs",
@@ -4336,7 +4539,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 260,
+              "DocumentIndex": 272,
               "Title": "GetApplymentByIdResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\Applyments\\GetApplymentByIdResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\Applyments\\GetApplymentByIdResult.cs",
@@ -4348,7 +4551,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 261,
+              "DocumentIndex": 273,
               "Title": "DeleteApplymentCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Applyments\\DeleteApplymentCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Applyments\\DeleteApplymentCommandHandler.cs",
@@ -4360,7 +4563,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 262,
+              "DocumentIndex": 274,
               "Title": "DeleteBlogCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Blogs\\DeleteBlogCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Blogs\\DeleteBlogCommand.cs",
@@ -4372,7 +4575,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 264,
+              "DocumentIndex": 276,
               "Title": "GetAllAdviceQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Advice\\GetAllAdviceQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Advice\\GetAllAdviceQuery.cs",
@@ -4384,7 +4587,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 263,
+              "DocumentIndex": 275,
               "Title": "GetAllAdviceResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\Advice\\GetAllAdviceResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\Advice\\GetAllAdviceResult.cs",
@@ -4396,7 +4599,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 280,
+              "DocumentIndex": 292,
               "Title": "DeleteApplymentResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\Applyments\\DeleteApplymentResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\Applyments\\DeleteApplymentResult.cs",
@@ -4408,7 +4611,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 281,
+              "DocumentIndex": 293,
               "Title": "CreateApplymentResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\Applyments\\CreateApplymentResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\Applyments\\CreateApplymentResult.cs",
@@ -4420,7 +4623,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 282,
+              "DocumentIndex": 294,
               "Title": "DeleteAdviceCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Advice\\DeleteAdviceCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Advice\\DeleteAdviceCommandHandler.cs",
@@ -4432,7 +4635,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 283,
+              "DocumentIndex": 295,
               "Title": "UpdateAdviceCommandValidator.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Advice\\UpdateAdviceCommandValidator.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Advice\\UpdateAdviceCommandValidator.cs",
@@ -4444,7 +4647,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 265,
+              "DocumentIndex": 277,
               "Title": "GetByIdAdviceQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Advice\\GetByIdAdviceQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Advice\\GetByIdAdviceQuery.cs",
@@ -4456,7 +4659,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 284,
+              "DocumentIndex": 296,
               "Title": "GetByIdAdviceQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Advice\\GetByIdAdviceQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Advice\\GetByIdAdviceQueryHandler.cs",
@@ -4468,7 +4671,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 285,
+              "DocumentIndex": 297,
               "Title": "GetByIdAdviceResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\Advice\\GetByIdAdviceResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\Advice\\GetByIdAdviceResult.cs",
@@ -4480,7 +4683,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 286,
+              "DocumentIndex": 298,
               "Title": "UpdateAdviceCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Advice\\UpdateAdviceCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Advice\\UpdateAdviceCommand.cs",
@@ -4492,7 +4695,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 267,
+              "DocumentIndex": 279,
               "Title": "CreateAdviceResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\Advice\\CreateAdviceResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\Advice\\CreateAdviceResult.cs",
@@ -4504,7 +4707,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 266,
+              "DocumentIndex": 278,
               "Title": "CreateAdviceCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Advice\\CreateAdviceCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Advice\\CreateAdviceCommandHandler.cs",
@@ -4516,7 +4719,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 287,
+              "DocumentIndex": 299,
               "Title": "CreateAdviceCommandValidator.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Advice\\CreateAdviceCommandValidator.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Advice\\CreateAdviceCommandValidator.cs",
@@ -4528,7 +4731,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 268,
+              "DocumentIndex": 280,
               "Title": "CreateAdviceCommand.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Commands\\Advice\\CreateAdviceCommand.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Commands\\Advice\\CreateAdviceCommand.cs",
@@ -4540,7 +4743,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 269,
+              "DocumentIndex": 281,
               "Title": "GetAllAboutUsQuery.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\AboutUs\\GetAllAboutUsQuery.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\AboutUs\\GetAllAboutUsQuery.cs",
@@ -4552,7 +4755,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 270,
+              "DocumentIndex": 282,
               "Title": "GetAllAboutUsQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\AboutUs\\GetAllAboutUsQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\AboutUs\\GetAllAboutUsQueryHandler.cs",
@@ -4564,7 +4767,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 271,
+              "DocumentIndex": 283,
               "Title": "GetAboutUsResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\AboutUs\\GetAboutUsResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\AboutUs\\GetAboutUsResult.cs",
@@ -4576,7 +4779,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 272,
+              "DocumentIndex": 284,
               "Title": "GetByIdAboutUsResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Results\\AboutUs\\GetByIdAboutUsResult.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Results\\AboutUs\\GetByIdAboutUsResult.cs",
@@ -4588,7 +4791,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 273,
+              "DocumentIndex": 285,
               "Title": "GetByIdAboutUsQueryHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\AboutUs\\GetByIdAboutUsQueryHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\AboutUs\\GetByIdAboutUsQueryHandler.cs",
@@ -4600,7 +4803,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 274,
+              "DocumentIndex": 286,
               "Title": "DeleteAboutUsCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\AboutUs\\DeleteAboutUsCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\AboutUs\\DeleteAboutUsCommandHandler.cs",
@@ -4612,7 +4815,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 276,
+              "DocumentIndex": 288,
               "Title": "ApplicationAssembly.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\ApplicationAssembly.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\ApplicationAssembly.cs",
@@ -4624,7 +4827,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 275,
+              "DocumentIndex": 287,
               "Title": "DependencyInjection.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\DependencyInjection.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\DependencyInjection.cs",
@@ -4636,7 +4839,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 277,
+              "DocumentIndex": 289,
               "Title": "Smbs.Application.csproj",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Smbs.Application.csproj",
               "RelativeDocumentMoniker": "Smbs.Application\\Smbs.Application.csproj",
@@ -4648,7 +4851,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 278,
+              "DocumentIndex": 290,
               "Title": "IResult.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Results\\IResult.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Results\\IResult.cs",
@@ -4660,7 +4863,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 279,
+              "DocumentIndex": 291,
               "Title": "TrainingType.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Domain\\Enums\\TrainingType.cs",
               "RelativeDocumentMoniker": "Smbs.Domain\\Enums\\TrainingType.cs",

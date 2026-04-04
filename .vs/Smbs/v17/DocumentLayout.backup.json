@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\Togrul\\source\\repos\\Smbs\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|solutionrelative:smbs.api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.application\\features\\mediatr\\handlers\\users\\createusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|solutionrelative:smbs.application\\features\\mediatr\\handlers\\users\\createusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -21,10 +25,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.application\\features\\mediatr\\queries\\users\\getuserbyusernamequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|solutionrelative:smbs.application\\features\\mediatr\\queries\\users\\getuserbyusernamequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4989570B-0D41-4E16-B544-473CEDA33D3E}|Smbs.Api\\Smbs.Api.csproj|solutionrelative:smbs.api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{130F4235-10A3-4F66-90DD-9D7F6B3C4885}|Smbs.Application\\Smbs.Application.csproj|c:\\users\\togrul\\source\\repos\\smbs\\smbs.application\\features\\mediatr\\handlers\\refreshtokens\\getrefreshtokenbytokenqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -1166,7 +1166,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 202,
-          "SelectedChildIndex": 11,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Bookmark",
@@ -1199,32 +1199,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "JwtAuthenticationService.cs",
-              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Services\\JwtAuthenticationService.cs",
-              "RelativeDocumentMoniker": "Smbs.Api\\Services\\JwtAuthenticationService.cs",
-              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Services\\JwtAuthenticationService.cs",
-              "RelativeToolTip": "Smbs.Api\\Services\\JwtAuthenticationService.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAAAB0AAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T11:34:40.077Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "GetUserByUserNameQuery.cs",
-              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Users\\GetUserByUserNameQuery.cs",
-              "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Users\\GetUserByUserNameQuery.cs",
-              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Users\\GetUserByUserNameQuery.cs",
-              "RelativeToolTip": "Smbs.Application\\Features\\MediatR\\Queries\\Users\\GetUserByUserNameQuery.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAlwBMAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T11:03:39.926Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Persistence\\Context\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Smbs.Persistence\\Context\\AppDbContext.cs",
@@ -1237,7 +1211,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "UsersController.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\UsersController.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\UsersController.cs",
@@ -1250,28 +1224,54 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "CreateUserCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Users\\CreateUserCommandHandler.cs",
               "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Handlers\\Users\\CreateUserCommandHandler.cs",
-              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Users\\CreateUserCommandHandler.cs*",
-              "RelativeToolTip": "Smbs.Application\\Features\\MediatR\\Handlers\\Users\\CreateUserCommandHandler.cs*",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAqwC8AAAAUAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Handlers\\Users\\CreateUserCommandHandler.cs",
+              "RelativeToolTip": "Smbs.Application\\Features\\MediatR\\Handlers\\Users\\CreateUserCommandHandler.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwC8AAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-23T10:56:26.089Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
               "Title": "AccountController.cs",
               "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\AccountController.cs",
               "RelativeDocumentMoniker": "Smbs.Api\\Controllers\\AccountController.cs",
               "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Controllers\\AccountController.cs",
               "RelativeToolTip": "Smbs.Api\\Controllers\\AccountController.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAQwBUAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwBQAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-23T12:15:43.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GetUserByUserNameQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Users\\GetUserByUserNameQuery.cs",
+              "RelativeDocumentMoniker": "Smbs.Application\\Features\\MediatR\\Queries\\Users\\GetUserByUserNameQuery.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Application\\Features\\MediatR\\Queries\\Users\\GetUserByUserNameQuery.cs",
+              "RelativeToolTip": "Smbs.Application\\Features\\MediatR\\Queries\\Users\\GetUserByUserNameQuery.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAlwBMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T11:03:39.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JwtAuthenticationService.cs",
+              "DocumentMoniker": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Services\\JwtAuthenticationService.cs",
+              "RelativeDocumentMoniker": "Smbs.Api\\Services\\JwtAuthenticationService.cs",
+              "ToolTip": "C:\\Users\\Togrul\\source\\repos\\Smbs\\Smbs.Api\\Services\\JwtAuthenticationService.cs",
+              "RelativeToolTip": "Smbs.Api\\Services\\JwtAuthenticationService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAB0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T11:34:40.077Z",
               "EditorCaption": ""
             },
             {
