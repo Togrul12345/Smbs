@@ -1,8 +1,8 @@
 {
   "openapi": "3.0.4",
   "info": {
-    "title": "Smbs.Api",
-    "version": "1.0"
+    "title": "KadrSensibleApi.WebAPI",
+    "version": "v1"
   },
   "paths": {
     "/api/AboutUs": {
@@ -844,6 +844,291 @@
               "text/json": {
                 "schema": {
                   "$ref": "#/components/schemas/GetApplymentByIdResultDomainSuccessDomainErrorIResult"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/BlogModules/GetAll": {
+      "get": {
+        "tags": [
+          "BlogModules"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/BlogModuleResultListDomainSuccessDomainErrorIResult"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BlogModuleResultListDomainSuccessDomainErrorIResult"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BlogModuleResultListDomainSuccessDomainErrorIResult"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/BlogModules/GetById/{id}": {
+      "get": {
+        "tags": [
+          "BlogModules"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/BlogModuleResultDomainSuccessDomainErrorIResult"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BlogModuleResultDomainSuccessDomainErrorIResult"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BlogModuleResultDomainSuccessDomainErrorIResult"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/BlogModules/GetByBlogId/{blogId}": {
+      "get": {
+        "tags": [
+          "BlogModules"
+        ],
+        "parameters": [
+          {
+            "name": "blogId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/BlogModuleResultListDomainSuccessDomainErrorIResult"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BlogModuleResultListDomainSuccessDomainErrorIResult"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BlogModuleResultListDomainSuccessDomainErrorIResult"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/BlogModules/Create": {
+      "post": {
+        "tags": [
+          "BlogModules"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateBlogModuleCommand"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateBlogModuleCommand"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateBlogModuleCommand"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/BlogModuleResultDomainSuccessDomainErrorIResult"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BlogModuleResultDomainSuccessDomainErrorIResult"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BlogModuleResultDomainSuccessDomainErrorIResult"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/BlogModules/Update": {
+      "put": {
+        "tags": [
+          "BlogModules"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateBlogModuleCommand"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateBlogModuleCommand"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateBlogModuleCommand"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/BlogModuleResultDomainSuccessDomainErrorIResult"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BlogModuleResultDomainSuccessDomainErrorIResult"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BlogModuleResultDomainSuccessDomainErrorIResult"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/BlogModules/Delete/{id}": {
+      "delete": {
+        "tags": [
+          "BlogModules"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Int32DomainSuccessDomainErrorIResult"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Int32DomainSuccessDomainErrorIResult"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Int32DomainSuccessDomainErrorIResult"
                 }
               }
             }
@@ -4518,6 +4803,90 @@
         },
         "additionalProperties": false
       },
+      "BlogModuleResult": {
+        "type": "object",
+        "properties": {
+          "blogModuleContent": {
+            "type": "string",
+            "nullable": true
+          },
+          "blogModuleBlogId": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "BlogModuleResultDomainSuccess": {
+        "type": "object",
+        "properties": {
+          "statusCode": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "message": {
+            "type": "string",
+            "nullable": true
+          },
+          "responseValue": {
+            "$ref": "#/components/schemas/BlogModuleResult"
+          }
+        },
+        "additionalProperties": false
+      },
+      "BlogModuleResultDomainSuccessDomainErrorIResult": {
+        "type": "object",
+        "properties": {
+          "isSuccess": {
+            "type": "boolean",
+            "readOnly": true
+          },
+          "success": {
+            "$ref": "#/components/schemas/BlogModuleResultDomainSuccess"
+          },
+          "error": {
+            "$ref": "#/components/schemas/DomainError"
+          }
+        },
+        "additionalProperties": false
+      },
+      "BlogModuleResultListDomainSuccess": {
+        "type": "object",
+        "properties": {
+          "statusCode": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "message": {
+            "type": "string",
+            "nullable": true
+          },
+          "responseValue": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/BlogModuleResult"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "BlogModuleResultListDomainSuccessDomainErrorIResult": {
+        "type": "object",
+        "properties": {
+          "isSuccess": {
+            "type": "boolean",
+            "readOnly": true
+          },
+          "success": {
+            "$ref": "#/components/schemas/BlogModuleResultListDomainSuccess"
+          },
+          "error": {
+            "$ref": "#/components/schemas/DomainError"
+          }
+        },
+        "additionalProperties": false
+      },
       "CreateAboutUsResult": {
         "type": "object",
         "properties": {
@@ -4718,6 +5087,20 @@
           },
           "error": {
             "$ref": "#/components/schemas/DomainError"
+          }
+        },
+        "additionalProperties": false
+      },
+      "CreateBlogModuleCommand": {
+        "type": "object",
+        "properties": {
+          "blogModuleContent": {
+            "type": "string",
+            "nullable": true
+          },
+          "blogModuleBlogId": {
+            "type": "integer",
+            "format": "int32"
           }
         },
         "additionalProperties": false
@@ -6679,6 +7062,24 @@
         },
         "additionalProperties": false
       },
+      "UpdateBlogModuleCommand": {
+        "type": "object",
+        "properties": {
+          "blogModuleId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "blogModuleContent": {
+            "type": "string",
+            "nullable": true
+          },
+          "blogModuleBlogId": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
       "UpdateContactCommand": {
         "type": "object",
         "properties": {
@@ -7085,6 +7486,19 @@
         },
         "additionalProperties": { }
       }
+    },
+    "securitySchemes": {
+      "Bearer": {
+        "type": "http",
+        "description": "Please enter token",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
+      }
     }
-  }
+  },
+  "security": [
+    {
+      "Bearer": [ ]
+    }
+  ]
 }

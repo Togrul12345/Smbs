@@ -27,6 +27,7 @@ namespace Smbs.Api.Services
                 return null;
             }
             var result = await mediator.Send(new GetUserByUserNameQuery(requestModel.UserName));
+            if (result == null || result.Success == null || result.Success.ResponseValue == null) { return null; }
             var user = new User();
             var verify = _hasher.VerifyHashedPassword(user, result.Success.ResponseValue.UserPasswordHash, requestModel.Password);
             if (result == null || verify == PasswordVerificationResult.Failed)
