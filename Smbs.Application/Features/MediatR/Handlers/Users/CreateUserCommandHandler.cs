@@ -15,30 +15,40 @@ using System.Threading.Tasks;
 
 namespace Smbs.Application.Features.MediatR.Handlers.Users
 {
-    public class CreateUserCommandHandler(IRepository<User> repository,IPasswordHasher<User> hasher) : IRequestHandler<CreateUserCommand, IResult<DomainSuccess<UserResult>, DomainError>>
+    public class CreateUserCommandHandler(IRepository<User> repository, IPasswordHasher<User> hasher) : IRequestHandler<CreateUserCommand, IResult<DomainSuccess<UserResult>, DomainError>>
     {
         public async Task<IResult<DomainSuccess<UserResult>, DomainError>> Handle(CreateUserCommand request, CancellationToken cancellationToken)
         {
-            var user = new User
+            var userByUserName = await repository.Where(u => u.UserUserName == request.UserUserName);
+            if (userByUserName != null && userByUserName.Any())
             {
-                UserUserName = request.UserUserName,
-                UserRoleId = request.UserRoleId,
-                UserLastName = request.UserLastName,
-                UserFirstName = request.UserFirstName,
-                UserEmail = request.UserEmail,
-            };
-            user.UserPasswordHash = hasher.HashPassword(user, request.UserPassword);
-           await repository.Create(user);
-            return Result.Success(DomainSuccess<UserResult>.OK(new UserResult
+                return Result.Fail<UserResult>(DomainError.BadRequest("This userName already exist"));
+            }
+            else
             {
-                UserId = user.UserId,
-                UserUserName = request.UserUserName,
-                UserRoleId = request.UserRoleId,
-                UserLastName = request.UserLastName,
-                UserFirstName = request.UserFirstName,
-                UserEmail = request.UserEmail,
-                UserPasswordHash = user.UserPasswordHash
-            }));
+                var user = new User
+                {
+                    UserUserName = request.UserUserName,
+                    UserRoleId = request.UserRoleId,
+                    UserLastName = request.UserLastName,
+                    UserFirstName = request.UserFirstName,
+                    UserEmail = request.UserEmail,
+                };
+                user.UserPasswordHash = hasher.HashPassword(user, request.UserPassword);
+                await repository.Create(user);
+                return Result.Success(DomainSuccess<UserResult>.OK(new UserResult
+                {
+                    UserId = user.UserId,
+                    UserUserName = request.UserUserName,
+                    UserRoleId = request.UserRoleId,
+                    UserLastName = request.UserLastName,
+                    UserFirstName = request.UserFirstName,
+                    UserEmail = request.UserEmail,
+                    UserPasswordHash = user.UserPasswordHash
+                }));
+
+            }
+               
         }
     }
 }
