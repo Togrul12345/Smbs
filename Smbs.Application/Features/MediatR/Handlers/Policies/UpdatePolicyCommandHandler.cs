@@ -31,7 +31,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Policies
                 
                 await repository.Update(value);
                 return Result.Success(DomainSuccess<PolicyResult>.OK(new PolicyResult
-                {
+                {PolicyId = request.PolicyId,
                     PolicyContent = request.PolicyContent,
                     PolicyIcon = request.PolicyIcon,
                     PolicyTitle = request.PolicyTitle

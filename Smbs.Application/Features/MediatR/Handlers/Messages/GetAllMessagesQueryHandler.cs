@@ -25,6 +25,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Messages
             }
             return Result.Success<List<MessageResult>>(DomainSuccess<List<MessageResult>>.OK(result.Select(a => new MessageResult
             {
+                MessageId = a.MessageId,
                 MessageContent = a.MessageContent,
                 MessageNameAndSurname = a.MessageNameAndSurname,
                 MessageEmail = a.MessageEmail,

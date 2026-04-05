@@ -25,6 +25,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Contacts
             }
             return Result.Success(DomainSuccess<List<ResultContactDto>>.OK(contacts.Select(contact => new ResultContactDto
             {
+                ContactId = contact.ContactId,
                 ContactEmail = contact.ContactEmail,
                 ContactPhoneNumber = contact.ContactPhoneNumber,
                 ContactLocation = contact.ContactLocation

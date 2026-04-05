@@ -85,6 +85,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Trainers
             // ✅ 4. Result
             var result = new TrainerResult
             {
+                TrainerId = trainer.TrainerId,
                 TrainerNameAndSurname = trainer.TrainerNameAndSurname,
                 TrainerDescription = trainer.TrainerDescription,
                 TrainerTrainingVideoUrl = trainer.TrainerTrainingVideoUrl,

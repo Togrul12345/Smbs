@@ -38,7 +38,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Advice
 
             return Result.Success(DomainSuccess<CreateAdviceResult>.OK(new CreateAdviceResult
             {
-              
+              AdviceId = request.AdviceId,
                 AdviceTitle = advice.AdviceTitle,
                 AdviceDescription = advice.AdviceDescription,
                 AdviceContent = advice.AdviceContent,

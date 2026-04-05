@@ -25,6 +25,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.MissionAndVisions
             }
             return Result.Success<MissionAndVisionResult>(DomainSuccess<MissionAndVisionResult>.OK(new MissionAndVisionResult
             {
+                MissionAndVisionId = value.MissionAndVisionId,
                 MissionAndVisionContent = value.MissionAndVisionContent,
                 MissionAndVisionIcon = value.MissionAndVisionIcon,
                 MissionAndVisionTitle = value.MissionAndVisionTitle

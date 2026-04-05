@@ -27,7 +27,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.SocialMedias
             {
                 return Result.Success(DomainSuccess<SocialMediaResult>.OK(new SocialMediaResult
                 {
-                   
+                    SocialMediaId = result.SocialMediaId,
                     SocialMediaName = result.SocialMediaName,
                     SocialMediaIcon = result.SocialMediaIcon
                 }));

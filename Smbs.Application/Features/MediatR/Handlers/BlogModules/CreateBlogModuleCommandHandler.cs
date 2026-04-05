@@ -18,14 +18,16 @@ namespace Smbs.Application.Features.MediatR.Handlers.BlogModules
     {
         public async Task<IResult<DomainSuccess<BlogModuleResult>, DomainError>> Handle(CreateBlogModuleCommand request, CancellationToken cancellationToken)
         {
-           await repository.Create(new BlogModule
-           {
-               BlogModuleBlogId = request.BlogModuleBlogId,
-               BlogModuleContent = request.BlogModuleContent
-               
-           });
+            var blogModule = new BlogModule
+            {
+                BlogModuleBlogId = request.BlogModuleBlogId,
+                BlogModuleContent = request.BlogModuleContent
+
+            };
+           await repository.Create(blogModule);
             return Result.Success<BlogModuleResult>(DomainSuccess<BlogModuleResult>.Created(new BlogModuleResult
             {
+                BlogModuleId = blogModule.BlogModuleId,
                 BlogModuleBlogId = request.BlogModuleBlogId,
                 BlogModuleContent = request.BlogModuleContent
             }, "Created successfully"));

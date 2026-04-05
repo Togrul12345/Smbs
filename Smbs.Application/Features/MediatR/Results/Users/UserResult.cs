@@ -9,6 +9,7 @@ namespace Smbs.Application.Features.MediatR.Results.Users
 {
     public class UserResult
     {
+        
         public int UserId { get; set; }
         public string UserUserName { get; set; }
         public string UserFirstName { get; set; }

@@ -27,6 +27,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Trainers
             }
             return Result.Success(DomainSuccess<TrainerResult>.OK(new TrainerResult
             {
+                TrainerId = value.TrainerId,
                 TrainerNameAndSurname = value.TrainerNameAndSurname,
                 TrainerDescription = value.TrainerDescription,
                 TrainerTrainingVideoUrl = value.TrainerTrainingVideoUrl,

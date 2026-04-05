@@ -18,14 +18,16 @@ namespace Smbs.Application.Features.MediatR.Handlers.HeroSections
     {
         public async Task<IResult<DomainSuccess<ResultHeroSectionDto>, DomainError>> Handle(CreateHeroSectionCommand request, CancellationToken cancellationToken)
         {
-           await repository.Create(new HeroSection
-           {
-               HeroSectionDescription = request.HeroSectionDescription,
-               HeroSectionTitle = request.HeroSectionTitle,
-               
-           });
+            var result = new HeroSection
+            {
+                HeroSectionDescription = request.HeroSectionDescription,
+                HeroSectionTitle = request.HeroSectionTitle,
+
+            };
+           await repository.Create(result);
             return Result.Success(DomainSuccess<ResultHeroSectionDto>.Created(new ResultHeroSectionDto
             {
+                HeroSectionId = result.HeroSectionId,
                 HeroSectionDescription = request.HeroSectionDescription,
                 HeroSectionTitle = request.HeroSectionTitle
             }, "Created successfully"));

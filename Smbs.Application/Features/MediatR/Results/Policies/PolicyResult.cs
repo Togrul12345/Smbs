@@ -8,6 +8,7 @@ namespace Smbs.Application.Features.MediatR.Results.Policies
 {
     public class PolicyResult
     {
+        public int PolicyId { get; set; }
         public string PolicyTitle { get; set; }
         public string PolicyContent { get; set; }
         public string PolicyIcon { get; set; }

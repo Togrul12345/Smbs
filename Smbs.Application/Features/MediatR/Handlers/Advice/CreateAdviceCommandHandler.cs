@@ -34,7 +34,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Advice
 
             var result = new CreateAdviceResult
             {
-                
+                AdviceId = advice.AdviceId,
                 AdviceTitle = advice.AdviceTitle,
                 AdviceDescription = advice.AdviceDescription,
                 AdviceContent = advice.AdviceContent,

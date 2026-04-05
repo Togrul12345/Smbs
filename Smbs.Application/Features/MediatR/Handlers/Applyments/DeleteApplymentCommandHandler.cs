@@ -1,31 +1,25 @@
 using MediatR;
+using Microsoft.AspNetCore.Http;
 using Smbs.Application.Features.MediatR.Commands.Applyments;
 using Smbs.Application.Features.MediatR.Results.Applyments;
+using Smbs.Domain;
 using Smbs.Domain.Entities;
 using Smbs.Domain.Interfaces;
-
+using Smbs.Domain.Results;
 
 namespace Smbs.Application.Features.MediatR.Handlers.Applyments
 {
-    public class DeleteApplymentCommandHandler : IRequestHandler<DeleteApplymentCommand, DeleteApplymentResult>
+    public class DeleteApplymentCommandHandler(IRepository<Applyment> repository) : IRequestHandler<DeleteApplymentCommand, IResult<DomainSuccess<int>, DomainError>>
     {
-        private readonly IRepository<Applyment> _repository;
-
-        public DeleteApplymentCommandHandler(IRepository<Applyment> repository)
+        public async Task<IResult<DomainSuccess<int>, DomainError>> Handle(DeleteApplymentCommand request, CancellationToken cancellationToken)
         {
-            _repository = repository;
-        }
-
-        public async Task<DeleteApplymentResult> Handle(DeleteApplymentCommand request, CancellationToken cancellationToken)
-        {
-            var applyment = await _repository.GetById(request.Id);
-            if (applyment == null)
+            var result =await repository.GetById(request.Id);
+            if(result is null)
             {
-                return new DeleteApplymentResult { Success = false, Message = "Applyment not found" };
+                return Result.Fail<int>(DomainError.NotFound("Canr be found in this id"));
             }
-
-            await _repository.Delete(applyment);
-            return new DeleteApplymentResult { Success = true };
+           await repository.Delete(result);
+            return Result.Success<int>(DomainSuccess<int>.OK(request.Id));
         }
     }
 }

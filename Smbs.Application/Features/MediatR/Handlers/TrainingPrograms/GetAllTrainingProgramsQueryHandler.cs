@@ -26,7 +26,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.TrainingPrograms
             {
                 var trainingPrograms = result.Select(tp => new TrainingProgramResult
                 {
-
+                    TrainingProgramId = tp.TrainingProgramId,
                     TrainingProgramDescription = tp.TrainingProgramDescription,
                     TrainingProgramTitle = tp.TrainingProgramTitle,
                     TrainingProgramTrainerId = tp.TrainingProgramTrainerId

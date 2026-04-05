@@ -29,7 +29,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Services
                 value.ServiceIcon = request.ServiceIcon;
                 await repository.Update(value);
                 return Result.Success(DomainSuccess<ServiceResult>.OK(new ServiceResult
-                {
+                {ServiceId = value.ServiceId,
                     ServiceTitle = request.ServiceTitle,
                     ServiceDescription = request.ServiceDescription,
                     ServiceIcon = request.ServiceIcon

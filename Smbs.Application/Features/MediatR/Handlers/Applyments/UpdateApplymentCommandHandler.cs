@@ -25,10 +25,12 @@ namespace Smbs.Application.Features.MediatR.Handlers.Applyments
             await repository.Update(applyment);
             return Result.Success(DomainSuccess<UpdateApplymentResult>.OK(new UpdateApplymentResult
             {
-                NameAndSurname = request.NameAndSurname,
-                PhoneNumber = request.PhoneNumber,
-                Email = request.Email,
-                TrainingName = request.TrainingName
+                ApplymentId = applyment.ApplymentId,
+                ApplymentType = applyment.ApplymentType,
+                ApplymentNameAndSurname = request.NameAndSurname,
+                ApplymentPhoneNumber = request.PhoneNumber,
+                ApplymentEmail = request.Email,
+                ApplymentTrainingName = request.TrainingName
             }, "Updated successfully"));
         }
     }

@@ -8,6 +8,7 @@ namespace Smbs.Application.Features.MediatR.Results.RefreshTokens
 {
     public class RefreshTokenResult
     {
+        public int RefreshTokenId { get; set; }
         public string RefreshTokenToken { get; set; }
         public DateTime RefreshTokenExpireIn { get; set; }
         public int RefreshTokenUserId { get; set; }

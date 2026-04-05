@@ -26,6 +26,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Students
             }
             return Result.Success(DomainSuccess<List<StudentResult>>.OK(result.Select(x => new StudentResult
             {
+                StudentId = x.StudentId,
                 StudentNameAndSurname = x.StudentNameAndSurname,
                 StudentCertificateNumber = x.StudentCertificateNumber,
                 StudentCertificateType = x.StudentCertificateType,

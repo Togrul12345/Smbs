@@ -17,15 +17,17 @@ namespace Smbs.Application.Features.MediatR.Handlers.TrainingPrograms
     {
         public async Task<IResult<DomainSuccess<TrainingProgramResult>, DomainError>> Handle(CreateTrainingProgramCommand request, CancellationToken cancellationToken)
         {
-           await repository.Create(new TrainingProgram
+            var program = new TrainingProgram
             {
-               TrainingProgramDescription = request.TrainingProgramDescription,
-               TrainingProgramTitle = request.TrainingProgramTitle,
-               TrainingProgramTrainerId = request.TrainingProgramTrainerId
-               
-           });
+                TrainingProgramDescription = request.TrainingProgramDescription,
+                TrainingProgramTitle = request.TrainingProgramTitle,
+                TrainingProgramTrainerId = request.TrainingProgramTrainerId
+
+            };
+           await repository.Create(program);
             return Result.Success<TrainingProgramResult>(DomainSuccess<TrainingProgramResult>.Created(new TrainingProgramResult
             {
+                TrainingProgramId = program.TrainingProgramId,
                 TrainingProgramDescription = request.TrainingProgramDescription,
                 TrainingProgramTitle = request.TrainingProgramTitle,
                 TrainingProgramTrainerId = request.TrainingProgramTrainerId

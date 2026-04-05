@@ -4174,6 +4174,282 @@
         }
       }
     },
+    "/api/TrainingPrograms/GetAll": {
+      "get": {
+        "tags": [
+          "TrainingPrograms"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetAboutUsResultListDomainSuccessDomainErrorIResult"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetAboutUsResultListDomainSuccessDomainErrorIResult"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetAboutUsResultListDomainSuccessDomainErrorIResult"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/TrainingPrograms/GetById": {
+      "get": {
+        "tags": [
+          "TrainingPrograms"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetByIdAboutUsResultDomainSuccessDomainErrorIResult"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetByIdAboutUsResultDomainSuccessDomainErrorIResult"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetByIdAboutUsResultDomainSuccessDomainErrorIResult"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/TrainingPrograms/Update": {
+      "put": {
+        "tags": [
+          "TrainingPrograms"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "TrainingProgramId": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "TrainingProgramTitle": {
+                    "type": "string"
+                  },
+                  "TrainingProgramDescription": {
+                    "type": "string"
+                  },
+                  "TrainingProgramTrainerId": {
+                    "type": "integer",
+                    "format": "int32"
+                  }
+                }
+              },
+              "encoding": {
+                "TrainingProgramId": {
+                  "style": "form"
+                },
+                "TrainingProgramTitle": {
+                  "style": "form"
+                },
+                "TrainingProgramDescription": {
+                  "style": "form"
+                },
+                "TrainingProgramTrainerId": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/UpdateAboutUsResultDomainSuccessDomainErrorIResult"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UpdateAboutUsResultDomainSuccessDomainErrorIResult"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UpdateAboutUsResultDomainSuccessDomainErrorIResult"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/TrainingPrograms/Delete": {
+      "delete": {
+        "tags": [
+          "TrainingPrograms"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Int32DomainSuccessDomainErrorIResult"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Int32DomainSuccessDomainErrorIResult"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Int32DomainSuccessDomainErrorIResult"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/TrainingPrograms/Create": {
+      "post": {
+        "tags": [
+          "TrainingPrograms"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "TrainingProgramTitle": {
+                    "type": "string"
+                  },
+                  "TrainingProgramDescription": {
+                    "type": "string"
+                  },
+                  "TrainingProgramTrainerId": {
+                    "type": "integer",
+                    "format": "int32"
+                  }
+                }
+              },
+              "encoding": {
+                "TrainingProgramTitle": {
+                  "style": "form"
+                },
+                "TrainingProgramDescription": {
+                  "style": "form"
+                },
+                "TrainingProgramTrainerId": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreateAboutUsResultDomainSuccessDomainErrorIResult"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreateAboutUsResultDomainSuccessDomainErrorIResult"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreateAboutUsResultDomainSuccessDomainErrorIResult"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/Trainings/GetAll": {
       "get": {
         "tags": [
@@ -4806,6 +5082,10 @@
       "BlogModuleResult": {
         "type": "object",
         "properties": {
+          "blogModuleId": {
+            "type": "integer",
+            "format": "int32"
+          },
           "blogModuleContent": {
             "type": "string",
             "nullable": true
@@ -4890,6 +5170,10 @@
       "CreateAboutUsResult": {
         "type": "object",
         "properties": {
+          "aboutUsId": {
+            "type": "integer",
+            "format": "int32"
+          },
           "title": {
             "type": "string",
             "nullable": true
@@ -4967,6 +5251,10 @@
       "CreateAdviceResult": {
         "type": "object",
         "properties": {
+          "adviceId": {
+            "type": "integer",
+            "format": "int32"
+          },
           "adviceTitle": {
             "type": "string",
             "nullable": true
@@ -5051,9 +5339,28 @@
       "CreateApplymentResult": {
         "type": "object",
         "properties": {
-          "id": {
+          "applymentId": {
             "type": "integer",
             "format": "int32"
+          },
+          "applymentNameAndSurname": {
+            "type": "string",
+            "nullable": true
+          },
+          "applymentPhoneNumber": {
+            "type": "string",
+            "nullable": true
+          },
+          "applymentType": {
+            "$ref": "#/components/schemas/TrainingType"
+          },
+          "applymentEmail": {
+            "type": "string",
+            "nullable": true
+          },
+          "applymentTrainingName": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -5344,11 +5651,19 @@
       "GetAboutUsResult": {
         "type": "object",
         "properties": {
+          "aboutUsId": {
+            "type": "integer",
+            "format": "int32"
+          },
           "title": {
             "type": "string",
             "nullable": true
           },
           "content": {
+            "type": "string",
+            "nullable": true
+          },
+          "image": {
             "type": "string",
             "nullable": true
           }
@@ -5395,7 +5710,7 @@
       "GetAllAdviceResult": {
         "type": "object",
         "properties": {
-          "id": {
+          "adviceId": {
             "type": "integer",
             "format": "int32"
           },
@@ -5462,23 +5777,26 @@
       "GetApplymentByIdResult": {
         "type": "object",
         "properties": {
-          "id": {
+          "applymentId": {
             "type": "integer",
             "format": "int32"
           },
-          "nameAndSurname": {
+          "applymentNameAndSurname": {
             "type": "string",
             "nullable": true
           },
-          "phoneNumber": {
+          "applymentPhoneNumber": {
             "type": "string",
             "nullable": true
           },
-          "email": {
+          "applymentType": {
+            "$ref": "#/components/schemas/TrainingType"
+          },
+          "applymentEmail": {
             "type": "string",
             "nullable": true
           },
-          "trainingName": {
+          "applymentTrainingName": {
             "type": "string",
             "nullable": true
           }
@@ -5558,11 +5876,19 @@
       "GetByIdAboutUsResult": {
         "type": "object",
         "properties": {
+          "aboutUsId": {
+            "type": "integer",
+            "format": "int32"
+          },
           "title": {
             "type": "string",
             "nullable": true
           },
           "content": {
+            "type": "string",
+            "nullable": true
+          },
+          "image": {
             "type": "string",
             "nullable": true
           }
@@ -5702,6 +6028,10 @@
       "LandingPageResult": {
         "type": "object",
         "properties": {
+          "landingPageId": {
+            "type": "integer",
+            "format": "int32"
+          },
           "landingPageTitle": {
             "type": "string",
             "nullable": true
@@ -5830,6 +6160,10 @@
       "MessageResult": {
         "type": "object",
         "properties": {
+          "messageId": {
+            "type": "integer",
+            "format": "int32"
+          },
           "messageNameAndSurname": {
             "type": "string",
             "nullable": true
@@ -5926,6 +6260,10 @@
       "MissionAndVisionResult": {
         "type": "object",
         "properties": {
+          "missionAndVisionId": {
+            "type": "integer",
+            "format": "int32"
+          },
           "missionAndVisionTitle": {
             "type": "string",
             "nullable": true
@@ -6014,6 +6352,10 @@
       "PolicyResult": {
         "type": "object",
         "properties": {
+          "policyId": {
+            "type": "integer",
+            "format": "int32"
+          },
           "policyTitle": {
             "type": "string",
             "nullable": true
@@ -6102,6 +6444,10 @@
       "ProgramDownloadingResult": {
         "type": "object",
         "properties": {
+          "programDownloadingId": {
+            "type": "integer",
+            "format": "int32"
+          },
           "programDownloadingName": {
             "type": "string",
             "nullable": true
@@ -6208,6 +6554,10 @@
       "ResultBlogDto": {
         "type": "object",
         "properties": {
+          "blogId": {
+            "type": "integer",
+            "format": "int32"
+          },
           "blogTitle": {
             "type": "string",
             "nullable": true
@@ -6307,6 +6657,10 @@
       "ResultContactDto": {
         "type": "object",
         "properties": {
+          "contactId": {
+            "type": "integer",
+            "format": "int32"
+          },
           "contactPhoneNumber": {
             "type": "string",
             "nullable": true
@@ -6395,6 +6749,10 @@
       "ResultHeroSectionDto": {
         "type": "object",
         "properties": {
+          "heroSectionId": {
+            "type": "integer",
+            "format": "int32"
+          },
           "heroSectionTitle": {
             "type": "string",
             "nullable": true
@@ -6479,6 +6837,10 @@
       "ServiceResult": {
         "type": "object",
         "properties": {
+          "serviceId": {
+            "type": "integer",
+            "format": "int32"
+          },
           "serviceTitle": {
             "type": "string",
             "nullable": true
@@ -6567,6 +6929,10 @@
       "SocialMediaResult": {
         "type": "object",
         "properties": {
+          "socialMediaId": {
+            "type": "integer",
+            "format": "int32"
+          },
           "socialMediaName": {
             "type": "string",
             "nullable": true
@@ -6651,6 +7017,10 @@
       "StudentResult": {
         "type": "object",
         "properties": {
+          "studentId": {
+            "type": "integer",
+            "format": "int32"
+          },
           "studentNameAndSurname": {
             "type": "string",
             "nullable": true
@@ -6751,6 +7121,10 @@
       "TrainingResult": {
         "type": "object",
         "properties": {
+          "trainingId": {
+            "type": "integer",
+            "format": "int32"
+          },
           "trainingTitle": {
             "type": "string",
             "nullable": true
@@ -7002,27 +7376,26 @@
       "UpdateApplymentResult": {
         "type": "object",
         "properties": {
-          "id": {
+          "applymentId": {
             "type": "integer",
             "format": "int32"
           },
-          "nameAndSurname": {
+          "applymentNameAndSurname": {
             "type": "string",
             "nullable": true
           },
-          "phoneNumber": {
+          "applymentPhoneNumber": {
             "type": "string",
             "nullable": true
           },
-          "type": {
-            "type": "integer",
-            "format": "int32"
+          "applymentType": {
+            "$ref": "#/components/schemas/TrainingType"
           },
-          "email": {
+          "applymentEmail": {
             "type": "string",
             "nullable": true
           },
-          "trainingName": {
+          "applymentTrainingName": {
             "type": "string",
             "nullable": true
           }
@@ -7409,6 +7782,10 @@
       "UserRoleResult": {
         "type": "object",
         "properties": {
+          "userRoleId": {
+            "type": "integer",
+            "format": "int32"
+          },
           "userRoleName": {
             "type": "string",
             "nullable": true

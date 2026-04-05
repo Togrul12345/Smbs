@@ -24,6 +24,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Blogs
             }
             return Result.Success(DomainSuccess<List<ResultBlogDto>>.OK(result.Select(blog => new ResultBlogDto
             {
+                BlogId = blog.BlogId,
                 BlogTitle = blog.BlogTitle,
                 BlogDescription = blog.BlogDescription,
                 BlogImage= blog.BlogImage,

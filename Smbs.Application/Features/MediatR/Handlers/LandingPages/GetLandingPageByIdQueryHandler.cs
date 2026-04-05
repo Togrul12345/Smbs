@@ -25,6 +25,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.LandingPages
             }
             return Result.Success<LandingPageResult>(DomainSuccess<LandingPageResult>.OK(new LandingPageResult
             {
+                LandingPageId = value.LandingPageId,
                 LandingPageButton = value.LandingPageButton,
                 LandingPageTitle = value.LandingPageTitle,
                 LandingPageDescription = value.LandingPageDescription,

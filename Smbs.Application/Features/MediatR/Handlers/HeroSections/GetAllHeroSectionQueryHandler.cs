@@ -25,6 +25,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.HeroSections
             }
             return Result.Success(DomainSuccess<List<ResultHeroSectionDto>>.OK(value.Select(heroSection => new ResultHeroSectionDto
             {
+                HeroSectionId = heroSection.HeroSectionId,
                 HeroSectionTitle = heroSection.HeroSectionTitle,
                 HeroSectionDescription = heroSection.HeroSectionDescription
             }).ToList(), "Retrieved successfully"));

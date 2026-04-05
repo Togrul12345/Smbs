@@ -18,22 +18,24 @@ namespace Smbs.Application.Features.MediatR.Handlers.Messages
     {
         public async Task<IResult<DomainSuccess<MessageResult>, DomainError>> Handle(CreateMessageCommand request, CancellationToken cancellationToken)
         {
-           await repository.Create(new Message
+            var message = new Message
             {
                 MessageContent = request.MessageContent,
                 MessageEmail = request.MessageEmail,
                 MessageNameAndSurname = request.MessageNameAndSurname,
                 MessagePhoneNumber = request.MessagePhoneNumber,
                 MessageSubject = request.MessageSubject,
-            });
+            };
+            await repository.Create(message);
             return Result.Success<MessageResult>(DomainSuccess<MessageResult>.Created(new MessageResult
             {
+                MessageId = message.MessageId,
                 MessageContent = request.MessageContent,
                 MessageEmail = request.MessageEmail,
                 MessageSubject = request.MessageSubject,
                 MessagePhoneNumber = request.MessagePhoneNumber,
                 MessageNameAndSurname = request.MessageNameAndSurname,
-            },"Created Successfully"));
+            }, "Created Successfully"));
         }
     }
 }

@@ -9,6 +9,7 @@ namespace Smbs.Application.Features.MediatR.Results.Trainers
 {
     public class TrainerResult
     {
+        public int TrainerId { get; set; }
         public string TrainerNameAndSurname { get; set; }
         public string TrainerDescription { get; set; }
         public string TrainerImgUrl { get; set; }

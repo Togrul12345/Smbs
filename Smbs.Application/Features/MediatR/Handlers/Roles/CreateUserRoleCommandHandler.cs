@@ -18,12 +18,13 @@ namespace Smbs.Application.Features.MediatR.Handlers.Roles
     {
         public async Task<IResult<DomainSuccess<UserRoleResult>, DomainError>> Handle(CreateUserRoleCommand request, CancellationToken cancellationToken)
         {
-            await repository.Create(new UserRole
+            var role = new UserRole
             {
                 UserRoleName = request.UserRoleName
-            });
+            };
+            await repository.Create(role);
             return Result.Success<UserRoleResult>(DomainSuccess<UserRoleResult>.OK(new UserRoleResult
-            {
+            {UserRoleId=role.UserRoleId,
                 UserRoleName = request.UserRoleName
             }));
         }

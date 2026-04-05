@@ -26,6 +26,8 @@ namespace Smbs.Application.Features.MediatR.Handlers.Trainings
             {
                 return Result.Success(DomainSuccess<List<TrainingResult>>.OK(result.Select(x => new TrainingResult
                 {
+                    TrainingId = x.TrainingId,
+                    TrainingImage = x.TrainingImage,
                     TrainingWorkOpportunity = x.TrainingWorkOpportunity,
                     TrainingFormat = x.TrainingFormat,
                     TrainingPrice = x.TrainingPrice,

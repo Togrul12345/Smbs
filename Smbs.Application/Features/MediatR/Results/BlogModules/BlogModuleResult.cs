@@ -8,6 +8,7 @@ namespace Smbs.Application.Features.MediatR.Results.BlogModules
 {
     public class BlogModuleResult
     {
+        public int BlogModuleId { get; set; }
         public string BlogModuleContent { get; set; }
         public int BlogModuleBlogId { get; set; }
     }

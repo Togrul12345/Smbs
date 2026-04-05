@@ -27,7 +27,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.ProgramDownloadings
             {
                 return Result.Success(DomainSuccess<ProgramDownloadingResult>.OK(new ProgramDownloadingResult
                 {
-
+                    ProgramDownloadingId = value.ProgramDownloadingId,
                     ProgramDownloadingBrochureTitle = value.ProgramDownloadingBrochureTitle,
                     ProgramDownloadingEmail = value.ProgramDownloadingEmail,
                     ProgramDownloadingName = value.ProgramDownloadingName,

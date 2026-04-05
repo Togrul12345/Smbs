@@ -8,6 +8,7 @@ namespace Smbs.Application.Features.MediatR.Results.MissionAndVisions
 {
     public class MissionAndVisionResult
     {
+        public int MissionAndVisionId { get; set; }
         public string MissionAndVisionTitle { get; set; }
         public string MissionAndVisionContent { get; set; }
         public string MissionAndVisionIcon { get; set; }

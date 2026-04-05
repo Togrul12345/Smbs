@@ -24,6 +24,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.RefreshTokens
             }
             return Result.Success<RefreshTokenResult>(DomainSuccess<RefreshTokenResult>.OK(new RefreshTokenResult
             {
+                RefreshTokenId = refreshToken.RefreshTokenId,
                 RefreshTokenExpireIn = refreshToken.RefreshTokenExpireIn,
                 RefreshTokenToken = refreshToken.RefreshTokenToken,
                 RefreshTokenUserId = refreshToken.RefreshTokenUserId

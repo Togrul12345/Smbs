@@ -26,6 +26,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.BlogModules
             {
                 return Result.Success(DomainSuccess<List<BlogModuleResult>>.OK(value.Select(x => new BlogModuleResult
                 {
+                    BlogModuleId = x.BlogModuleId,
                     BlogModuleBlogId = x.BlogModuleBlogId,
                     BlogModuleContent = x.BlogModuleContent,
                 }).ToList(), "Blog modules retrieved successfully"));

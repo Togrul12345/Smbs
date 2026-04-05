@@ -31,7 +31,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.BlogModules
             });
             return Result.Success<BlogModuleResult>(DomainSuccess<BlogModuleResult>.OK(new BlogModuleResult
             {
-                
+                BlogModuleId = request.BlogModuleId,
                 BlogModuleBlogId = request.BlogModuleId,
                 BlogModuleContent = request.BlogModuleContent,
             }, "Updated successfully"));

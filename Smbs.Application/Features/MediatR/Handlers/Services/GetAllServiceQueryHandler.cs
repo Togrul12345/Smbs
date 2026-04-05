@@ -27,6 +27,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Services
             {
                 return Result.Success(DomainSuccess<List<ServiceResult>>.OK(result.Select(x => new ServiceResult
                 {
+                    ServiceId = x.ServiceId,
                     ServiceTitle = x.ServiceTitle,
                     ServiceDescription = x.ServiceDescription,
                     ServiceIcon = x.ServiceIcon

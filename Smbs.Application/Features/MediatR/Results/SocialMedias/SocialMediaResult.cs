@@ -8,6 +8,7 @@ namespace Smbs.Application.Features.MediatR.Results.SocialMedias
 {
     public class SocialMediaResult
     {
+        public int SocialMediaId { get; set; }
         public string SocialMediaName { get; set; }
         public string SocialMediaIcon { get; set; }
     }

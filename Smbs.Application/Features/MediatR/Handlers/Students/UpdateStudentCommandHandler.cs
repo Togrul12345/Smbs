@@ -36,6 +36,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Students
             await repository.Update(user);
             return Result.Success(DomainSuccess<StudentResult>.OK(new StudentResult
             {
+                StudentId = user.StudentId,
                 StudentNameAndSurname = user.StudentNameAndSurname,
                 StudentCertificateGivingTime = user.StudentCertificateGivingTime,
                 StudentCertificateNumber = user.StudentCertificateNumber,

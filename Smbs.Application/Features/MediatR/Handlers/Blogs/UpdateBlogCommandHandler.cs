@@ -73,6 +73,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Blogs
             // 🔹 5. Response DTO
             var dto = new ResultBlogDto
             {
+                BlogId = blog.BlogId,
                 BlogTitle = blog.BlogTitle,
                 BlogDescription = blog.BlogDescription,
                 BlogImage = blog.BlogImage,

@@ -22,6 +22,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Applyments
         {
             var applyment = new Applyment
             {
+               
                 ApplymentNameAndSurname = request.NameAndSurname,
                 ApplymentPhoneNumber = request.PhoneNumber,
                 ApplymentType = (TrainingType)request.Type,
@@ -30,7 +31,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Applyments
             };
 
             await _repository.Create(applyment);
-            return Result.Success(DomainSuccess<CreateApplymentResult>.Created( new CreateApplymentResult { Id = applyment.ApplymentId },"Created"));
+            return Result.Success(DomainSuccess<CreateApplymentResult>.Created( new CreateApplymentResult { ApplymentId = applyment.ApplymentId ,ApplymentEmail=applyment.ApplymentEmail,ApplymentNameAndSurname=applyment.ApplymentNameAndSurname,ApplymentPhoneNumber=applyment.ApplymentPhoneNumber,ApplymentTrainingName=applyment.ApplymentTrainingName,ApplymentType=applyment.ApplymentType},"Created"));
         }
     }
 }

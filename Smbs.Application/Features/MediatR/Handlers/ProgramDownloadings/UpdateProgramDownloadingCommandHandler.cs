@@ -33,6 +33,8 @@ namespace Smbs.Application.Features.MediatR.Handlers.ProgramDownloadings
                 await repository.Update(value);
                 return Result.Success(DomainSuccess<ProgramDownloadingResult>.OK(new ProgramDownloadingResult
                 {
+                    ProgramDownloadingId = request.ProgramDownloadingId,
+                    ProgramDownloadingEmail = request.ProgramDownloadingEmail,
                     ProgramDownloadingBrochureTitle = request.ProgramDownloadingBrochureTitle,
                     ProgramDownloadingSurname = request.ProgramDownloadingSurname,
                     ProgramDownloadingPhoneNumber = request.ProgramDownloadingPhoneNumber,

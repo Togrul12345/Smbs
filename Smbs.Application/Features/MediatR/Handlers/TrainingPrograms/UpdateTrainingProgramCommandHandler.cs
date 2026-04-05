@@ -31,7 +31,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.TrainingPrograms
             });
             return Result.Success<TrainingProgramResult>(DomainSuccess<TrainingProgramResult>.OK(new TrainingProgramResult
             {
-               
+                TrainingProgramId = request.TrainingProgramId,
                 TrainingProgramDescription = request.TrainingProgramDescription,
                 TrainingProgramTitle = request.TrainingProgramTitle,
                 TrainingProgramTrainerId = request.TrainingProgramTrainerId

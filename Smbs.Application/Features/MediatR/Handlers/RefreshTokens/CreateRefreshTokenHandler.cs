@@ -17,14 +17,16 @@ namespace Smbs.Application.Features.MediatR.Handlers.RefreshTokens
     {
         public async Task<IResult<DomainSuccess<RefreshTokenResult>, DomainError>> Handle(CreateRefreshTokenCommand request, CancellationToken cancellationToken)
         {
-            await repository.Create(new RefreshToken
+            var token = new RefreshToken
             {
                 RefreshTokenToken = request.RefreshTokenToken,
                 RefreshTokenUserId = request.RefreshTokenUserId,
                 RefreshTokenExpireIn = request.RefreshTokenExpireIn
-            });
+            };
+            await repository.Create(token);
             return Result.Success<RefreshTokenResult>(DomainSuccess<RefreshTokenResult>.OK(new RefreshTokenResult()
             {
+                RefreshTokenId = token.RefreshTokenId,
                 RefreshTokenExpireIn = request.RefreshTokenExpireIn,
                 RefreshTokenToken = request.RefreshTokenToken,
                 RefreshTokenUserId = request.RefreshTokenUserId

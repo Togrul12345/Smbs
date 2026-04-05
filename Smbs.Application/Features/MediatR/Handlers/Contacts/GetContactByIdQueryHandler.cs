@@ -24,7 +24,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Contacts
                 return Result.Fail<ResultContactDto>(DomainError.NotFound("Contact not found"));
             }
             return Result.Success(DomainSuccess<ResultContactDto>.OK(new ResultContactDto
-            {
+            {ContactId = contact.ContactId,
                 ContactEmail = contact.ContactEmail,
                 ContactPhoneNumber = contact.ContactPhoneNumber,
                 ContactLocation = contact.ContactLocation

@@ -25,7 +25,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Messages
                 return Result.Fail<MessageResult>(DomainError.NotFound("Message not found in given id"));
             }
             return Result.Success<MessageResult>(DomainSuccess<MessageResult>.OK(new MessageResult
-            {
+            {MessageId = message.MessageId,
                 MessageContent = message.MessageContent,
                 MessageEmail = message.MessageEmail,
                 MessageNameAndSurname = message.MessageNameAndSurname,

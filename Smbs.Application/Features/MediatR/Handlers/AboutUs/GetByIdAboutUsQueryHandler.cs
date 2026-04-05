@@ -22,7 +22,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.AboutUs
             {
                 return Result.Fail<GetByIdAboutUsResult>(DomainError.NotFound($"AboutUs with ID {request.Id} was not found."));
             }
-            return Result.Success<GetByIdAboutUsResult>(DomainSuccess<GetByIdAboutUsResult>.Accepted(new GetByIdAboutUsResult { Content=value.AboutUsContent,Title=value.AboutUsTitle},"Accepted successfully"));
+            return Result.Success<GetByIdAboutUsResult>(DomainSuccess<GetByIdAboutUsResult>.Accepted(new GetByIdAboutUsResult {AboutUsId=value.AboutUsId, Content=value.AboutUsContent,Title=value.AboutUsTitle},"Accepted successfully"));
         }
     }
 }

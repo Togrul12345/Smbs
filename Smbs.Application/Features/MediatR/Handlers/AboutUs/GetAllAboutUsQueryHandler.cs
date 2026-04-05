@@ -20,7 +20,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.AboutUs
             var values = await repository.GetAll();
             return Result.Success(DomainSuccess<List<GetAboutUsResult>>.OK(values.Select(x => new GetAboutUsResult
             {
-               
+                AboutUsId = x.AboutUsId,
                 Title = x.AboutUsTitle,
                 Content = x.AboutUsContent
             }).ToList()));

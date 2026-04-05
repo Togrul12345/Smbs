@@ -18,14 +18,16 @@ namespace Smbs.Application.Features.MediatR.Handlers.Policies
     {
         public async Task<IResult<DomainSuccess<PolicyResult>, DomainError>> Handle(CreatePolicyCommand request, CancellationToken cancellationToken)
         {
-            await repository.Create(new Policy
+            var result = new Policy
             {
                 PolicyContent = request.PolicyContent,
                 PolicyIcon = request.PolicyIcon,
                 PolicyTitle = request.PolicyTitle
-            });
+            };
+            await repository.Create(result);
             return Result.Success(DomainSuccess<PolicyResult>.Created(new PolicyResult
             {
+                PolicyId = result.PolicyId,
                 PolicyContent = request.PolicyContent,
                 PolicyIcon = request.PolicyIcon,
                 PolicyTitle = request.PolicyTitle

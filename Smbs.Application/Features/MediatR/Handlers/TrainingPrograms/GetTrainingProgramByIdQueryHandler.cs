@@ -25,7 +25,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.TrainingPrograms
             else
             {
                 var trainingProgram = new TrainingProgramResult
-                {
+                {TrainingProgramId = result.TrainingProgramId,
                     TrainingProgramDescription = result.TrainingProgramDescription,
                     TrainingProgramTitle = result.TrainingProgramTitle,
                     TrainingProgramTrainerId = result.TrainingProgramTrainerId

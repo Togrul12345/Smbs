@@ -25,10 +25,12 @@ namespace Smbs.Application.Features.MediatR.Handlers.Applyments
             }
             return Result.Success<List<GetApplymentByIdResult>>(DomainSuccess<List<GetApplymentByIdResult>>.OK(result.Select(a => new GetApplymentByIdResult
             {
-                NameAndSurname = a.ApplymentNameAndSurname,
-                Email = a.ApplymentEmail,
-                PhoneNumber = a.ApplymentPhoneNumber,
-                TrainingName = a.ApplymentTrainingName
+                ApplymentId = a.ApplymentId,
+                ApplymentType = a.ApplymentType,
+                ApplymentNameAndSurname = a.ApplymentNameAndSurname,
+                ApplymentEmail = a.ApplymentEmail,
+                ApplymentPhoneNumber = a.ApplymentPhoneNumber,
+                ApplymentTrainingName = a.ApplymentTrainingName
             }).ToList(), "found successfully"));
         }
     }

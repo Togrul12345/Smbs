@@ -33,6 +33,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Students
            await repository.Create(user);
             return Result.Success<StudentResult>(DomainSuccess<StudentResult>.Created(new StudentResult
             {
+                StudentId = user.StudentId,
                 StudentNameAndSurname = user.StudentNameAndSurname,
                 StudentCertificateNumber = user.StudentCertificateNumber,
                 StudentCertificateType = user.StudentCertificateType,

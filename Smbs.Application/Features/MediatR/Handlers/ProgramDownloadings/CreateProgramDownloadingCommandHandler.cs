@@ -18,16 +18,18 @@ namespace Smbs.Application.Features.MediatR.Handlers.ProgramDownloadings
     {
         public async Task<IResult<DomainSuccess<ProgramDownloadingResult>, DomainError>> Handle(CreateProgramDownloadingCommand request, CancellationToken cancellationToken)
         {
-            await repository.Create(new ProgramDownloading
+            var result = new ProgramDownloading
             {
                 ProgramDownloadingBrochureTitle = request.ProgramDownloadingBrochureTitle,
                 ProgramDownloadingEmail = request.ProgramDownloadingEmail,
                 ProgramDownloadingName = request.ProgramDownloadingName,
                 ProgramDownloadingPhoneNumber = request.ProgramDownloadingPhoneNumber,
                 ProgramDownloadingSurname = request.ProgramDownloadingSurname
-            });
+            };
+            await repository.Create(result);
             return Result.Success(DomainSuccess<ProgramDownloadingResult>.Created(new ProgramDownloadingResult
             {
+                ProgramDownloadingId = result.ProgramDownloadingId,
                 ProgramDownloadingBrochureTitle = request.ProgramDownloadingBrochureTitle,
                 ProgramDownloadingEmail = request.ProgramDownloadingEmail,
                 ProgramDownloadingName = request.ProgramDownloadingName,

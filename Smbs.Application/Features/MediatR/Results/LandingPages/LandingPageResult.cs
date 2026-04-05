@@ -8,6 +8,7 @@ namespace Smbs.Application.Features.MediatR.Results.LandingPages
 {
     public class LandingPageResult
     {
+        public int LandingPageId { get; set; }
         public string LandingPageTitle { get; set; }
         public string LandingPageDescription { get; set; }
         public string LandingPageButton { get; set; }

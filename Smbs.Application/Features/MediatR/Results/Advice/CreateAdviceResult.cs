@@ -8,6 +8,7 @@ namespace Smbs.Application.Features.MediatR.Results.Advice
 {
     public class CreateAdviceResult
     {
+        public int AdviceId { get; set; }
         public string AdviceTitle { get; set; }
         public string AdviceDescription { get; set; }
         public string AdviceContent { get; set; }

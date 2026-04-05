@@ -60,7 +60,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.LandingPages
 
             // 🔹 4. Response DTO
             var dto = new LandingPageResult
-            {
+            {LandingPageId = landingPage.LandingPageId,
                 LandingPageTitle = landingPage.LandingPageTitle,
                 LandingPageDescription = landingPage.LandingPageDescription,
                 LandingPageButton = landingPage.LandingPageButton,

@@ -28,6 +28,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Policies
             {
                 return Result.Success(DomainSuccess<PolicyResult>.OK(new PolicyResult
                 {
+                    PolicyId = value.PolicyId,
                     PolicyContent = value.PolicyContent,
                     PolicyIcon = value.PolicyIcon,
                     PolicyTitle = value.PolicyTitle

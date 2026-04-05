@@ -31,7 +31,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Advice
 
             var result = adviceList.Select(advice => new GetAllAdviceResult
             {
-                Id = advice.AdviceId,
+                AdviceId = advice.AdviceId,
                 Title = advice.AdviceTitle,
                 Description = advice.AdviceDescription,
                 Content = advice.AdviceContent,

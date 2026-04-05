@@ -17,13 +17,15 @@ namespace Smbs.Application.Features.MediatR.Handlers.SocialMedias
     {
         public async Task<IResult<DomainSuccess<SocialMediaResult>, DomainError>> Handle(CreateSocialMediaCommand request, CancellationToken cancellationToken)
         {
-            await repository.Create(new SocialMedia
+            var media = new SocialMedia
             {
                 SocialMediaName = request.SocialMediaName,
                 SocialMediaIcon = request.SocialMediaIcon
-            });
+            };
+            await repository.Create(media);
             return  Result.Success(DomainSuccess<SocialMediaResult>.OK(new SocialMediaResult
             {
+                SocialMediaId = media.SocialMediaId,
                 SocialMediaName = request.SocialMediaName,
                 SocialMediaIcon = request.SocialMediaIcon
             }));

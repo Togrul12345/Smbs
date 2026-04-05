@@ -30,6 +30,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.MissionANdVisions
                 MissionAndVisionTitle = request.MissionAndVisionTitle,
             });
             return Result.Success<MissionAndVisionResult>(DomainSuccess<MissionAndVisionResult>.OK(new MissionAndVisionResult {
+                MissionAndVisionId = request.MissionAndVisionId,
                 MissionAndVisionTitle = request.MissionAndVisionTitle,
                 MissionAndVisionContent = request.MissionAndVisionContent,
                 MissionAndVisionIcon = request.MissionAndVisionIcon,

@@ -32,6 +32,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Contacts
             });
             return Result.Success(DomainSuccess<ResultContactDto>.OK(new ResultContactDto
             {
+                ContactId = request.ContactId,
                 ContactEmail = request.ContactEmail,
                 ContactPhoneNumber = request.ContactPhoneNumber,
                 ContactLocation = request.ContactLocation

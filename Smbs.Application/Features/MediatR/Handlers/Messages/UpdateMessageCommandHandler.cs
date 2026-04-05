@@ -34,6 +34,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Messages
             });
             return Result.Success<MessageResult>(DomainSuccess<MessageResult>.OK(new MessageResult
             {
+                MessageId = request.MessageId,
                 MessageSubject = request.MessageSubject,
                 MessageContent = request.MessageContent,
                 MessagePhoneNumber = request.MessagePhoneNumber,

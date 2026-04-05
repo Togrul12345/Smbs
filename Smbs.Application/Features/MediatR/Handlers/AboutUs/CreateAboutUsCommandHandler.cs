@@ -58,6 +58,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.AboutUs
             // 4️⃣ Response DTO
             var dto = new CreateAboutUsResult
             {
+                AboutUsId = aboutUs.AboutUsId,
                 Title = aboutUs.AboutUsTitle,
                 Content = aboutUs.AboutUsContent,
                 Image = aboutUs.AboutUsImage

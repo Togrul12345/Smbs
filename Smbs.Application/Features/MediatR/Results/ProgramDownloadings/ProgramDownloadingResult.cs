@@ -8,6 +8,7 @@ namespace Smbs.Application.Features.MediatR.Results.ProgramDownloadings
 {
     public class ProgramDownloadingResult
     {
+        public int ProgramDownloadingId { get; set; }
         public string ProgramDownloadingName { get; set; }
         public string ProgramDownloadingSurname { get; set; }
         public string ProgramDownloadingEmail { get; set; }

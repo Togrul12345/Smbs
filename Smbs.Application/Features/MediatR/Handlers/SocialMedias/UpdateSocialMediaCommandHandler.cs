@@ -30,6 +30,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.SocialMedias
                 await repository.Update(result);
                 return Result.Success(DomainSuccess<SocialMediaResult>.OK(new SocialMediaResult
                 {
+                    SocialMediaId = request.SocialMediaId,
 
                     SocialMediaName = request.SocialMediaName,
                     SocialMediaIcon = request.SocialMediaIcon

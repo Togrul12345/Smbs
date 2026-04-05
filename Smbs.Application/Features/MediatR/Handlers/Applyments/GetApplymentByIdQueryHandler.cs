@@ -29,11 +29,11 @@ namespace Smbs.Application.Features.MediatR.Handlers.Applyments
 
             var result = new GetApplymentByIdResult
             {
-                Id = applyment.ApplymentId,
-                NameAndSurname = applyment.ApplymentNameAndSurname,
-                PhoneNumber = applyment.ApplymentPhoneNumber,
-                Email = applyment.ApplymentEmail,
-                TrainingName = applyment.ApplymentTrainingName
+                ApplymentId = applyment.ApplymentId,
+                ApplymentNameAndSurname = applyment.ApplymentNameAndSurname,
+                ApplymentPhoneNumber = applyment.ApplymentPhoneNumber,
+                ApplymentEmail = applyment.ApplymentEmail,
+                ApplymentTrainingName = applyment.ApplymentTrainingName
           
             };
 

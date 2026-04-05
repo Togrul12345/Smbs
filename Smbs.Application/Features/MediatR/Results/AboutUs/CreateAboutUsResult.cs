@@ -8,6 +8,7 @@ namespace Smbs.Application.Features.MediatR.Results.AboutUs
 {
     public class CreateAboutUsResult
     {
+        public int AboutUsId { get; set; }
         public string Title { get; set; }
         public string Content { get; set; }
         public string Image { get; set; }

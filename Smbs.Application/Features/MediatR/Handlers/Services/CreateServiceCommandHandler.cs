@@ -17,15 +17,16 @@ namespace Smbs.Application.Features.MediatR.Handlers.Services
     public class CreateServiceCommandHandler(IRepository<Service> repository) : IRequestHandler<CreateServiceCommand, IResult<DomainSuccess<ServiceResult>, DomainError>>
     {
         public async Task<IResult<DomainSuccess<ServiceResult>, DomainError>> Handle(CreateServiceCommand request, CancellationToken cancellationToken)
+        {var service = new Service
         {
-            await repository.Create(new Service
-            {
-                ServiceTitle = request.ServiceTitle,
-                ServiceDescription = request.ServiceDescription,
-                ServiceIcon = request.ServiceIcon
-            });
+            ServiceTitle = request.ServiceTitle,
+            ServiceDescription = request.ServiceDescription,
+            ServiceIcon = request.ServiceIcon
+        };
+            await repository.Create(service);
             return Result.Success(DomainSuccess<ServiceResult>.OK(new ServiceResult
             {
+                ServiceId = service.ServiceId,
                 ServiceTitle = request.ServiceTitle,
                 ServiceDescription = request.ServiceDescription,
                 ServiceIcon = request.ServiceIcon

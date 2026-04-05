@@ -8,6 +8,7 @@ namespace Smbs.Application.Features.MediatR.Results.Roles
 {
     public class UserRoleResult
     {
+        public int UserRoleId { get; set; }
         public string UserRoleName { get; set; }
     }
 }

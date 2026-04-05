@@ -18,15 +18,17 @@ namespace Smbs.Application.Features.MediatR.Handlers.Contacts
     {
         public async Task<IResult<DomainSuccess<ResultContactDto>, DomainError>> Handle(CreateContactCommand request, CancellationToken cancellationToken)
         {
-            await repository.Create(new Contact
+            var contact = new Contact
             {
                 ContactEmail = request.ContactEmail,
                 ContactPhoneNumber = request.ContactPhoneNumber,
                 ContactLocation = request.ContactLocation
 
-            });
+            };
+            await repository.Create(contact);
             return Result.Success(DomainSuccess<ResultContactDto>.Created(new ResultContactDto
             {
+                ContactId = contact.ContactId,
                 ContactEmail = request.ContactEmail,
                 ContactPhoneNumber = request.ContactPhoneNumber,
                 ContactLocation = request.ContactLocation

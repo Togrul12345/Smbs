@@ -17,15 +17,15 @@ namespace Smbs.Application.Features.MediatR.Handlers.MissionANdVisions
     public class CreateMissionAndVisionCommandHandler(IRepository<MissionAndVision> repository) : IRequestHandler<CreateMissionAndVisionCommand, IResult<DomainSuccess<MissionAndVisionResult>, DomainError>>
     {
         public async Task<IResult<DomainSuccess<MissionAndVisionResult>, DomainError>> Handle(CreateMissionAndVisionCommand request, CancellationToken cancellationToken)
+        { var result = new MissionAndVision
         {
-            await repository.Create(new MissionAndVision
-            {
-                MissionAndVisionContent = request.MissionAndVisionContent,
-                MissionAndVisionIcon = request.MissionAndVisionIcon,
-                MissionAndVisionTitle = request.MissionAndVisionTitle,
-            });
+            MissionAndVisionContent = request.MissionAndVisionContent,
+            MissionAndVisionIcon = request.MissionAndVisionIcon,
+            MissionAndVisionTitle = request.MissionAndVisionTitle,
+        };
+            await repository.Create(result);
             return Result.Success<MissionAndVisionResult>(DomainSuccess<MissionAndVisionResult>.Created(new MissionAndVisionResult
-            {
+            {MissionAndVisionId=result.MissionAndVisionId,
                 MissionAndVisionContent = request.MissionAndVisionContent,
                 MissionAndVisionTitle = request.MissionAndVisionTitle,
                 MissionAndVisionIcon = request.MissionAndVisionIcon,

@@ -30,7 +30,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.HeroSections
                 HeroSectionDescription = request.HeroSectionDescription
             });
             return Result.Success(DomainSuccess<ResultHeroSectionDto>.OK(new ResultHeroSectionDto
-            {
+            {HeroSectionId = request.HeroSectionId,
                 HeroSectionTitle = request.HeroSectionTitle,
                 HeroSectionDescription = request.HeroSectionDescription
             }, "Updated successfully"));

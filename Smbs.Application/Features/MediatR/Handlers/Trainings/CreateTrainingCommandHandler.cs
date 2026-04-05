@@ -74,6 +74,7 @@ namespace Smbs.Application.Features.MediatR.Handlers.Trainings
             // 🔹 5. Response DTO
             var dto = new TrainingResult
             {
+                TrainingId = training.TrainingId,
                 TrainingTitle = training.TrainingTitle,
                 TrainingDescription = training.TrainingDescription,
                 TrainingImage = training.TrainingImage,
