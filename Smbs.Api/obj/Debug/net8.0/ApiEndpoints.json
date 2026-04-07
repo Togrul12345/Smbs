@@ -2333,7 +2333,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Users.UserResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Trainers.TrainerResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -2388,7 +2388,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Collections.Generic.List\u00601[[Smbs.Application.Features.MediatR.Results.Users.UserResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[System.Collections.Generic.List\u00601[[Smbs.Application.Features.MediatR.Results.Trainers.TrainerResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -2414,7 +2414,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Users.UserResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Trainers.TrainerResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -2460,7 +2460,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Users.UserResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "Smbs.Domain.Results.IResult\u00602[[Smbs.Domain.DomainSuccess\u00601[[Smbs.Application.Features.MediatR.Results.Trainers.TrainerResult, Smbs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Smbs.Domain.DomainError, Smbs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
